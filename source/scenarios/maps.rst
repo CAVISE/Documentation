@@ -9,7 +9,7 @@ Prepare the Conversion Environment
 ----------------------------------
 
 Run the helper scripts from the **OpenCDA repository root** in a Python
-environment with CARLA 0.9.16, lxml and sumolib. Network generation additionally
+environment with CARLA 1.0, lxml and sumolib. Network generation additionally
 needs the SUMO distribution (including ``netconvert`` and its tools).
 The OpenCDA container does not install the SUMO executable by default.
 
@@ -42,7 +42,7 @@ In the same **OpenCDA container shell**:
 
    mkdir -p opencda/sumo-assets/maps/Town06
    python scripts/netconvert_carla.py --from-carla \
-     --carla-host "$CARLA_HOST" --carla-map Town06 \
+     --carla-host "$CARLA_HOST" --carla-map Town06_Opt \
      --output opencda/sumo-assets/maps/Town06/Town06.generated.net.xml
 
 The distinct ``.generated`` filename lets you inspect the result before
@@ -64,7 +64,7 @@ Use the generated network for coordinate conversion and clipping:
    python scripts/polyconvert_carla.py \
      --net-file opencda/sumo-assets/maps/Town06/Town06.generated.net.xml \
      --output opencda/sumo-assets/maps/Town06/Town06.generated.poly.xml \
-     --carla-host "$CARLA_HOST" --carla-map Town06
+     --carla-host "$CARLA_HOST" --carla-map Town06_Opt
 
 Reference the chosen polygon file in your scenario's ``.sumocfg``:
 

@@ -74,7 +74,7 @@ same service and container name, ``opencda``. They are not simultaneous
 independent containers.
 
 CARLA accepts ``carla`` (base maps) or ``carla-extended`` (additional maps, including
-Town06). Both select the same ``carla`` service and container. An invocation without
+Town06_Opt). Both select the same ``carla`` service and container. An invocation without
 service names selects the base CARLA image. For build commands, archive reuse and
 ``CARLA_VERSION``, see :ref:`carla-images`.
 

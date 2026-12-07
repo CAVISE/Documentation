@@ -9,7 +9,7 @@ dataset evaluation workflow. It is not needed for this integrated example.
 Prerequisites
 -------------
 
-Complete :doc:`cooperative-perception`. Keep CARLA 0.9.16 running with Town06
+Complete :doc:`cooperative-perception`. Keep CARLA 1.0 running with Town06_Opt
 available, use the ``opencda-coperception`` container, and set ``CARLA_HOST``
 inside its shell as shown in :ref:`carla-client-shell`.
 

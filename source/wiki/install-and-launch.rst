@@ -8,7 +8,7 @@ CARLA runs on the Windows host and the CAVISE commands run in Ubuntu under WSL2.
 Platform Requirements
 ---------------------
 
-The current CARLA image and OpenCDA client use **CARLA 0.9.16**. Keep the
+The current CARLA image and OpenCDA client use **CARLA 1.0**. Keep the
 server, Python client, and additional maps on the same release. The OpenCDA
 images use Ubuntu 24.04 and CUDA 13.0.3. The host setup script needs Python
 3.10 or newer.
@@ -49,11 +49,13 @@ models needed for your experiment.
       Install Git and Python with venv support inside Ubuntu. Keep the CAVISE
       checkout in the WSL filesystem, for example ``~/CAVISE``.
 
-      Download the **Windows package for CARLA 0.9.16** and the matching additional
-      maps using the `CARLA package instructions <https://carla.readthedocs.io/en/0.9.16/start_quickstart/>`_.
-      Install the maps into the extracted CARLA package, including Town06 used by
-      these guides. No Windows Python environment is needed to run the server.
-      Map queries and scenario control below use the client in the OpenCDA container.
+      Download the Windows server and matching Windows AdditionalMaps archive from the
+      `CARLA 1.0 release <https://github.com/carla-simulator/carla/releases/tag/1.0>`_.
+      Extract the server, then install the map pack from its root in PowerShell:
+
+      .. code-block:: powershell
+
+         python Tools/carla_pack.py install C:/Downloads/AdditionalMaps_1.0.tar.gz --server .
 
 Check the host environment from **Linux Bash or Ubuntu in WSL2**:
 
@@ -122,10 +124,10 @@ Build CARLA and Install Additional Maps
 ---------------------------------------
 
 Run these commands in **Linux Bash, from the CAVISE root**. Requires Docker Compose
-2.17+, BuildKit, and host ``curl`` and ``tar``. On Windows, use the Windows package
+2.22+, BuildKit, and host ``curl`` and ``tar``. On Windows, use the Windows package
 described above.
 
-Build and start ``carla`` (``carla:0.9.16-default``) for maps from the main release
+Build and start ``carla`` (``carla:1.0-default``) for maps from the main release
 package:
 
 .. code-block:: bash
@@ -133,8 +135,8 @@ package:
    ./run.sh build carla
    ./run.sh up carla
 
-For additional maps, including Town06, use ``carla-extended``
-(``carla:0.9.16-extended``):
+For additional maps, including Town06_Opt, use ``carla-extended``
+(``carla:1.0-extended``):
 
 .. code-block:: bash
 
@@ -142,22 +144,26 @@ For additional maps, including Town06, use ``carla-extended``
    ./run.sh up carla-extended opencda-minimal
 
 ``build carla-extended`` automatically downloads additional maps to
-``carla/0.9.16/AdditionalMaps_0.9.16.tar.gz`` and reuses the archive on later builds.
+``carla/1.0/AdditionalMaps_1.0.tar.gz`` and reuses the archive on later builds.
 Both variants use the same ``carla`` container. Use ``up`` after rebuilding or switching
 variants, then start the server manually as shown in
 :doc:`/getting-started/first-simulation`.
 
-To use your own matching maps archive instead of downloading it:
+To reuse an official server archive or supply a map pack, set the build variables
+shown below. Both downloaded and cached official archives are checked against
+their pinned SHA-256. For a custom pack, obtain the expected digest from its producer:
 
 .. code-block:: bash
 
-   CARLA_MAPS_ARCHIVE="/path/to/my-maps.tar.gz" ./run.sh build carla-extended
+   CARLA_SERVER_ARCHIVE="/path/to/CARLA_1.0.tar.gz" ./run.sh build carla
+   CARLA_MAPS_ARCHIVE="/path/to/my-maps.tar.gz" \
+   CARLA_MAPS_SHA256="$(cut -d ' ' -f 1 /path/to/my-maps.tar.gz.sha256)" \
+     ./run.sh build carla-extended
    ./run.sh up carla-extended
 
-The archive path is needed only for building. To select a version, run ``export
-CARLA_VERSION=0.9.16`` before both ``build`` and ``up``. The default is ``0.9.16``;
-other versions require compatible maps and clients. This variable does not change
-OpenCDA's separately pinned CARLA client.
+OpenCDA installs the Linux CPython 3.12 wheel from its requirements file and
+verifies its SHA-256. Building OpenCDA alone downloads the client independently
+of the server image. The default server includes ``Town10HD_Opt``.
 
 Next: :doc:`/getting-started/first-simulation` builds only the images needed
 for a CARLA/OpenCDA scenario.

@@ -36,18 +36,8 @@ msgid "Clone the Workspace"
 msgstr "Клонирование рабочего пространства"
 
 #: ../../source/wiki/install-and-launch.rst:52
-msgid ""
-"Download the **Windows package for CARLA 0.9.16** and the matching additional maps using the "
-"`CARLA package instructions <https://carla.readthedocs.io/en/0.9.16/start_quickstart/>`_. Install"
-" the maps into the extracted CARLA package, including Town06 used by these guides. No Windows "
-"Python environment is needed to run the server. Map queries and scenario control below use the "
-"client in the OpenCDA container."
-msgstr ""
-"Загрузите **пакет CARLA 0.9.16 для Windows** и соответствующие дополнительные карты по "
-"`инструкции для пакетов CARLA <https://carla.readthedocs.io/en/0.9.16/start_quickstart/>`_. "
-"Установите карты в распакованный пакет CARLA, включая Town06, используемую в этих руководствах. "
-"Для запуска сервера среда Python в Windows не требуется. В приведённых ниже запросах карт и "
-"управлении сценариями используется клиент в контейнере OpenCDA."
+msgid "Download the Windows server and matching Windows AdditionalMaps archive from the `CARLA 1.0 release <https://github.com/carla-simulator/carla/releases/tag/1.0>`_. Extract the server, then install the map pack from its root in PowerShell:"
+msgstr "Скачайте сервер для Windows и соответствующий архив AdditionalMaps из `релиза CARLA 1.0 <https://github.com/carla-simulator/carla/releases/tag/1.0>`_. Распакуйте сервер и установите карты из его корневого каталога в PowerShell:"
 
 #: ../../source/wiki/install-and-launch.rst:90
 msgid ""
@@ -147,11 +137,11 @@ msgstr ""
 
 #: ../../source/wiki/install-and-launch.rst:11
 msgid ""
-"The current CARLA image and OpenCDA client use **CARLA 0.9.16**. Keep the server, Python client, "
+"The current CARLA image and OpenCDA client use **CARLA 1.0**. Keep the server, Python client, "
 "and additional maps on the same release. The OpenCDA images use Ubuntu 24.04 and CUDA 13.0.3. The"
 " host setup script needs Python 3.10 or newer."
 msgstr ""
-"Текущие образ CARLA и клиент OpenCDA используют **CARLA 0.9.16**. Сервер, Python-клиент и "
+"Текущие образ CARLA и клиент OpenCDA используют **CARLA 1.0**. Сервер, Python-клиент и "
 "дополнительные карты должны относиться к одному выпуску. Образы OpenCDA используют Ubuntu 24.04 и"
 " CUDA 13.0.3. Для скрипта настройки хоста требуется Python 3.10 или новее."
 
@@ -196,20 +186,20 @@ msgstr ""
 msgid "Build CARLA and Install Additional Maps"
 msgstr "Сборка CARLA и установка дополнительных карт"
 
-msgid "Run these commands in **Linux Bash, from the CAVISE root**. Requires Docker Compose 2.17+, BuildKit, and host ``curl`` and ``tar``. On Windows, use the Windows package described above."
-msgstr "Выполняйте команды в **Linux Bash из корня CAVISE**. Нужны Docker Compose 2.17+, BuildKit, а также ``curl`` и ``tar`` на хосте. В Windows используйте пакет для Windows, описанный выше."
+msgid "Run these commands in **Linux Bash, from the CAVISE root**. Requires Docker Compose 2.22+, BuildKit, and host ``curl`` and ``tar``. On Windows, use the Windows package described above."
+msgstr "Выполняйте команды в **Linux Bash из корня CAVISE**. Нужны Docker Compose 2.22+, BuildKit, а также ``curl`` и ``tar`` на хосте. В Windows используйте пакет для Windows, описанный выше."
 
-msgid "Build and start ``carla`` (``carla:0.9.16-default``) for maps from the main release package:"
-msgstr "Соберите и запустите ``carla`` (``carla:0.9.16-default``) для карт из основного пакета:"
+msgid "Build and start ``carla`` (``carla:1.0-default``) for maps from the main release package:"
+msgstr "Соберите и запустите ``carla`` (``carla:1.0-default``) для карт из основного пакета:"
 
-msgid "For additional maps, including Town06, use ``carla-extended`` (``carla:0.9.16-extended``):"
-msgstr "Для дополнительных карт, включая Town06, используйте ``carla-extended`` (``carla:0.9.16-extended``):"
+msgid "For additional maps, including Town06_Opt, use ``carla-extended`` (``carla:1.0-extended``):"
+msgstr "Для дополнительных карт, включая Town06_Opt, используйте ``carla-extended`` (``carla:1.0-extended``):"
 
-msgid "``build carla-extended`` automatically downloads additional maps to ``carla/0.9.16/AdditionalMaps_0.9.16.tar.gz`` and reuses the archive on later builds. Both variants use the same ``carla`` container. Use ``up`` after rebuilding or switching variants, then start the server manually as shown in :doc:`/getting-started/first-simulation`."
-msgstr "Команда ``build carla-extended`` автоматически скачивает дополнительные карты в ``carla/0.9.16/AdditionalMaps_0.9.16.tar.gz`` и использует архив повторно при последующих сборках. Оба варианта используют один контейнер ``carla``. После пересборки или смены варианта выполните ``up``, затем вручную запустите сервер, как показано в :doc:`/getting-started/first-simulation`."
+msgid "``build carla-extended`` automatically downloads additional maps to ``carla/1.0/AdditionalMaps_1.0.tar.gz`` and reuses the archive on later builds. Both variants use the same ``carla`` container. Use ``up`` after rebuilding or switching variants, then start the server manually as shown in :doc:`/getting-started/first-simulation`."
+msgstr "Команда ``build carla-extended`` автоматически скачивает дополнительные карты в ``carla/1.0/AdditionalMaps_1.0.tar.gz`` и использует архив повторно при последующих сборках. Оба варианта используют один контейнер ``carla``. После пересборки или смены варианта выполните ``up``, затем вручную запустите сервер, как показано в :doc:`/getting-started/first-simulation`."
 
-msgid "To use your own matching maps archive instead of downloading it:"
-msgstr "Чтобы использовать свой архив карт подходящей версии вместо скачивания:"
+msgid "To reuse an official server archive or supply a map pack, set the build variables shown below. Both downloaded and cached official archives are checked against their pinned SHA-256. For a custom pack, obtain the expected digest from its producer:"
+msgstr "Чтобы использовать локальный официальный архив сервера или свой набор карт, задайте переменные сборки, показанные ниже. Для скачанных и кэшированных официальных архивов проверяется закреплённый SHA-256. Для своего набора карт получите ожидаемую контрольную сумму у поставщика:"
 
-msgid "The archive path is needed only for building. To select a version, run ``export CARLA_VERSION=0.9.16`` before both ``build`` and ``up``. The default is ``0.9.16``; other versions require compatible maps and clients. This variable does not change OpenCDA's separately pinned CARLA client."
-msgstr "Путь к архиву нужен только при сборке. Для выбора версии выполните ``export CARLA_VERSION=0.9.16`` перед ``build`` и ``up``. По умолчанию используется ``0.9.16``; для других версий нужны совместимые карты и клиенты. Эта переменная не меняет версию клиента CARLA, отдельно закреплённую в OpenCDA."
+msgid "OpenCDA installs the Linux CPython 3.12 wheel from its requirements file and verifies its SHA-256. Building OpenCDA alone downloads the client independently of the server image. The default server includes ``Town10HD_Opt``."
+msgstr "При сборке OpenCDA wheel для Linux и CPython 3.12 устанавливается из файла зависимостей с проверкой SHA-256. Клиент собирается независимо от образа сервера. Базовый образ сервера содержит карту ``Town10HD_Opt``."
