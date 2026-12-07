@@ -1,7 +1,7 @@
 First Simulation
 ================
 
-Run ``v2xp_datadump_town06_carla`` in CARLA Town06. Complete :doc:`/wiki/install-and-launch`
+Run ``v2xp_datadump_town06_carla`` in CARLA Town06_Opt. Complete :doc:`/wiki/install-and-launch`
 first. This example uses CARLA and core OpenCDA. SUMO, Artery, and learned
 cooperative perception are optional additions in the later guides.
 
@@ -16,7 +16,7 @@ Run in **Linux Bash or Ubuntu in WSL2**, from the CAVISE root:
    .. tab-item:: Linux
       :sync: linux
 
-      Town06 requires the extended CARLA image. The commands below download and import
+      Town06_Opt requires the extended CARLA image. The commands below download and import
       the additional maps during the first build. To reuse an archive from another
       location, see :ref:`carla-images`.
 
@@ -63,21 +63,21 @@ Keep this terminal open while the scenario runs.
       .. code-block:: bash
 
          docker exec -it carla bash
-         ./CarlaUE4.sh -quality-level=Low
+         ./CarlaUnreal.sh -quality-level=Low
 
-      For off-screen rendering, use ``./CarlaUE4.sh -RenderOffScreen`` instead.
+      For off-screen rendering, use ``./CarlaUnreal.sh -RenderOffScreen`` instead.
 
    .. tab-item:: Windows
       :sync: windows
 
       In **Windows PowerShell**, change to the extracted CARLA directory
-      containing ``CarlaUE4.exe``, then run:
+      containing ``CarlaUnreal.exe``, then run:
 
       .. code-block:: powershell
 
-         .\CarlaUE4.exe -quality-level=Low
+         .\CarlaUnreal.exe -quality-level=Low
 
-      For off-screen rendering, use ``.\CarlaUE4.exe -RenderOffScreen`` instead.
+      For off-screen rendering, use ``.\CarlaUnreal.exe -RenderOffScreen`` instead.
 
 .. _carla-client-shell:
 
@@ -118,7 +118,7 @@ All subsequent guides use ``--carla-host "$CARLA_HOST"``. Repeat this export
 whenever you open a new container shell. ``CARLA_HOST`` is a shell variable
 used by these examples. The runner does not read it automatically.
 
-Before launching, query both API versions and the available Town06 map:
+Before launching, query both API versions and the available Town06_Opt map:
 
 .. code-block:: bash
 
@@ -129,10 +129,10 @@ Before launching, query both API versions and the available Town06 map:
    client.set_timeout(30.0)
    print("Client:", client.get_client_version())
    print("Server:", client.get_server_version())
-   print("Town06:", [m for m in client.get_available_maps() if m.endswith("/Town06")])
+   print("Town06_Opt:", [m for m in client.get_available_maps() if m.endswith("/Town06_Opt")])
    PYTHON
 
-Both versions should match and Town06 should be listed. Resolve a connection
+Both versions should match and Town06_Opt should be listed. Resolve a connection
 or map error before continuing.
 
 Run the Scenario
@@ -146,7 +146,7 @@ In the same **OpenCDA container shell**:
      --carla-host "$CARLA_HOST" --ticks 200
 
 OpenCDA loads ``opencda/scenario_testing/config_yaml/v2xp_datadump_town06_carla.yaml`` over
-``default.yaml``, initializes Town06, creates the configured agents, and
+``default.yaml``, initializes Town06_Opt, creates the configured agents, and
 advances the simulation. ``--ticks`` bounds the run. It may end sooner if its
 scenario completion conditions are met. Logs and evaluation output are under
 ``simulation_output/evaluation_outputs/`` in the mounted OpenCDA repository.

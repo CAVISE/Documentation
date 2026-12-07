@@ -80,10 +80,10 @@ msgstr ""
 
 #: ../../source/wiki/troubleshooting.rst:27
 msgid ""
-"Check that both containers belong to the same Compose network and that ``CarlaUE4.sh`` is running"
+"Check that both containers belong to the same Compose network and that ``CarlaUnreal.sh`` is running"
 " inside the CARLA container."
 msgstr ""
-"Убедитесь, что оба контейнера находятся в одной сети Compose и что ``CarlaUE4.sh`` запущен внутри"
+"Убедитесь, что оба контейнера находятся в одной сети Compose и что ``CarlaUnreal.sh`` запущен внутри"
 " контейнера CARLA."
 
 #: ../../source/wiki/troubleshooting.rst:11
@@ -208,17 +208,17 @@ msgstr "Имя сервиса Compose - ``carla``. В оболочке OpenCDA:"
 
 #: ../../source/wiki/troubleshooting.rst:53
 msgid ""
-"The current server and Python client should both be 0.9.16. Rebuild an outdated image or install "
+"The current server and Python client should both be 1.0. Rebuild an outdated image or install "
 "the matching Windows package when they differ. Changing the scenario name alone does not install "
 "a missing map."
 msgstr ""
-"Текущие сервер и Python-клиент должны иметь версию 0.9.16. Если версии отличаются, пересоберите "
+"Текущие сервер и Python-клиент должны иметь версию 1.0. Если версии отличаются, пересоберите "
 "устаревший образ или установите соответствующий пакет Windows. Простая смена имени сценария не "
 "устанавливает отсутствующую карту."
 
 #: ../../source/wiki/troubleshooting.rst:46
-msgid "Town06 Is Missing or Versions Differ"
-msgstr "Town06 отсутствует или версии различаются"
+msgid "Town06_Opt Is Missing or Versions Differ"
+msgstr "Town06_Opt отсутствует или версии различаются"
 
 #: ../../source/wiki/troubleshooting.rst:2
 msgid "Troubleshooting"

@@ -84,12 +84,12 @@ msgstr "Укажите выбранный файл полигонов в ``.sumo
 #: ../../source/scenarios/maps.rst:11
 msgid ""
 "Run the helper scripts from the **OpenCDA repository root** in a Python environment with CARLA "
-"0.9.16, lxml and sumolib. Network generation additionally needs the SUMO distribution (including "
+"1.0, lxml and sumolib. Network generation additionally needs the SUMO distribution (including "
 "``netconvert`` and its tools). The OpenCDA container does not install the SUMO executable by "
 "default."
 msgstr ""
 "Запускайте вспомогательные скрипты из **корня репозитория OpenCDA** в Python-среде с CARLA "
-"0.9.16, lxml и sumolib. Для создания сети дополнительно требуется дистрибутив SUMO, включая "
+"1.0, lxml и sumolib. Для создания сети дополнительно требуется дистрибутив SUMO, включая "
 "``netconvert`` и его инструменты. По умолчанию исполняемый файл SUMO не устанавливается в "
 "контейнер OpenCDA."
 

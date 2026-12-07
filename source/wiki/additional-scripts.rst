@@ -132,7 +132,7 @@ objects as SUMO polygons.
      --net-file opencda/sumo-assets/maps/Town10HD/Town10HD.net.xml \
      --output opencda/sumo-assets/maps/Town10HD/Town10HD.generated.poly.xml \
      --carla-host "$CARLA_HOST" \
-     --carla-map Town10HD
+     --carla-map Town10HD_Opt
 
 
 CARLA Spectator Utilities

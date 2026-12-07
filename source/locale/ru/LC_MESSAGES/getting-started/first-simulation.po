@@ -30,15 +30,15 @@ msgstr ""
 "используемая в этих примерах. Средство запуска не считывает её автоматически."
 
 #: ../../source/getting-started/first-simulation.rst:117
-msgid "Before launching, query both API versions and the available Town06 map:"
-msgstr "Перед запуском запросите версии обоих API и доступность карты Town06:"
+msgid "Before launching, query both API versions and the available Town06_Opt map:"
+msgstr "Перед запуском запросите версии обоих API и доступность карты Town06_Opt:"
 
 #: ../../source/getting-started/first-simulation.rst:131
 msgid ""
-"Both versions should match and Town06 should be listed. Resolve a connection or map error before "
+"Both versions should match and Town06_Opt should be listed. Resolve a connection or map error before "
 "continuing."
 msgstr ""
-"Версии должны совпадать, а Town06 должна присутствовать в списке. Прежде чем продолжить, "
+"Версии должны совпадать, а Town06_Opt должна присутствовать в списке. Прежде чем продолжить, "
 "устраните ошибку подключения или карты."
 
 #: ../../source/getting-started/first-simulation.rst:27
@@ -62,12 +62,12 @@ msgid "First Simulation"
 msgstr "Первая симуляция"
 
 #: ../../source/getting-started/first-simulation.rst:64
-msgid "For off-screen rendering, use ``./CarlaUE4.sh -RenderOffScreen`` instead."
-msgstr "Для рендеринга без вывода на экран используйте вместо этого ``./CarlaUE4.sh -RenderOffScreen``."
+msgid "For off-screen rendering, use ``./CarlaUnreal.sh -RenderOffScreen`` instead."
+msgstr "Для рендеринга без вывода на экран используйте вместо этого ``./CarlaUnreal.sh -RenderOffScreen``."
 
 #: ../../source/getting-started/first-simulation.rst:76
-msgid "For off-screen rendering, use ``.\\CarlaUE4.exe -RenderOffScreen`` instead."
-msgstr "Для рендеринга без вывода на экран используйте вместо этого ``.\\CarlaUE4.exe -RenderOffScreen``."
+msgid "For off-screen rendering, use ``.\\CarlaUnreal.exe -RenderOffScreen`` instead."
+msgstr "Для рендеринга без вывода на экран используйте вместо этого ``.\\CarlaUnreal.exe -RenderOffScreen``."
 
 #: ../../source/getting-started/first-simulation.rst:57
 msgid "In **Linux Bash**:"
@@ -75,10 +75,10 @@ msgstr "В **Linux Bash**:"
 
 #: ../../source/getting-started/first-simulation.rst:69
 msgid ""
-"In **Windows PowerShell**, change to the extracted CARLA directory containing ``CarlaUE4.exe``, "
+"In **Windows PowerShell**, change to the extracted CARLA directory containing ``CarlaUnreal.exe``, "
 "then run:"
 msgstr ""
-"В **Windows PowerShell** перейдите в распакованный каталог CARLA, содержащий ``CarlaUE4.exe``, "
+"В **Windows PowerShell** перейдите в распакованный каталог CARLA, содержащий ``CarlaUnreal.exe``, "
 "затем выполните:"
 
 #: ../../source/getting-started/first-simulation.rst:83
@@ -110,24 +110,24 @@ msgstr "Linux"
 #: ../../source/getting-started/first-simulation.rst:144
 msgid ""
 "OpenCDA loads ``opencda/scenario_testing/config_yaml/v2xp_datadump_town06_carla.yaml`` over "
-"``default.yaml``, initializes Town06, creates the configured agents, and advances the simulation."
+"``default.yaml``, initializes Town06_Opt, creates the configured agents, and advances the simulation."
 " ``--ticks`` bounds the run. It may end sooner if its scenario completion conditions are met. "
 "Logs and evaluation output are under ``simulation_output/evaluation_outputs/`` in the mounted "
 "OpenCDA repository."
 msgstr ""
 "OpenCDA загружает ``opencda/scenario_testing/config_yaml/v2xp_datadump_town06_carla.yaml`` поверх"
-" ``default.yaml``, инициализирует Town06, создаёт настроенные агенты и запускает симуляцию. "
+" ``default.yaml``, инициализирует Town06_Opt, создаёт настроенные агенты и запускает симуляцию. "
 "Параметр ``--ticks`` ограничивает длительность запуска. Он может завершиться раньше, если будут "
 "выполнены условия завершения сценария. Журналы и результаты оценки находятся в "
 "``simulation_output/evaluation_outputs/`` в подключённом репозитории OpenCDA."
 
 #: ../../source/getting-started/first-simulation.rst:4
 msgid ""
-"Run ``v2xp_datadump_town06_carla`` in CARLA Town06. Complete :doc:`/wiki/install-and-launch` "
+"Run ``v2xp_datadump_town06_carla`` in CARLA Town06_Opt. Complete :doc:`/wiki/install-and-launch` "
 "first. This example uses CARLA and core OpenCDA. SUMO, Artery, and learned cooperative perception"
 " are optional additions in the later guides."
 msgstr ""
-"Запустите ``v2xp_datadump_town06_carla`` в CARLA Town06. Сначала выполните инструкции из "
+"Запустите ``v2xp_datadump_town06_carla`` в CARLA Town06_Opt. Сначала выполните инструкции из "
 ":doc:`/wiki/install-and-launch`. В этом примере используются CARLA и базовая OpenCDA. SUMO, "
 "Artery и обучаемое кооперативное восприятие добавляются при необходимости в последующих "
 "руководствах."
@@ -195,5 +195,5 @@ msgstr ""
 "CARLA и сценарий в отдельных терминалах."
 
 
-msgid "Town06 requires the extended CARLA image. The commands below download and import the additional maps during the first build. To reuse an archive from another location, see :ref:`carla-images`."
-msgstr "Для Town06 требуется расширенный образ CARLA. При первой сборке приведённые ниже команды скачивают и импортируют дополнительные карты. Использование архива из другого каталога описано в :ref:`carla-images`."
+msgid "Town06_Opt requires the extended CARLA image. The commands below download and import the additional maps during the first build. To reuse an archive from another location, see :ref:`carla-images`."
+msgstr "Для Town06_Opt требуется расширенный образ CARLA. При первой сборке приведённые ниже команды скачивают и импортируют дополнительные карты. Использование архива из другого каталога описано в :ref:`carla-images`."

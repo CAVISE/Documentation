@@ -25,7 +25,7 @@ Check that the CARLA process is running, then repeat the version/map query in
          export CARLA_HOST=carla
 
       Check that both containers belong to the same Compose network and that
-      ``CarlaUE4.sh`` is running inside the CARLA container.
+      ``CarlaUnreal.sh`` is running inside the CARLA container.
 
    .. tab-item:: Windows
       :sync: windows
@@ -42,15 +42,15 @@ Check that the CARLA process is running, then repeat the version/map query in
       reachable host address explicitly through ``--carla-host``.
 
 
-Town06 Is Missing or Versions Differ
-------------------------------------
+Town06_Opt Is Missing or Versions Differ
+----------------------------------------
 
 Install the additional maps for the same CARLA release as the server.
 The CAVISE CARLA Dockerfile imports the matching map archive during its build.
 On Windows install the maps into the extracted package. Recheck
 ``client.get_available_maps()`` before launching the scenario.
 
-The current server and Python client should both be 0.9.16. Rebuild an outdated
+The current server and Python client should both be 1.0. Rebuild an outdated
 image or install the matching Windows package when they differ. Changing the
 scenario name alone does not install a missing map.
 

@@ -65,12 +65,12 @@ msgstr ""
 
 #: ../../source/guides/advcp.rst:12
 msgid ""
-"Complete :doc:`cooperative-perception`. Keep CARLA 0.9.16 running with Town06 available, use the "
+"Complete :doc:`cooperative-perception`. Keep CARLA 1.0 running with Town06_Opt available, use the "
 "``opencda-coperception`` container, and set ``CARLA_HOST`` inside its shell as shown in :ref"
 ":`carla-client-shell`."
 msgstr ""
-"Выполните :doc:`cooperative-perception`. Оставьте CARLA 0.9.16 запущенной и убедитесь, что "
-"доступна Town06, используйте контейнер ``opencda-coperception`` и задайте ``CARLA_HOST`` внутри "
+"Выполните :doc:`cooperative-perception`. Оставьте CARLA 1.0 запущенной и убедитесь, что "
+"доступна Town06_Opt, используйте контейнер ``opencda-coperception`` и задайте ``CARLA_HOST`` внутри "
 "его оболочки, как показано в :ref:`carla-client-shell`."
 
 #: ../../source/guides/advcp.rst:73
