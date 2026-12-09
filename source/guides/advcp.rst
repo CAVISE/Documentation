@@ -94,6 +94,9 @@ resolved against that directory, not against the shell's working directory.
        ``relative`` (ego) pose ``[x, y, z, roll, yaw, pitch]``. Distances are
        in metres, angles in degrees. Size is ``[length, width, height]``.
        Per-box ``size`` overrides ``default_size``.
+       In late-fusion removal mode, each box defines a region in the XY plane. The
+       attacker omits detections whose centers fall inside or on the boundary of any
+       region, regardless of height.
    * - ``advshape``
      - Enables the shape-based variant where supported. Additional pretrained
        shape files may be required. Keep it false for the first example.
