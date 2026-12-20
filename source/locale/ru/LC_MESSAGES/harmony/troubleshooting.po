@@ -1,0 +1,321 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/troubleshooting.rst:38
+msgid ""
+"**A download fails.** The builds fetch Python packages and base images. Check the network and "
+"proxy settings of Docker."
+msgstr ""
+"**Загрузка не удаётся.** При сборке загружаются пакеты Python и базовые образы. Проверьте сетевые"
+" настройки и настройки прокси Docker."
+
+#: ../../source/harmony/troubleshooting.rst:81
+msgid ""
+"**A runtime fails the availability check.** The stage is ``check_runtimes`` and a runtime is "
+"``failed``. The reason names the problem:"
+msgstr ""
+"**Среда выполнения не прошла проверку доступности.** Этап - ``check_runtimes``, а среда "
+"выполнения в состоянии ``failed``. Причина указывает на проблему:"
+
+#: ../../source/harmony/troubleshooting.rst:142
+msgid ""
+"**A simulated run fails while preparing.** A ``simulate`` run ends as ``failed`` in "
+"``preparing``. The world or Traffic Manager is asynchronous. Remove ``sync_mode: false`` from the"
+" scenario."
+msgstr ""
+"**Симулируемый запуск падает при подготовке.** Запуск ``simulate`` завершается в фазе ``failed`` "
+"на этапе ``preparing``. Мир или Traffic Manager работают асинхронно. Уберите ``sync_mode: false``"
+" из сценария."
+
+#: ../../source/harmony/troubleshooting.rst:114
+msgid ""
+"**A timeout while loading the map or spawning.** Increase ``carla_connect`` and ``batch`` in the "
+"run settings, for example to ``120s`` and ``300s``. See :doc:`run-settings`."
+msgstr ""
+"**Тайм-аут при загрузке карты или создании акторов.** Увеличьте ``carla_connect`` и ``batch`` в "
+"настройках запуска, например до ``120s`` и ``300s``. См. :doc:`run-settings`."
+
+#: ../../source/harmony/troubleshooting.rst:118
+msgid ""
+"**An actor cannot be spawned.** The ``tasks`` list and ``issues`` name the task and the failed "
+"items. A spawn fails when the pose collides with a building, an object or another actor. Correct "
+"the pose in the scenario."
+msgstr ""
+"**Актор не создаётся.** Список ``tasks`` и ``issues`` называют задачу и неудавшиеся элементы. "
+"Создание не удаётся, если поза пересекается со зданием, объектом или другим актором. Исправьте "
+"позу в сценарии."
+
+#: ../../source/harmony/troubleshooting.rst:100
+msgid ""
+"**CARLA cannot be reached.** The run fails in ``initializing`` with a connection error. Check "
+"that the CARLA server is running, that the ``host`` in ``harmony.yaml`` is reachable from the "
+"worker container, and that port 2000 is open. On Windows, allow CARLA through the firewall. On "
+"Linux with the CAVISE CARLA container, see :ref:`harmony-cavise-carla`."
+msgstr ""
+"**CARLA недоступна.** Запуск завершается ошибкой подключения в фазе ``initializing``. Убедитесь, "
+"что сервер CARLA работает, ``host`` из ``harmony.yaml`` доступен из контейнера исполнителя, а "
+"порт 2000 открыт. В Windows разрешите CARLA доступ через брандмауэр. Для контейнера CARLA из "
+"CAVISE в Linux см. раздел :ref:`«Использование контейнера CARLA из CAVISE» <harmony-cavise-"
+"carla>`."
+
+#: ../../source/harmony/troubleshooting.rst:149
+msgid ""
+"**Cleanup is pending.** ``cleanup_pending`` is ``true``. Some resources could not be released, "
+"for example because CARLA was unreachable. Fix the cause and send another release request. Each "
+"request retries the cleanup."
+msgstr ""
+"**Очистка не завершена.** ``cleanup_pending`` равен ``true``. Некоторые ресурсы не удалось "
+"освободить, например потому, что CARLA была недоступна. Устраните причину и отправьте ещё один "
+"запрос освобождения. Каждый запрос повторяет очистку."
+
+#: ../../source/harmony/troubleshooting.rst:66
+msgid ""
+"**HTTP 409 because the server is taken.** The message reads ``Resource ... is owned by run ...``."
+" Another run holds the CARLA server. Release that run:"
+msgstr ""
+"**HTTP 409, потому что сервер занят.** Сообщение: ``Resource ... is owned by run ...``. Сервер "
+"CARLA удерживает другой запуск. Освободите его:"
+
+#: ../../source/harmony/troubleshooting.rst:62
+msgid ""
+"**HTTP 422 with a list of issues.** The scenario or the run settings are invalid. "
+":doc:`scenarios` and :doc:`run-settings` explain the codes and messages."
+msgstr ""
+"**HTTP 422 со списком проблем.** Сценарий или настройки запуска некорректны. Коды и сообщения "
+"объяснены на страницах :doc:`«Написание сценариев Harmony» <scenarios>` и :doc:`«Настройки "
+"запуска Harmony» <run-settings>`."
+
+#: ../../source/harmony/troubleshooting.rst:77
+msgid ""
+"**No progress at all.** The Execution Worker is not running or cannot reach Temporal. Check "
+"``harmony-worker`` in ``docker compose ps`` and its log. The worker restarts automatically after "
+"a failure."
+msgstr ""
+"**Никакого прогресса.** Execution Worker не работает или не может достучаться до Temporal. "
+"Проверьте ``harmony-worker`` в ``docker compose ps`` и его журнал. После сбоя исполнитель "
+"перезапускается автоматически."
+
+#: ../../source/harmony/troubleshooting.rst:49
+msgid ""
+"**Run requests return HTTP 503.** The response is ``Execution service is unavailable.`` The API "
+"cannot reach Temporal or Zenoh. Check that ``temporal`` is ``healthy`` and ``zenoh`` is running, "
+"then retry. Validation still works in this state, because it does not need Temporal."
+msgstr ""
+"**Запросы запуска возвращают HTTP 503.** Ответ: ``Execution service is unavailable.`` API не "
+"может достучаться до Temporal или Zenoh. Убедитесь, что ``temporal`` в состоянии ``healthy``, а "
+"``zenoh`` работает, и повторите запрос. Проверка сценариев в этом состоянии работает, потому что "
+"ей не нужен Temporal."
+
+#: ../../source/harmony/troubleshooting.rst:44
+msgid ""
+"**The API container is not running.** ``harmony-api`` is missing from ``docker compose ps``. Read"
+" its log. An error about ``harmony.yaml`` means the settings file is invalid: the API rejects "
+"unknown keys and wrong types at startup."
+msgstr ""
+"**Контейнер API не работает.** ``harmony-api`` отсутствует в выводе ``docker compose ps``. "
+"Прочитайте его журнал. Ошибка, связанная с ``harmony.yaml``, означает, что файл настроек "
+"некорректен: при запуске API отклоняет неизвестные ключи и неверные типы."
+
+#: ../../source/harmony/troubleshooting.rst:106
+msgid ""
+"**The CARLA versions do not match.** The issue reads ``CARLA 1.0 required; client=..., "
+"server=...``. The server or the client in ``deploy/local/carla-sdk`` is not CARLA 1.0. Use "
+"matching 1.0 releases."
+msgstr ""
+"**Версии CARLA не совпадают.** Сообщение: ``CARLA 1.0 required; client=..., server=...``. Сервер "
+"или клиент в ``deploy/local/carla-sdk`` не является CARLA 1.0. Используйте совпадающие релизы "
+"1.0."
+
+#: ../../source/harmony/troubleshooting.rst:92
+msgid ""
+"**The archive does not start.** The stage is ``start_archive``. Recording is enabled but the "
+"Archive Worker does not answer. Start it with the ``archive`` profile, or disable recording."
+msgstr ""
+"**Архив не запускается.** Этап - ``start_archive``. Запись включена, но Archive Worker не "
+"отвечает. Запустите его с профилем ``archive`` или выключите запись."
+
+#: ../../source/harmony/troubleshooting.rst:55
+msgid ""
+"**The browser shows a host error.** The response is ``Invalid host header``. Open the API as "
+"``localhost`` or ``127.0.0.1``. Other host names are rejected."
+msgstr ""
+"**Браузер показывает ошибку хоста.** Ответ: ``Invalid host header``. Открывайте API как "
+"``localhost`` или ``127.0.0.1``. Другие имена хостов отклоняются."
+
+#: ../../source/harmony/troubleshooting.rst:110
+msgid ""
+"**The map is missing.** Install the map in the CARLA server, or choose another ``town``. "
+"Town10HD_Opt is part of the default package. Other maps may need the additional maps package."
+msgstr ""
+"**Нет карты.** Установите карту на сервер CARLA или выберите другой ``town``. Town10HD_Opt входит"
+" в стандартный пакет. Для других карт может понадобиться пакет дополнительных карт."
+
+#: ../../source/harmony/troubleshooting.rst:125
+msgid ""
+"**The run hit a limit.** ``stop_reason`` is ``limit`` or ``timeout``. The run reached "
+"``limits.max_ticks``, ``limits.max_wall_seconds`` or ``timeouts.active_wall``. Raise the limit or"
+" check why the goal is not reached."
+msgstr ""
+"**Запуск упёрся в ограничение.** ``stop_reason`` равен ``limit`` или ``timeout``. Запуск достиг "
+"``limits.max_ticks``, ``limits.max_wall_seconds`` или ``timeouts.active_wall``. Увеличьте "
+"ограничение или выясните, почему цель не достигается."
+
+#: ../../source/harmony/troubleshooting.rst:154
+msgid ""
+"**The run keeps the server after an unconfirmed failure.** The run is ``failed`` with an "
+"``..._UNCONFIRMED`` issue and still holds the server. Harmony could not confirm what happened in "
+"CARLA, for example because a worker stopped during a tick. It keeps the reservation on purpose "
+"and never finishes such a run by itself, so that no other run uses a world in an unknown state. "
+"Restart the CARLA server to remove leftover actors, then restart Harmony from ``deploy/local``:"
+msgstr ""
+"**Запуск удерживает сервер после неподтверждённого сбоя.** Запуск в фазе ``failed`` с проблемой "
+"``..._UNCONFIRMED`` и всё ещё удерживает сервер. Harmony не смог подтвердить, что произошло в "
+"CARLA, например потому, что исполнитель остановился во время такта. Он намеренно сохраняет "
+"резервирование и никогда не завершает такой запуск сам, чтобы ни один другой запуск не "
+"использовал мир в неизвестном состоянии. Перезапустите сервер CARLA, чтобы удалить оставшихся "
+"акторов, затем перезапустите Harmony из ``deploy/local``:"
+
+#: ../../source/harmony/troubleshooting.rst:131
+msgid ""
+"**The simulation failed.** ``stop_reason`` is ``failed``. A service failed, a runtime stopped, or"
+" a command was not confirmed by CARLA. Read the ``issues`` and the runtime log:"
+msgstr ""
+"**Симуляция завершилась ошибкой.** ``stop_reason`` равен ``failed``. Сервис дал сбой, среда "
+"выполнения остановилась или CARLA не подтвердила команду. Прочитайте ``issues`` и журнал среды "
+"выполнения:"
+
+#: ../../source/harmony/troubleshooting.rst:34
+msgid ""
+"**The worker build cannot find carla_sdk or copies nothing.** The CARLA client is missing from "
+"``deploy/local/carla-sdk``. Repeat the steps in :doc:`installation`."
+msgstr ""
+"**Сборка исполнителя не находит carla_sdk или ничего не копирует.** В ``deploy/local/carla-sdk`` "
+"нет клиента CARLA. Повторите шаги со страницы :doc:`«Установка Harmony» <installation>`."
+
+#: ../../source/harmony/troubleshooting.rst:167
+msgid ""
+"Add ``--profile archive`` to ``up`` if you use the Archive Worker. The Temporal development "
+"server keeps no history, so the reservation is dropped."
+msgstr ""
+"Если вы используете Archive Worker, добавьте ``--profile archive`` к ``up``. Сервер разработки "
+"Temporal не хранит историю, поэтому резервирование снимается."
+
+#: ../../source/harmony/troubleshooting.rst:147
+msgid "Cleanup Does Not Finish"
+msgstr "Очистка не завершается"
+
+#: ../../source/harmony/troubleshooting.rst:4
+msgid ""
+"First find where the run stops: in the API, before the world is built, while it is built, during "
+"the simulation or during cleanup. The run status and the container logs answer most questions. "
+"Run the commands below from ``deploy/local`` unless a step says otherwise."
+msgstr ""
+"Сначала определите, где останавливается запуск: в API, до построения мира, во время построения, "
+"во время симуляции или при очистке. На большинство вопросов отвечают статус запуска и журналы "
+"контейнеров. Выполняйте приведённые ниже команды из ``deploy/local``, если в шаге не сказано "
+"иное."
+
+#: ../../source/harmony/troubleshooting.rst:15
+msgid "For a run, print the phase, the stage and the issues:"
+msgstr "Для запуска выведите фазу, этап и проблемы:"
+
+#: ../../source/harmony/troubleshooting.rst:2
+msgid "Harmony Troubleshooting"
+msgstr "Устранение неполадок Harmony"
+
+#: ../../source/harmony/troubleshooting.rst:139
+msgid ""
+"Run this from the **Harmony repository root**, with the runtime variables exported as in :doc"
+":`services-run`."
+msgstr ""
+"Выполняйте это из **корня репозитория Harmony** с экспортированными переменными среды выполнения,"
+" как в руководстве :doc:`«Управление транспортным средством с помощью сервисов» <services-run>`."
+
+#: ../../source/harmony/troubleshooting.rst:42
+msgid "The API Does Not Answer"
+msgstr "API не отвечает"
+
+#: ../../source/harmony/troubleshooting.rst:172
+msgid "The Archive Is Incomplete"
+msgstr "Архив неполный"
+
+#: ../../source/harmony/troubleshooting.rst:32
+msgid "The Image Build Fails"
+msgstr "Сборка образа не удаётся"
+
+#: ../../source/harmony/troubleshooting.rst:98
+msgid "The Run Fails During Initialization"
+msgstr "Запуск завершается ошибкой при инициализации"
+
+#: ../../source/harmony/troubleshooting.rst:60
+msgid "The Run Is Rejected"
+msgstr "Запуск отклонён"
+
+#: ../../source/harmony/troubleshooting.rst:75
+msgid "The Run Stays in ``preparing``"
+msgstr "Запуск остаётся в фазе ``preparing``"
+
+#: ../../source/harmony/troubleshooting.rst:123
+msgid "The Simulation Fails"
+msgstr "Симуляция завершается ошибкой"
+
+#: ../../source/harmony/troubleshooting.rst:27
+msgid ""
+"The Temporal web UI at `http://localhost:8233 <http://localhost:8233>`_ shows the history of each"
+" run. The workflow ID is ``harmony-execution-`` followed by the SHA-256 of the run ID."
+msgstr ""
+"Веб-интерфейс Temporal по адресу `http://localhost:8233 <http://localhost:8233>`_ показывает "
+"историю каждого запуска. ID рабочего процесса - это ``harmony-execution-`` и SHA-256 от ID "
+"запуска."
+
+#: ../../source/harmony/troubleshooting.rst:89
+msgid "``Unsupported service configuration or input count``: a service declares more than one input."
+msgstr "``Unsupported service configuration or input count``: сервис объявляет больше одного входа."
+
+#: ../../source/harmony/troubleshooting.rst:87
+msgid ""
+"``Unsupported service type``: the runtime has no service registered for that "
+"``application_type``. See :doc:`custom-service`;"
+msgstr ""
+"``Unsupported service type``: в среде выполнения нет сервиса, зарегистрированного для этого "
+"``application_type``. См. :doc:`custom-service`;"
+
+#: ../../source/harmony/troubleshooting.rst:174
+msgid ""
+"``archive_status`` is ``incomplete`` when the Archive Worker was not running, lost its lease, or "
+"could not write a record. Check ``docker compose -p harmony --profile archive logs harmony-"
+"archive``. The simulation result is not affected, and the recorded part of the archive can still "
+"be read."
+msgstr ""
+"``archive_status`` равен ``incomplete``, если Archive Worker не работал, потерял аренду или не "
+"смог записать запись. Проверьте ``docker compose -p harmony --profile archive logs harmony-"
+"archive``. На результат симуляции это не влияет, а записанную часть архива по-прежнему можно "
+"прочитать."
+
+#: ../../source/harmony/troubleshooting.rst:85
+msgid ""
+"no reply: the runtime container is not running, uses another ``HARMONY_RUNTIME_ID``, or is not on"
+" the ``harmony_default`` network;"
+msgstr ""
+"нет ответа: контейнер среды выполнения не работает, использует другой ``HARMONY_RUNTIME_ID`` или "
+"не подключён к сети ``harmony_default``;"
+

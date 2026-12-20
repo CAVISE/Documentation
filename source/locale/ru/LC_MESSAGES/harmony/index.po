@@ -1,0 +1,354 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/index.rst:28
+msgid ""
+"**Drives the simulation.** In ``simulate`` mode Harmony advances a synchronous CARLA world one "
+"fixed step at a time. At each tick it publishes sensor samples, waits for the commands of your "
+"services and applies them before the next step."
+msgstr ""
+"**Ведёт симуляцию.** В режиме ``simulate`` Harmony продвигает синхронный мир CARLA на один "
+"фиксированный шаг за раз. На каждом такте он публикует данные датчиков, ждёт команд ваших "
+"сервисов и применяет их перед следующим шагом."
+
+#: ../../source/harmony/index.rst:32
+msgid ""
+"**Hosts services.** Agent Runtimes run your perception and control services outside the "
+"simulator. A service reads a sensor or another service and publishes data or vehicle commands."
+msgstr ""
+"**Размещает сервисы.** Agent Runtime запускает ваши сервисы восприятия и управления вне "
+"симулятора. Сервис читает датчик или другой сервис и публикует данные или команды управления "
+"транспортным средством."
+
+#: ../../source/harmony/index.rst:24
+msgid ""
+"**Initializes the world.** Harmony loads the map, applies physics and weather, configures Traffic"
+" Manager and spawns vehicles, pedestrians, sensors and objects in parallel batches. Each "
+"operation is journaled, so an interrupted run can be cleaned up safely."
+msgstr ""
+"**Инициализирует мир.** Harmony загружает карту, применяет физику и погоду, настраивает Traffic "
+"Manager и создаёт транспортные средства, пешеходов, датчики и объекты параллельными пакетами. "
+"Каждая операция записывается в журнал, поэтому прерванный запуск можно безопасно очистить."
+
+#: ../../source/harmony/index.rst:35
+msgid ""
+"**Records and branches runs.** The Archive Worker stores the published data and periodic "
+"checkpoints. You can replay a tick range or start a new run from a checkpoint."
+msgstr ""
+"**Записывает и ветвит запуски.** Archive Worker сохраняет опубликованные данные и периодические "
+"контрольные точки. Можно воспроизвести диапазон тактов или начать новый запуск с контрольной "
+"точки."
+
+#: ../../source/harmony/index.rst:20
+msgid ""
+"**Validates and compiles scenarios.** A scenario file, optional base files and optional run "
+"settings are merged, checked and compiled into an execution plan. Problems are reported with a "
+"code, a location in the YAML and a hint."
+msgstr ""
+"**Проверяет и компилирует сценарии.** Файл сценария, необязательные базовые файлы и "
+"необязательные настройки запуска объединяются, проверяются и компилируются в план выполнения. "
+"Каждая проблема сообщается с кодом, местом в YAML и подсказкой."
+
+#: ../../source/harmony/index.rst:100
+msgid ""
+"Additional YAML file merged under the scenario. Bases let you reuse a common population and "
+"change only a few fields."
+msgstr ""
+"Дополнительный YAML-файл, поверх которого накладывается сценарий. Базовые файлы позволяют "
+"повторно использовать общий набор сущностей и менять лишь несколько полей."
+
+#: ../../source/harmony/index.rst:60
+msgid "Agent Runtime"
+msgstr "Agent Runtime"
+
+#: ../../source/harmony/index.rst:119
+msgid "Archive"
+msgstr "Архив"
+
+#: ../../source/harmony/index.rst:63
+msgid "Archive Worker"
+msgstr "Archive Worker"
+
+#: ../../source/harmony/index.rst:99
+msgid "Base"
+msgstr "Базовый файл"
+
+#: ../../source/harmony/index.rst:66
+msgid "CARLA"
+msgstr "CARLA"
+
+#: ../../source/harmony/index.rst:121
+msgid "Checkpoint"
+msgstr "Контрольная точка"
+
+#: ../../source/harmony/index.rst:46
+msgid "Component"
+msgstr "Компонент"
+
+#: ../../source/harmony/index.rst:40
+msgid "Components"
+msgstr "Компоненты"
+
+#: ../../source/harmony/index.rst:61
+msgid "Container that hosts your services. Each runtime has an ID that the deployment settings refer to."
+msgstr ""
+"Контейнер, в котором работают ваши сервисы. У каждой среды выполнения есть ID, на который "
+"ссылаются настройки развертывания."
+
+#: ../../source/harmony/index.rst:105
+msgid "Deployment settings"
+msgstr "Настройки развертывания"
+
+#: ../../source/harmony/index.rst:55
+msgid ""
+"Durable workflow engine. Keeps the state of every run, so a run survives a worker restart. Its "
+"web UI is on port 8233."
+msgstr ""
+"Надёжный движок рабочих процессов. Хранит состояние каждого запуска, поэтому запуск переживает "
+"перезапуск исполнителя. Его веб-интерфейс доступен на порту 8233."
+
+#: ../../source/harmony/index.rst:52
+msgid ""
+"Executes runs: connects to CARLA, initializes the world, drives the simulation and releases "
+"resources afterwards."
+msgstr ""
+"Выполняет запуски: подключается к CARLA, инициализирует мир, ведёт симуляцию и затем освобождает "
+"ресурсы."
+
+#: ../../source/harmony/index.rst:51
+msgid "Execution Worker"
+msgstr "Execution Worker"
+
+#: ../../source/harmony/index.rst:49
+msgid ""
+"HTTP API on port 8000. Validates and compiles scenarios, starts runs, reports their status and "
+"serves archives."
+msgstr ""
+"HTTP API на порту 8000. Проверяет и компилирует сценарии, запускает их, сообщает статус запусков "
+"и выдаёт архивы."
+
+#: ../../source/harmony/index.rst:48
+msgid "Harmony API"
+msgstr "Harmony API"
+
+#: ../../source/harmony/index.rst:2
+msgid "Harmony Overview"
+msgstr "Обзор Harmony"
+
+#: ../../source/harmony/index.rst:10
+msgid ""
+"Harmony is developed in the `CAVISE/harmony <https://github.com/CAVISE/harmony>`_ repository and "
+"runs independently of the OpenCDA workflow described in the other sections. Both use the same "
+"CARLA 1.0 server."
+msgstr ""
+"Harmony разрабатывается в репозитории `CAVISE/harmony <https://github.com/CAVISE/harmony>`_ и "
+"работает независимо от процесса OpenCDA, описанного в других разделах. Оба используют один и тот "
+"же сервер CARLA 1.0."
+
+#: ../../source/harmony/index.rst:4
+msgid ""
+"Harmony is the scenario execution core of CAVISE. You describe a driving scenario in YAML, submit"
+" it over an HTTP API, and Harmony builds the CARLA world, spawns the actors, advances the "
+"simulation tick by tick, exchanges sensor data and control commands with your services, and "
+"records the run for replay and branching."
+msgstr ""
+"Harmony - ядро выполнения сценариев CAVISE. Вы описываете сценарий движения в YAML и отправляете "
+"его через HTTP API. Harmony строит мир CARLA, создаёт акторов, продвигает симуляцию такт за "
+"тактом, обменивается данными датчиков и командами управления с вашими сервисами и записывает "
+"запуск для воспроизведения и ветвления."
+
+#: ../../source/harmony/index.rst:81
+msgid ""
+"Harmony then releases the resources: it destroys the spawned actors, restores asynchronous mode "
+"and frees the CARLA reservation. The run ends as ``completed``, ``released``, ``cancelled`` or "
+"``failed``."
+msgstr ""
+"Затем Harmony освобождает ресурсы: удаляет созданных акторов, возвращает асинхронный режим и "
+"снимает резервирование CARLA. Запуск завершается в фазе ``completed``, ``released``, "
+"``cancelled`` или ``failed``."
+
+#: ../../source/harmony/index.rst:70
+msgid "How a Run Works"
+msgstr "Как проходит запуск"
+
+#: ../../source/harmony/index.rst:78
+msgid ""
+"In ``initialize_only`` mode the run stops in the ``ready`` phase and keeps the world until you "
+"release it. In ``simulate`` mode the run becomes ``active`` and advances tick by tick until its "
+"stop condition is met."
+msgstr ""
+"В режиме ``initialize_only`` запуск останавливается в фазе ``ready`` и сохраняет мир, пока вы его"
+" не освободите. В режиме ``simulate`` запуск переходит в фазу ``active`` и продвигается такт за "
+"тактом, пока не выполнится условие остановки."
+
+#: ../../source/harmony/index.rst:88
+msgid "Key Terms"
+msgstr "Основные понятия"
+
+#: ../../source/harmony/index.rst:110
+msgid ""
+"Logical name of a CARLA server, such as ``carla``. The scenario names a participant and the "
+"deployment settings map it to a host and port."
+msgstr ""
+"Логическое имя сервера CARLA, например ``carla``. Сценарий называет участника, а настройки "
+"развертывания сопоставляют его с хостом и портом."
+
+#: ../../source/harmony/index.rst:95
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/index.rst:58
+msgid ""
+"Message router on port 7447. Carries sensor samples, service outputs, commands and checkpoints "
+"between components."
+msgstr ""
+"Маршрутизатор сообщений на порту 7447. Передаёт данные датчиков, выходные данные сервисов, "
+"команды и контрольные точки между компонентами."
+
+#: ../../source/harmony/index.rst:117
+msgid "Named application on an entity with typed input and output ports. See :doc:`custom-service`."
+msgstr ""
+"Именованное приложение на сущности с типизированными входными и выходными портами. См. :doc"
+":`custom-service`."
+
+#: ../../source/harmony/index.rst:113
+msgid "One execution of a scenario, identified by a run ID."
+msgstr "Одно выполнение сценария с собственным ID запуска."
+
+#: ../../source/harmony/index.rst:115
+msgid "One fixed simulation step. Tick 0 is the first confirmed world state."
+msgstr "Один фиксированный шаг симуляции. Такт 0 - первое подтверждённое состояние мира."
+
+#: ../../source/harmony/index.rst:103
+msgid ""
+"Optional ``run.yaml`` for one submission: execution mode, stop condition, limits, timeouts and "
+"recording. See :doc:`run-settings`."
+msgstr ""
+"Необязательный ``run.yaml`` для одной отправки: режим выполнения, условие остановки, ограничения,"
+" тайм-ауты и запись. См. :doc:`run-settings`."
+
+#: ../../source/harmony/index.rst:64
+msgid "Optional. Records runs into archives and answers replay and resume requests."
+msgstr ""
+"Необязательный компонент. Записывает запуски в архивы и отвечает на запросы воспроизведения и "
+"продолжения."
+
+#: ../../source/harmony/index.rst:109
+msgid "Participant"
+msgstr "Участник"
+
+#: ../../source/harmony/index.rst:120
+msgid "Recorded data of one run. See :doc:`recording`."
+msgstr "Записанные данные одного запуска. См. :doc:`recording`."
+
+#: ../../source/harmony/index.rst:47
+msgid "Responsibility"
+msgstr "Ответственность"
+
+#: ../../source/harmony/index.rst:112
+msgid "Run"
+msgstr "Запуск"
+
+#: ../../source/harmony/index.rst:102
+msgid "Run settings"
+msgstr "Настройки запуска"
+
+#: ../../source/harmony/index.rst:122
+msgid "Saved state of the world and services at one tick. A new run can start from it."
+msgstr "Сохранённое состояние мира и сервисов на одном такте. С неё можно начать новый запуск."
+
+#: ../../source/harmony/index.rst:96
+msgid "Scenario"
+msgstr "Сценарий"
+
+#: ../../source/harmony/index.rst:116
+msgid "Service"
+msgstr "Сервис"
+
+#: ../../source/harmony/index.rst:14
+msgid "Start with :doc:`installation`, then follow :doc:`first-run` and :doc:`services-run`."
+msgstr ""
+"Начните с :doc:`установки <installation>`, затем пройдите руководства :doc:`«Первый запуск "
+"Harmony» <first-run>` и :doc:`«Управление транспортным средством с помощью сервисов» <services-"
+"run>`."
+
+#: ../../source/harmony/index.rst:54
+msgid "Temporal"
+msgstr "Temporal"
+
+#: ../../source/harmony/index.rst:94
+msgid "Term"
+msgstr "Понятие"
+
+#: ../../source/harmony/index.rst:67
+msgid "The CARLA 1.0 server. Harmony connects to it as a client."
+msgstr "Сервер CARLA 1.0. Harmony подключается к нему как клиент."
+
+#: ../../source/harmony/index.rst:75
+msgid ""
+"The run goes through the ``preparing`` and ``initializing`` phases. The Execution Worker reserves"
+" the CARLA server, checks the assigned Agent Runtimes and executes the initialization tasks."
+msgstr ""
+"Запуск проходит фазы ``preparing`` и ``initializing``. Execution Worker резервирует сервер CARLA,"
+" проверяет назначенные Agent Runtime и выполняет задачи инициализации."
+
+#: ../../source/harmony/index.rst:114
+msgid "Tick"
+msgstr "Такт"
+
+#: ../../source/harmony/index.rst:18
+msgid "What Harmony Does"
+msgstr "Что делает Harmony"
+
+#: ../../source/harmony/index.rst:97
+msgid ""
+"YAML document that describes the world, the entities and an optional completion goal. See "
+":doc:`scenarios`."
+msgstr ""
+"YAML-документ, который описывает мир, сущности и необязательную цель завершения. См. "
+":doc:`scenarios`."
+
+#: ../../source/harmony/index.rst:85
+#, python-brace-format
+msgid "You follow the run by polling ``GET /v1/runs/{run_id}``."
+msgstr "Ход запуска отслеживается опросом ``GET /v1/runs/{run_id}``."
+
+#: ../../source/harmony/index.rst:72
+msgid ""
+"You send a scenario to ``POST /v1/runs``. The API merges and validates the files, compiles an "
+"execution plan and starts a run. The response contains the run ID."
+msgstr ""
+"Вы отправляете сценарий в ``POST /v1/runs``. API объединяет и проверяет файлы, компилирует план "
+"выполнения и начинает запуск. Ответ содержит ID запуска."
+
+#: ../../source/harmony/index.rst:57
+msgid "Zenoh"
+msgstr "Zenoh"
+
+#: ../../source/harmony/index.rst:106
+msgid ""
+"``harmony.yaml`` of the deployment: CARLA connections, runtime assignments, execution policy and "
+"archive settings. See :doc:`reference`."
+msgstr ""
+"``harmony.yaml`` развертывания: подключения CARLA, назначения сред выполнения, политика "
+"выполнения и настройки архива. См. :doc:`reference`."
+

@@ -1,0 +1,580 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/run-settings.rst:131 ../../source/harmony/run-settings.rst:139
+#: ../../source/harmony/run-settings.rst:145
+msgid "30 s"
+msgstr "30 с"
+
+#: ../../source/harmony/run-settings.rst:142
+msgid "300 s"
+msgstr "300 с"
+
+#: ../../source/harmony/run-settings.rst:112
+msgid ""
+"A long simulation therefore needs a higher ``limits.max_ticks`` and, if it runs for more than "
+"five minutes of real time, a longer ``timeouts.active_wall``."
+msgstr ""
+"Поэтому для длинной симуляции нужен больший ``limits.max_ticks``, а если она длится дольше пяти "
+"минут реального времени, то и больший ``timeouts.active_wall``."
+
+#: ../../source/harmony/run-settings.rst:225
+#, python-brace-format
+msgid ""
+"A rule is ``store``, ``exclude`` or ``{mode: reconstruct, adapter: world-checkpoint}``. The "
+"reconstruct mode does not store entity poses but rebuilds them from checkpoints during replay. "
+"Entity and sensor rules can be narrowed by type or ID. The most specific rule wins:"
+msgstr ""
+"Правило - это ``store``, ``exclude`` или ``{mode: reconstruct, adapter: world-checkpoint}``. "
+"Режим восстановления не сохраняет позы сущностей, а восстанавливает их из контрольных точек при "
+"воспроизведении. Правила для сущностей и датчиков можно сузить по типу или ID. Действует самое "
+"конкретное правило:"
+
+#: ../../source/harmony/run-settings.rst:285
+#, python-brace-format
+msgid ""
+"A scenario without a goal defaults to ``initialize_only``. Add ``execution: {mode: simulate}`` to"
+" use ``end_tick`` or ``end_sim_time``."
+msgstr ""
+"Сценарий без цели по умолчанию выполняется в режиме ``initialize_only``. Добавьте ``execution: "
+"{mode: simulate}``, чтобы использовать ``end_tick`` или ``end_sim_time``."
+
+#: ../../source/harmony/run-settings.rst:283
+msgid "Add a ``completion_goal`` or choose another stop condition."
+msgstr "Добавьте ``completion_goal`` или выберите другое условие остановки."
+
+#: ../../source/harmony/run-settings.rst:293
+msgid "Add a rule or use another profile."
+msgstr "Добавьте правило или используйте другой профиль."
+
+#: ../../source/harmony/run-settings.rst:75
+msgid "After the tick given in ``stop.end_tick``."
+msgstr "После такта, указанного в ``stop.end_tick``."
+
+#: ../../source/harmony/run-settings.rst:19
+msgid "All sections are optional:"
+msgstr "Все разделы необязательны:"
+
+#: ../../source/harmony/run-settings.rst:77
+msgid "At the simulation time given in ``stop.end_sim_time_ns``, in nanoseconds."
+msgstr "В момент времени симуляции, указанный в ``stop.end_sim_time_ns``, в наносекундах."
+
+#: ../../source/harmony/run-settings.rst:39
+msgid "Behavior"
+msgstr "Поведение"
+
+#: ../../source/harmony/run-settings.rst:127
+msgid "Budget"
+msgstr "Бюджет"
+
+#: ../../source/harmony/run-settings.rst:41
+#, python-brace-format
+msgid ""
+"Build the world and stay in the ``ready`` phase until the run is released. No simulation ticks "
+"are driven. The world must be released with ``POST /v1/runs/{run_id}/release``."
+msgstr ""
+"Построить мир и оставаться в фазе ``ready``, пока запуск не освобождён. Такты симуляции не "
+"выполняются. Мир нужно освободить запросом ``POST /v1/runs/{run_id}/release``."
+
+#: ../../source/harmony/run-settings.rst:45
+msgid ""
+"Build the world, then drive it tick by tick in the ``active`` phase until the stop condition. "
+"Requires a synchronous world and a synchronous Traffic Manager."
+msgstr ""
+"Построить мир, затем вести его такт за тактом в фазе ``active`` до условия остановки. Требует "
+"синхронного мира и синхронного Traffic Manager."
+
+#: ../../source/harmony/run-settings.rst:137
+msgid "Checking runtimes, starting the archive and confirming the first frame."
+msgstr "Проверка сред выполнения, запуск архива и подтверждение первого кадра."
+
+#: ../../source/harmony/run-settings.rst:272
+msgid "Common Errors"
+msgstr "Частые ошибки"
+
+#: ../../source/harmony/run-settings.rst:212
+msgid "Control commands"
+msgstr "Команды управления"
+
+#: ../../source/harmony/run-settings.rst:217
+msgid "Control results"
+msgstr "Результаты управления"
+
+#: ../../source/harmony/run-settings.rst:128
+msgid "Default"
+msgstr "По умолчанию"
+
+#: ../../source/harmony/run-settings.rst:130
+msgid "Each CARLA client operation, including connecting and loading the map."
+msgstr "Каждая операция клиента CARLA, включая подключение и загрузку карты."
+
+#: ../../source/harmony/run-settings.rst:175
+msgid ""
+"Each profile sets the default for every optional stream. Checkpoints and the run's own lifecycle "
+"records are always kept."
+msgstr ""
+"Каждый профиль задаёт значение по умолчанию для всех необязательных потоков. Контрольные точки и "
+"собственные записи жизненного цикла запуска сохраняются всегда."
+
+#: ../../source/harmony/run-settings.rst:187
+msgid "Entity poses"
+msgstr "Позы сущностей"
+
+#: ../../source/harmony/run-settings.rst:246
+msgid "Examples"
+msgstr "Примеры"
+
+#: ../../source/harmony/run-settings.rst:30
+msgid "Execution Mode"
+msgstr "Режим выполнения"
+
+#: ../../source/harmony/run-settings.rst:102 ../../source/harmony/run-settings.rst:126
+#: ../../source/harmony/run-settings.rst:160
+msgid "Field"
+msgstr "Поле"
+
+#: ../../source/harmony/run-settings.rst:281
+msgid "Fix"
+msgstr "Исправление"
+
+#: ../../source/harmony/run-settings.rst:2
+msgid "Harmony Run Settings"
+msgstr "Настройки запуска Harmony"
+
+#: ../../source/harmony/run-settings.rst:274
+msgid "Invalid run settings are rejected with HTTP 422 before anything is started."
+msgstr "Некорректные настройки запуска отклоняются с HTTP 422 до того, как что-либо будет запущено."
+
+#: ../../source/harmony/run-settings.rst:147
+msgid ""
+"Large worlds or slow machines may need a longer ``carla_connect`` and ``batch``. The example in "
+":doc:`services-run` uses ``120s`` and ``300s``."
+msgstr ""
+"Большим мирам и медленным машинам может понадобиться больший ``carla_connect`` и ``batch``. В "
+"примере из руководства :doc:`«Управление транспортным средством с помощью сервисов» <services-"
+"run>` используются ``120s`` и ``300s``."
+
+#: ../../source/harmony/run-settings.rst:92
+msgid "Limits"
+msgstr "Ограничения"
+
+#: ../../source/harmony/run-settings.rst:94
+msgid ""
+"Limits are safety caps for ``simulate`` runs. They are separate from the planned stop: a run that"
+" hits a limit ends as ``failed`` with the stop reason ``limit`` or ``timeout``."
+msgstr ""
+"Ограничения - это предохранители для запусков ``simulate``. Они не связаны с плановой остановкой:"
+" запуск, упёршийся в ограничение, завершается в фазе ``failed`` с причиной остановки ``limit`` "
+"или ``timeout``."
+
+#: ../../source/harmony/run-settings.rst:105
+msgid ""
+"Maximum number of ticks. Default ``2000``, which is 100 simulated seconds at the default 50 ms "
+"step. An explicit ``stop.end_tick`` must not exceed it."
+msgstr ""
+"Максимальное число тактов. По умолчанию ``2000``, то есть 100 секунд симуляции при стандартном "
+"шаге 50 мс. Явно заданный ``stop.end_tick`` не должен его превышать."
+
+#: ../../source/harmony/run-settings.rst:109
+msgid ""
+"Maximum real time of the simulation in seconds. The ``active_wall`` timeout also applies, "
+"whichever is shorter."
+msgstr ""
+"Максимальное реальное время симуляции в секундах. Тайм-аут ``active_wall`` тоже действует, "
+"срабатывает более короткий из них."
+
+#: ../../source/harmony/run-settings.rst:103 ../../source/harmony/run-settings.rst:161
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/run-settings.rst:280
+msgid "Message"
+msgstr "Сообщение"
+
+#: ../../source/harmony/run-settings.rst:38
+msgid "Mode"
+msgstr "Режим"
+
+#: ../../source/harmony/run-settings.rst:133
+msgid "One initialization task, from its first batch to its last, including retries."
+msgstr "Одна задача инициализации, от первого пакета до последнего, включая повторы."
+
+#: ../../source/harmony/run-settings.rst:265
+msgid "Only build the world of a scenario that has a goal:"
+msgstr "Только построить мир сценария, у которого есть цель:"
+
+#: ../../source/harmony/run-settings.rst:166
+msgid "Record and checkpoint every N-th tick, plus tick 0 and the final tick. Default ``1``."
+msgstr ""
+"Записывать данные и контрольные точки каждый N-й такт, а также такт 0 и последний такт. По "
+"умолчанию ``1``."
+
+#: ../../source/harmony/run-settings.rst:151
+msgid "Recording"
+msgstr "Запись"
+
+#: ../../source/harmony/run-settings.rst:153
+msgid ""
+"Recording is off by default. ``recording.enabled: true`` records the run with the Archive Worker."
+" See :doc:`recording` for the archive itself."
+msgstr ""
+"По умолчанию запись выключена. ``recording.enabled: true`` записывает запуск с помощью Archive "
+"Worker. Сам архив описан на странице :doc:`«Запись, воспроизведение и продолжение» <recording>`."
+
+#: ../../source/harmony/run-settings.rst:144
+msgid "Releasing resources after the run."
+msgstr "Освобождение ресурсов после запуска."
+
+#: ../../source/harmony/run-settings.rst:289
+msgid "Remove the limits or simulate the run."
+msgstr "Удалите ограничения или симулируйте запуск."
+
+#: ../../source/harmony/run-settings.rst:186
+msgid "Rule key"
+msgstr "Ключ правила"
+
+#: ../../source/harmony/run-settings.rst:173
+msgid "Rules for individual streams. See below."
+msgstr "Правила для отдельных потоков. См. ниже."
+
+#: ../../source/harmony/run-settings.rst:4
+msgid ""
+"Run settings control one submission without changing the scenario: whether Harmony only builds "
+"the world or also simulates it, when the simulation stops, the limits and timeouts, and what is "
+"recorded. They live in a small YAML file, up to 8 KiB, sent as the ``run`` part of the request:"
+msgstr ""
+"Настройки запуска управляют одной отправкой, не меняя сценарий: только строит ли Harmony мир или "
+"ещё и симулирует его, когда симуляция останавливается, какие действуют ограничения и тайм-ауты и "
+"что записывается. Они хранятся в небольшом YAML-файле размером до 8 КиБ, который передаётся в "
+"части ``run`` запроса:"
+
+#: ../../source/harmony/run-settings.rst:192
+msgid "Sensor samples"
+msgstr "Измерения датчиков"
+
+#: ../../source/harmony/run-settings.rst:207
+msgid "Service diagnostics"
+msgstr "Диагностика сервисов"
+
+#: ../../source/harmony/run-settings.rst:197
+msgid "Service inputs"
+msgstr "Входы сервисов"
+
+#: ../../source/harmony/run-settings.rst:202
+msgid "Service outputs"
+msgstr "Выходы сервисов"
+
+#: ../../source/harmony/run-settings.rst:248
+msgid "Simulate a scenario without a goal for 30 simulated seconds:"
+msgstr "Симулировать сценарий без цели в течение 30 секунд времени симуляции:"
+
+#: ../../source/harmony/run-settings.rst:255
+msgid "Simulate until you release the run, for up to one hour of real time and 100000 ticks:"
+msgstr "Симулировать до освобождения запуска, но не дольше одного часа реального времени и 100000 тактов:"
+
+#: ../../source/harmony/run-settings.rst:62
+msgid "Stop Condition"
+msgstr "Условие остановки"
+
+#: ../../source/harmony/run-settings.rst:182
+msgid "Stream"
+msgstr "Поток"
+
+#: ../../source/harmony/run-settings.rst:141
+msgid "The ``active`` phase of a ``simulate`` run."
+msgstr "Фаза ``active`` запуска ``simulate``."
+
+#: ../../source/harmony/run-settings.rst:82
+msgid ""
+"The default is ``scenario_goal`` for a simulated scenario with a goal and ``manual_release`` "
+"otherwise. ``initialize_only`` accepts only ``manual_release``. Set ``stop.end_tick`` or "
+"``stop.end_sim_time_ns`` only together with its ``when`` value."
+msgstr ""
+"По умолчанию для симулируемого сценария с целью используется ``scenario_goal``, иначе "
+"``manual_release``. ``initialize_only`` допускает только ``manual_release``. Указывайте "
+"``stop.end_tick`` или ``stop.end_sim_time_ns`` только вместе с соответствующим значением "
+"``when``."
+
+#: ../../source/harmony/run-settings.rst:71
+msgid "The run stops"
+msgstr "Запуск останавливается"
+
+#: ../../source/harmony/run-settings.rst:14
+msgid ""
+"The same file can be sent to ``/v1/config/validate``. Validation checks the run settings against "
+"the scenario, for example that a goal exists when the run stops at the goal. The settings Harmony"
+" actually applied are reported under ``effective_settings`` in the run status."
+msgstr ""
+"Тот же файл можно отправить в ``/v1/config/validate``. Проверка сопоставляет настройки запуска со"
+" сценарием, например проверяет, что цель существует, если запуск останавливается по цели. "
+"Фактически применённые настройки отражаются в поле ``effective_settings`` статуса запуска."
+
+#: ../../source/harmony/run-settings.rst:87
+msgid ""
+"The stop is reported as ``stop_reason`` in the run status: ``goal``, ``end_tick``, "
+"``end_sim_time`` or ``stopped`` for a normal finish, and ``limit``, ``timeout``, ``failed`` or "
+"``cancelled`` otherwise."
+msgstr ""
+"Причина остановки отражается в поле ``stop_reason`` статуса запуска: ``goal``, ``end_tick``, "
+"``end_sim_time`` или ``stopped`` при штатном завершении и ``limit``, ``timeout``, ``failed`` или "
+"``cancelled`` в остальных случаях."
+
+#: ../../source/harmony/run-settings.rst:242
+msgid ""
+"This example records every tenth tick, stores the ``front`` camera of ``ego`` but no other "
+"camera, and rebuilds pedestrian poses from checkpoints."
+msgstr ""
+"Этот пример записывает каждый десятый такт, сохраняет камеру ``front`` сущности ``ego``, но не "
+"другие камеры, и восстанавливает позы пешеходов из контрольных точек."
+
+#: ../../source/harmony/run-settings.rst:117
+msgid "Timeouts"
+msgstr "Тайм-ауты"
+
+#: ../../source/harmony/run-settings.rst:119
+msgid ""
+"Timeouts are whole seconds written with an ``s``, such as ``120s``. Omitted values come from the "
+"deployment."
+msgstr ""
+"Тайм-ауты задаются целым числом секунд с суффиксом ``s``, например ``120s``. Неуказанные значения"
+" берутся из развертывания."
+
+#: ../../source/harmony/run-settings.rst:52
+msgid ""
+"Validation does not check the synchronous settings. A ``simulate`` run of an asynchronous world "
+"fails in the ``preparing`` phase, before any actor is spawned. ``world.physics.sync_mode`` and "
+"``traffic_manager.sync_mode`` are ``true`` by default. Do not set them to ``false`` in a "
+"simulated scenario."
+msgstr ""
+"Проверка не контролирует синхронный режим. Запуск ``simulate`` с асинхронным миром завершается "
+"ошибкой в фазе ``preparing``, до создания акторов. ``world.physics.sync_mode`` и "
+"``traffic_manager.sync_mode`` по умолчанию равны ``true``. Не устанавливайте их в ``false`` в "
+"симулируемом сценарии."
+
+#: ../../source/harmony/run-settings.rst:70
+msgid "Value"
+msgstr "Значение"
+
+#: ../../source/harmony/run-settings.rst:73
+msgid "When the scenario's ``completion_goal`` is met. Requires a goal."
+msgstr "Когда выполнена ``completion_goal`` сценария. Требует цели."
+
+#: ../../source/harmony/run-settings.rst:80
+#, python-brace-format
+msgid "When you call ``POST /v1/runs/{run_id}/release``."
+msgstr "Когда вы вызываете ``POST /v1/runs/{run_id}/release``."
+
+#: ../../source/harmony/run-settings.rst:49
+msgid ""
+"Without ``mode``, a scenario with a completion goal is simulated and a scenario without one is "
+"only initialized."
+msgstr ""
+"Если ``mode`` не задан, сценарий с целью завершения симулируется, а сценарий без цели только "
+"инициализируется."
+
+#: ../../source/harmony/run-settings.rst:291
+msgid "Write timeouts with a unit, such as ``90s``."
+msgstr "Записывайте тайм-ауты с единицей измерения, например ``90s``."
+
+#: ../../source/harmony/run-settings.rst:140
+msgid "``active_wall``"
+msgstr "``active_wall``"
+
+#: ../../source/harmony/run-settings.rst:132
+msgid "``batch``"
+msgstr "``batch``"
+
+#: ../../source/harmony/run-settings.rst:129
+msgid "``carla_connect``"
+msgstr "``carla_connect``"
+
+#: ../../source/harmony/run-settings.rst:143
+msgid "``cleanup``"
+msgstr "``cleanup``"
+
+#: ../../source/harmony/run-settings.rst:216
+msgid "``controls.commands``"
+msgstr "``controls.commands``"
+
+#: ../../source/harmony/run-settings.rst:221
+msgid "``controls.results``"
+msgstr "``controls.results``"
+
+#: ../../source/harmony/run-settings.rst:223
+msgid "``custom`` stores nothing by default and requires at least one rule."
+msgstr "``custom`` по умолчанию ничего не сохраняет и требует хотя бы одного правила."
+
+#: ../../source/harmony/run-settings.rst:76
+msgid "``end_sim_time``"
+msgstr "``end_sim_time``"
+
+#: ../../source/harmony/run-settings.rst:74
+msgid "``end_tick``"
+msgstr "``end_tick``"
+
+#: ../../source/harmony/run-settings.rst:191
+msgid "``entities.default``"
+msgstr "``entities.default``"
+
+#: ../../source/harmony/run-settings.rst:172
+msgid "``entities``, ``sensors``, ``services``, ``controls``"
+msgstr "``entities``, ``sensors``, ``services``, ``controls``"
+
+#: ../../source/harmony/run-settings.rst:57
+msgid ""
+"``execution.batch_size`` and ``execution.max_parallel_batches`` override the deployment's "
+"initialization batching: how many items, such as actors, go into one request to CARLA and how "
+"many requests run at the same time."
+msgstr ""
+"``execution.batch_size`` и ``execution.max_parallel_batches`` переопределяют пакетирование "
+"инициализации из развертывания: сколько элементов, например акторов, входит в один запрос к CARLA"
+" и сколько запросов выполняется одновременно."
+
+#: ../../source/harmony/run-settings.rst:284
+msgid "``execution.mode: initialize_only requires manual_release.``"
+msgstr "``execution.mode: initialize_only requires manual_release.``"
+
+#: ../../source/harmony/run-settings.rst:32
+msgid "``execution.mode`` selects what the run does after the world is built."
+msgstr "``execution.mode`` определяет, что делает запуск после построения мира."
+
+#: ../../source/harmony/run-settings.rst:135
+msgid "``execution_policy.timeout_ns`` of the deployment"
+msgstr "``execution_policy.timeout_ns`` развертывания"
+
+#: ../../source/harmony/run-settings.rst:185
+msgid "``full``"
+msgstr "``full``"
+
+#: ../../source/harmony/run-settings.rst:40
+msgid "``initialize_only``"
+msgstr "``initialize_only``"
+
+#: ../../source/harmony/run-settings.rst:288
+msgid "``limits require execution.mode: simulate.``"
+msgstr "``limits require execution.mode: simulate.``"
+
+#: ../../source/harmony/run-settings.rst:104
+msgid "``limits.max_ticks``"
+msgstr "``limits.max_ticks``"
+
+#: ../../source/harmony/run-settings.rst:108
+msgid "``limits.max_wall_seconds``"
+msgstr "``limits.max_wall_seconds``"
+
+#: ../../source/harmony/run-settings.rst:79
+msgid "``manual_release``"
+msgstr "``manual_release``"
+
+#: ../../source/harmony/run-settings.rst:183
+msgid "``minimal``"
+msgstr "``minimal``"
+
+#: ../../source/harmony/run-settings.rst:136
+msgid "``preparation``"
+msgstr "``preparation``"
+
+#: ../../source/harmony/run-settings.rst:162
+msgid "``profile``"
+msgstr "``profile``"
+
+#: ../../source/harmony/run-settings.rst:292
+msgid "``recording.profile: custom requires at least one stream rule.``"
+msgstr "``recording.profile: custom requires at least one stream rule.``"
+
+#: ../../source/harmony/run-settings.rst:72
+msgid "``scenario_goal``"
+msgstr "``scenario_goal``"
+
+#: ../../source/harmony/run-settings.rst:196
+msgid "``sensors.default``"
+msgstr "``sensors.default``"
+
+#: ../../source/harmony/run-settings.rst:211
+msgid "``services.diagnostics``"
+msgstr "``services.diagnostics``"
+
+#: ../../source/harmony/run-settings.rst:201
+msgid "``services.inputs``"
+msgstr "``services.inputs``"
+
+#: ../../source/harmony/run-settings.rst:206
+msgid "``services.outputs``"
+msgstr "``services.outputs``"
+
+#: ../../source/harmony/run-settings.rst:44
+msgid "``simulate``"
+msgstr "``simulate``"
+
+#: ../../source/harmony/run-settings.rst:184
+msgid "``standard``"
+msgstr "``standard``"
+
+#: ../../source/harmony/run-settings.rst:163
+msgid "``standard`` (default), ``minimal``, ``full`` or ``custom``. See the table below."
+msgstr "``standard`` (по умолчанию), ``minimal``, ``full`` или ``custom``. См. таблицу ниже."
+
+#: ../../source/harmony/run-settings.rst:165
+msgid "``step``"
+msgstr "``step``"
+
+#: ../../source/harmony/run-settings.rst:282
+msgid "``stop.when: scenario_goal requires a scenario completion goal.``"
+msgstr "``stop.when: scenario_goal requires a scenario completion goal.``"
+
+#: ../../source/harmony/run-settings.rst:64
+msgid "``stop.when`` decides when a ``simulate`` run finishes normally."
+msgstr "``stop.when`` определяет, когда запуск ``simulate`` завершается штатно."
+
+#: ../../source/harmony/run-settings.rst:168
+msgid "``stop_on_write_error``"
+msgstr "``stop_on_write_error``"
+
+#: ../../source/harmony/run-settings.rst:290
+msgid "``timeouts.batch: Input should be a valid string``"
+msgstr "``timeouts.batch: Input should be a valid string``"
+
+#: ../../source/harmony/run-settings.rst:169
+msgid ""
+"``true`` (default) stops recording on the first lost write. The simulation continues either way "
+"and the archive ends as ``incomplete``."
+msgstr ""
+"``true`` (по умолчанию) останавливает запись при первой потерянной записи. Симуляция в любом "
+"случае продолжается, а архив завершается со статусом ``incomplete``."
+
+#: ../../source/harmony/run-settings.rst:188 ../../source/harmony/run-settings.rst:193
+#: ../../source/harmony/run-settings.rst:194 ../../source/harmony/run-settings.rst:198
+#: ../../source/harmony/run-settings.rst:199 ../../source/harmony/run-settings.rst:203
+#: ../../source/harmony/run-settings.rst:208 ../../source/harmony/run-settings.rst:209
+#: ../../source/harmony/run-settings.rst:213 ../../source/harmony/run-settings.rst:218
+msgid "no"
+msgstr "нет"
+
+#: ../../source/harmony/run-settings.rst:189 ../../source/harmony/run-settings.rst:190
+#: ../../source/harmony/run-settings.rst:195 ../../source/harmony/run-settings.rst:200
+#: ../../source/harmony/run-settings.rst:204 ../../source/harmony/run-settings.rst:205
+#: ../../source/harmony/run-settings.rst:210 ../../source/harmony/run-settings.rst:214
+#: ../../source/harmony/run-settings.rst:215 ../../source/harmony/run-settings.rst:219
+#: ../../source/harmony/run-settings.rst:220
+msgid "yes"
+msgstr "да"
+

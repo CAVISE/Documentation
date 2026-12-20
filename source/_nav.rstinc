@@ -27,6 +27,22 @@
 
 .. toctree::
    :hidden:
+   :maxdepth: 1
+   :caption: Harmony
+
+   Overview <harmony/index>
+   Installation <harmony/installation>
+   First Run <harmony/first-run>
+   Drive with Services <harmony/services-run>
+   Writing Scenarios <harmony/scenarios>
+   Run Settings <harmony/run-settings>
+   Recording and Resume <harmony/recording>
+   Writing a Service <harmony/custom-service>
+   API and Configuration <harmony/reference>
+   Troubleshooting <harmony/troubleshooting>
+
+.. toctree::
+   :hidden:
    :maxdepth: 2
    :caption: Reference
 

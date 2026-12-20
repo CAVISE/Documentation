@@ -1,0 +1,336 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/custom-service.rst:319
+msgid "A service cannot read another service's ``vehicle_control`` output."
+msgstr "Сервис не может читать выход ``vehicle_control`` другого сервиса."
+
+#: ../../source/harmony/custom-service.rst:315
+msgid "A service has exactly one input. Services that need several sources are not supported yet."
+msgstr "У сервиса ровно один вход. Сервисы, которым нужно несколько источников, пока не поддерживаются."
+
+#: ../../source/harmony/custom-service.rst:25
+msgid "A service is a Python class with three methods:"
+msgstr "Сервис - это класс Python с тремя методами:"
+
+#: ../../source/harmony/custom-service.rst:4
+msgid ""
+"A service is your code that takes part in a simulation: it reads sensor data or the output of "
+"another service at each tick and publishes data or vehicle commands. Services run in an Agent "
+"Runtime, a separate container connected to Harmony through Zenoh. This page builds a small "
+"control service, tests it without a simulator, packages it into a runtime image and uses it in a "
+"scenario."
+msgstr ""
+"Сервис - это ваш код, который участвует в симуляции: на каждом такте он читает данные датчика или"
+" выход другого сервиса и публикует данные или команды управления транспортным средством. Сервисы "
+"работают в Agent Runtime - отдельном контейнере, подключённом к Harmony через Zenoh. На этой "
+"странице создаётся небольшой сервис управления, он тестируется без симулятора, упаковывается в "
+"образ среды выполнения и используется в сценарии."
+
+#: ../../source/harmony/custom-service.rst:326
+msgid ""
+"A service that keeps state between ticks, such as a filter or a counter, must save and restore "
+"that state for checkpoints, or a resumed run would start it from scratch. Set "
+"``checkpoint_version`` to a positive integer and implement two methods:"
+msgstr ""
+"Сервис, который хранит состояние между тактами, например фильтр или счётчик, должен сохранять и "
+"восстанавливать это состояние для контрольных точек, иначе продолженный запуск начнёт его с нуля."
+" Задайте ``checkpoint_version`` положительным целым числом и реализуйте два метода:"
+
+#: ../../source/harmony/custom-service.rst:50
+msgid ""
+"An output is either ``PortData`` (a stamp, a schema ID and the payload bytes) or "
+"``VehicleCommand`` (a stamp, ``throttle`` and ``brake`` between 0 and 1, and ``steer`` between -1"
+" and 1, positive to the right)."
+msgstr ""
+"Выход - это либо ``PortData`` (метка, ID схемы и байты данных), либо ``VehicleCommand`` (метка, "
+"``throttle`` и ``brake`` от 0 до 1 и ``steer`` от -1 до 1, положительное значение - вправо)."
+
+#: ../../source/harmony/custom-service.rst:281
+msgid "Assign Services to Runtimes"
+msgstr "Назначение сервисов средам выполнения"
+
+#: ../../source/harmony/custom-service.rst:283
+msgid "Assign the service to a runtime in the deployment settings used by the API:"
+msgstr "Назначьте сервис среде выполнения в настройках развертывания, которые использует API:"
+
+#: ../../source/harmony/custom-service.rst:232
+msgid ""
+"Build ``harmony-runtime:local`` as in :doc:`services-run`, then build your image from the "
+"directory that contains ``my-runtime``:"
+msgstr ""
+"Соберите ``harmony-runtime:local``, как в руководстве :doc:`«Управление транспортным средством с "
+"помощью сервисов» <services-run>`, затем соберите свой образ из каталога, в котором находится "
+"``my-runtime``:"
+
+#: ../../source/harmony/custom-service.rst:222
+msgid "Build the Runtime Image"
+msgstr "Сборка образа среды выполнения"
+
+#: ../../source/harmony/custom-service.rst:41
+msgid "Called once at the end, also after a failed start. Release resources here."
+msgstr "Вызывается один раз в конце, в том числе после неудачного запуска. Здесь освобождайте ресурсы."
+
+#: ../../source/harmony/custom-service.rst:34
+msgid "Called once before the first tick. Open files, load models or connect to devices here."
+msgstr ""
+"Вызывается один раз перед первым тактом. Здесь открывайте файлы, загружайте модели или "
+"подключайтесь к устройствам."
+
+#: ../../source/harmony/custom-service.rst:37
+msgid ""
+"Called with the received data by input name. Returns outputs by output name. Each output must use"
+" the stamp given in ``stamps`` for its name. Leave an output out of the result to publish nothing"
+" on it."
+msgstr ""
+"Вызывается с полученными данными по именам входов. Возвращает выходы по именам выходов. Каждый "
+"выход должен использовать метку из ``stamps`` для своего имени. Чтобы ничего не публиковать на "
+"выходе, не включайте его в результат."
+
+#: ../../source/harmony/custom-service.rst:11
+msgid "Complete :doc:`services-run` first. It starts the reference runtime that this page extends."
+msgstr ""
+"Сначала пройдите руководство :doc:`«Управление транспортным средством с помощью сервисов» "
+"<services-run>`. Там запускается эталонная среда выполнения, которую расширяет эта страница."
+
+#: ../../source/harmony/custom-service.rst:313
+msgid "Current Limits"
+msgstr "Текущие ограничения"
+
+#: ../../source/harmony/custom-service.rst:254
+msgid "Declare the service on a vehicle that carries an IMU, and let it drive:"
+msgstr "Объявите сервис на транспортном средстве с IMU и дайте ему вести машину:"
+
+#: ../../source/harmony/custom-service.rst:224
+msgid "Extend the reference runtime image. ``my-runtime/Dockerfile``:"
+msgstr "Расширьте образ эталонной среды выполнения. ``my-runtime/Dockerfile``:"
+
+#: ../../source/harmony/custom-service.rst:17
+msgid ""
+"For each tick, Harmony publishes the sensor samples due at that tick. The runtime passes each "
+"service the data of its input and calls ``process``. The service returns its outputs. Harmony "
+"waits until every service due at the tick has finished, applies the vehicle commands, and only "
+"then advances CARLA by one step. A command computed from tick N therefore acts on the step from N"
+" to N + 1, and within the run's timeouts the result does not depend on how long ``process`` "
+"takes."
+msgstr ""
+"На каждом такте Harmony публикует измерения датчиков, которые приходятся на этот такт. Среда "
+"выполнения передаёт каждому сервису данные его входа и вызывает ``process``. Сервис возвращает "
+"свои выходы. Harmony ждёт, пока завершатся все сервисы этого такта, применяет команды управления "
+"и только после этого продвигает CARLA на один шаг. Поэтому команда, вычисленная по такту N, "
+"действует на шаге от N к N + 1, и в пределах тайм-аутов запуска результат не зависит от того, "
+"сколько времени занимает ``process``."
+
+#: ../../source/harmony/custom-service.rst:15
+msgid "How a Service Is Called"
+msgstr "Как вызывается сервис"
+
+#: ../../source/harmony/custom-service.rst:54
+msgid "If ``process`` raises an exception, the runtime reports the service as failed and the run fails."
+msgstr ""
+"Если ``process`` выбрасывает исключение, среда выполнения сообщает о сбое сервиса, и запуск "
+"завершается ошибкой."
+
+#: ../../source/harmony/custom-service.rst:217
+msgid ""
+"It is the standard entry point with one more factory. ``RuntimeHost`` answers Harmony's "
+"availability checks with the registered types, so a scenario that uses an unknown type fails "
+"before CARLA is touched."
+msgstr ""
+"Это стандартная точка входа с одной дополнительной фабрикой. ``RuntimeHost`` отвечает на проверки"
+" доступности Harmony с учётом зарегистрированных типов, поэтому сценарий с неизвестным типом "
+"завершится ошибкой до обращения к CARLA."
+
+#: ../../source/harmony/custom-service.rst:31
+msgid "Method"
+msgstr "Метод"
+
+#: ../../source/harmony/custom-service.rst:32
+msgid "Purpose"
+msgstr "Назначение"
+
+#: ../../source/harmony/custom-service.rst:171
+msgid "Register the Service"
+msgstr "Регистрация сервиса"
+
+#: ../../source/harmony/custom-service.rst:162
+msgid ""
+"Run it with the Harmony environment, from the **Harmony repository root**. The project uses `uv "
+"<https://docs.astral.sh/uv/>`_:"
+msgstr ""
+"Запустите тест в окружении Harmony из **корня репозитория Harmony**. Проект использует `uv "
+"<https://docs.astral.sh/uv/>`_:"
+
+#: ../../source/harmony/custom-service.rst:324
+msgid "Services with State"
+msgstr "Сервисы с состоянием"
+
+#: ../../source/harmony/custom-service.rst:317
+msgid ""
+"Services with an ``instance_id`` cannot receive ``settings`` from the scenario. Use separate "
+"application types or configure the image."
+msgstr ""
+"Сервисы с ``instance_id`` не могут получать ``settings`` из сценария. Используйте отдельные типы "
+"приложений или настраивайте образ."
+
+#: ../../source/harmony/custom-service.rst:298
+msgid "Start the Runtime"
+msgstr "Запуск среды выполнения"
+
+#: ../../source/harmony/custom-service.rst:300
+msgid "Start your image in place of the reference runtime, from the **Harmony repository root**:"
+msgstr "Запустите свой образ вместо эталонной среды выполнения из **корня репозитория Harmony**:"
+
+#: ../../source/harmony/custom-service.rst:127
+msgid "Test It Without a Simulator"
+msgstr "Тестирование без симулятора"
+
+#: ../../source/harmony/custom-service.rst:239
+msgid ""
+"The base image contains Python 3.12, Zenoh, pydantic, ``harmony_contracts`` and ``agent_runtime``"
+" in the virtual environment ``/app/.venv``. It runs as an unprivileged user. To add a dependency "
+"of your services, install it into that environment as ``root`` before the ``ENTRYPOINT`` line:"
+msgstr ""
+"Базовый образ содержит Python 3.12, Zenoh, pydantic, ``harmony_contracts`` и ``agent_runtime`` в "
+"виртуальном окружении ``/app/.venv``. Он работает от непривилегированного пользователя. Чтобы "
+"добавить зависимость своих сервисов, установите её в это окружение от имени ``root`` перед "
+"строкой ``ENTRYPOINT``:"
+
+#: ../../source/harmony/custom-service.rst:356
+msgid ""
+"The component ID is ``service:`` followed by the instance ID, and the state version is "
+"``checkpoint_version``. The payload must be JSON. Increase ``checkpoint_version`` when the state "
+"format changes: Harmony refuses to restore a checkpoint saved with another version."
+msgstr ""
+"ID компонента - это ``service:`` и ID экземпляра, а версия состояния - ``checkpoint_version``. "
+"Данные должны быть в формате JSON. Увеличивайте ``checkpoint_version`` при изменении формата "
+"состояния: Harmony отказывается восстанавливать контрольную точку, сохранённую с другой версией."
+
+#: ../../source/harmony/custom-service.rst:118
+msgid ""
+"The constructor checks the declared ports, so a scenario that wires the service wrongly fails "
+"when the run starts instead of at the first tick. ``ImuReading`` decodes the "
+"``harmony/imu/flu/v1`` payload. Other sensor payloads have decoders in "
+"``harmony_contracts.sensor_payloads``."
+msgstr ""
+"Конструктор проверяет объявленные порты, поэтому сценарий с неверным подключением сервиса "
+"завершится ошибкой при старте запуска, а не на первом такте. ``ImuReading`` декодирует данные "
+"``harmony/imu/flu/v1``. Декодеры данных других датчиков находятся в "
+"``harmony_contracts.sensor_payloads``."
+
+#: ../../source/harmony/custom-service.rst:60
+msgid ""
+"The example service ``imu_cruise`` reads the vehicle's IMU and drives forward: it sets the "
+"throttle to 0.4 while the forward acceleration is below 0.5 m/s² and coasts above it. Create a "
+"directory for your runtime next to the Harmony repository:"
+msgstr ""
+"Сервис из примера ``imu_cruise`` читает IMU транспортного средства и едет вперёд: устанавливает "
+"газ 0,4, пока продольное ускорение меньше 0,5 м/с², и едет накатом, когда больше. Создайте "
+"каталог для своей среды выполнения рядом с репозиторием Harmony:"
+
+#: ../../source/harmony/custom-service.rst:44
+msgid ""
+"The runtime creates services through a *factory*: a callable that receives the service "
+"declaration (``ServiceSpec``) and returns an unstarted service. A class whose constructor takes "
+"the declaration is a factory. ``ServiceSpec`` contains the run, entity and instance IDs, the "
+"application type and the declared input and output ports."
+msgstr ""
+"Среда выполнения создаёт сервисы через *фабрику* - вызываемый объект, который получает объявление"
+" сервиса (``ServiceSpec``) и возвращает незапущенный сервис. Класс, конструктор которого "
+"принимает объявление, является фабрикой. ``ServiceSpec`` содержит ID запуска, сущности и "
+"экземпляра, тип приложения и объявленные входные и выходные порты."
+
+#: ../../source/harmony/custom-service.rst:173
+msgid ""
+"The runtime looks services up by their exact ``application_type``. The standard entry point "
+"registers only the reference services, so your runtime needs its own. "
+"``my_services/__main__.py``:"
+msgstr ""
+"Среда выполнения находит сервисы по точному значению ``application_type``. Стандартная точка "
+"входа регистрирует только эталонные сервисы, поэтому вашей среде выполнения нужна собственная. "
+"``my_services/__main__.py``:"
+
+#: ../../source/harmony/custom-service.rst:309
+msgid ""
+"Then submit the scenario as in :doc:`services-run`. ``check_runtimes`` confirms that ``edge`` can"
+" host ``cruise`` before the world is built."
+msgstr ""
+"Затем отправьте сценарий, как в руководстве :doc:`«Управление транспортным средством с помощью "
+"сервисов» <services-run>`. Этап ``check_runtimes`` подтверждает, что ``edge`` может разместить "
+"``cruise``, до построения мира."
+
+#: ../../source/harmony/custom-service.rst:252
+msgid "Use the Service"
+msgstr "Использование сервиса"
+
+#: ../../source/harmony/custom-service.rst:58
+msgid "Write the Service"
+msgstr "Написание сервиса"
+
+#: ../../source/harmony/custom-service.rst:2
+msgid "Writing a Service"
+msgstr "Написание сервиса"
+
+#: ../../source/harmony/custom-service.rst:129
+msgid ""
+"``AgentHost`` is the part of the runtime that calls a service. A test can drive it with hand-made"
+" samples. ``tests/test_cruise.py``:"
+msgstr ""
+"``AgentHost`` - часть среды выполнения, которая вызывает сервис. Тест может управлять им с "
+"помощью подготовленных вручную измерений. ``tests/test_cruise.py``:"
+
+#: ../../source/harmony/custom-service.rst:123
+msgid ""
+"``checkpoint_version = None`` declares the service stateless. Always set this attribute. See :ref"
+":`harmony-stateful-services` for services with state."
+msgstr ""
+"``checkpoint_version = None`` объявляет сервис не хранящим состояние. Всегда задавайте этот "
+"атрибут. Сервисы с состоянием описаны в разделе :ref:`«Сервисы с состоянием» <harmony-stateful-"
+"services>`."
+
+#: ../../source/harmony/custom-service.rst:40
+msgid "``close()``"
+msgstr "``close()``"
+
+#: ../../source/harmony/custom-service.rst:76
+msgid "``my_services/__init__.py`` can be empty. ``my_services/cruise.py``:"
+msgstr "``my_services/__init__.py`` может быть пустым. ``my_services/cruise.py``:"
+
+#: ../../source/harmony/custom-service.rst:36
+msgid "``process(inputs, stamps)``"
+msgstr "``process(inputs, stamps)``"
+
+#: ../../source/harmony/custom-service.rst:292
+msgid ""
+"``runtime_instances`` lists the runtime IDs of the deployment. ``runtime_assignments`` maps every"
+" service ``instance_id`` to one of them. Several services can share a runtime, and services of "
+"one scenario can be spread over several runtimes. Restart the API after changing the settings."
+msgstr ""
+"``runtime_instances`` перечисляет ID сред выполнения развертывания. ``runtime_assignments`` "
+"сопоставляет каждый ``instance_id`` сервиса с одной из них. Несколько сервисов могут использовать"
+" одну среду выполнения, а сервисы одного сценария можно распределить по нескольким средам. После "
+"изменения настроек перезапустите API."
+
+#: ../../source/harmony/custom-service.rst:33
+msgid "``start()``"
+msgstr "``start()``"
+

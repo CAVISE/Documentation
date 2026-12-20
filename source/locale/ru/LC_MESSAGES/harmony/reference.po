@@ -1,0 +1,801 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/reference.rst:306
+msgid "2000"
+msgstr "2000"
+
+#: ../../source/harmony/reference.rst:211
+msgid "30 s"
+msgstr "30 с"
+
+#: ../../source/harmony/reference.rst:74
+msgid "400"
+msgstr "400"
+
+#: ../../source/harmony/reference.rst:76
+msgid "403"
+msgstr "403"
+
+#: ../../source/harmony/reference.rst:78
+msgid "404"
+msgstr "404"
+
+#: ../../source/harmony/reference.rst:80
+msgid "409"
+msgstr "409"
+
+#: ../../source/harmony/reference.rst:83
+msgid "413"
+msgstr "413"
+
+#: ../../source/harmony/reference.rst:85
+msgid "415"
+msgstr "415"
+
+#: ../../source/harmony/reference.rst:87
+msgid "422"
+msgstr "422"
+
+#: ../../source/harmony/reference.rst:89
+msgid "503"
+msgstr "503"
+
+#: ../../source/harmony/reference.rst:304
+msgid "7233"
+msgstr "7233"
+
+#: ../../source/harmony/reference.rst:302
+msgid "7447"
+msgstr "7447"
+
+#: ../../source/harmony/reference.rst:298
+msgid "8000"
+msgstr "8000"
+
+#: ../../source/harmony/reference.rst:300
+msgid "8233"
+msgstr "8233"
+
+#: ../../source/harmony/reference.rst:145
+msgid "A cancel request is being handled."
+msgstr "Обрабатывается запрос отмены."
+
+#: ../../source/harmony/reference.rst:157
+msgid ""
+"A final phase means Harmony has stopped working on the run. Check ``cleanup_pending`` to see "
+"whether every resource was released."
+msgstr ""
+"Конечная фаза означает, что Harmony закончил работу над запуском. Проверьте ``cleanup_pending``, "
+"чтобы узнать, освобождены ли все ресурсы."
+
+#: ../../source/harmony/reference.rst:263 ../../source/harmony/reference.rst:275
+msgid "API"
+msgstr "API"
+
+#: ../../source/harmony/reference.rst:269
+msgid "API, Execution Worker"
+msgstr "API, Execution Worker"
+
+#: ../../source/harmony/reference.rst:266
+msgid "API, workers"
+msgstr "API, исполнители"
+
+#: ../../source/harmony/reference.rst:272
+msgid "API, workers, runtimes"
+msgstr "API, исполнители, среды выполнения"
+
+#: ../../source/harmony/reference.rst:279 ../../source/harmony/reference.rst:282
+msgid "Agent Runtime"
+msgstr "Agent Runtime"
+
+#: ../../source/harmony/reference.rst:12
+msgid "All endpoints are under ``/v1`` on port 8000."
+msgstr "Все эндпоинты находятся под ``/v1`` на порту 8000."
+
+#: ../../source/harmony/reference.rst:204
+msgid "CARLA RPC port."
+msgstr "RPC-порт CARLA."
+
+#: ../../source/harmony/reference.rst:307
+msgid "CARLA RPC, on the CARLA host."
+msgstr "RPC CARLA, на хосте CARLA."
+
+#: ../../source/harmony/reference.rst:30
+msgid ""
+"Cancel a run that is still preparing, initializing or active. A run in ``ready`` must be released"
+" instead, and cancel returns HTTP 409."
+msgstr ""
+"Отменить запуск, который ещё готовится, инициализируется или активен. Запуск в фазе ``ready`` "
+"нужно освободить, а запрос отмены вернёт для него HTTP 409."
+
+#: ../../source/harmony/reference.rst:103
+msgid "Content"
+msgstr "Содержимое"
+
+#: ../../source/harmony/reference.rst:77
+msgid "Cross-origin browser request."
+msgstr "Межсайтовый запрос из браузера."
+
+#: ../../source/harmony/reference.rst:107
+msgid ""
+"Current or failed initialization ``stage``, its time budget, and the availability of each "
+"assigned runtime under ``runtimes``."
+msgstr ""
+"Текущий или неудавшийся этап инициализации ``stage``, его бюджет времени и доступность каждой "
+"назначенной среды выполнения в ``runtimes``."
+
+#: ../../source/harmony/reference.rst:28
+msgid "Current status of a run."
+msgstr "Текущий статус запуска."
+
+#: ../../source/harmony/reference.rst:196 ../../source/harmony/reference.rst:232
+msgid "Default"
+msgstr "По умолчанию"
+
+#: ../../source/harmony/reference.rst:161
+msgid "Deployment Settings"
+msgstr "Настройки развертывания"
+
+#: ../../source/harmony/reference.rst:237
+msgid "Directory where archives are written."
+msgstr "Каталог, в который записываются архивы."
+
+#: ../../source/harmony/reference.rst:286
+msgid "Directory with the CARLA Python client. Default ``deploy/local/carla-sdk``."
+msgstr "Каталог с Python-клиентом CARLA. По умолчанию ``deploy/local/carla-sdk``."
+
+#: ../../source/harmony/reference.rst:18
+msgid "Endpoint"
+msgstr "Эндпоинт"
+
+#: ../../source/harmony/reference.rst:253
+msgid "Environment Variables"
+msgstr "Переменные окружения"
+
+#: ../../source/harmony/reference.rst:63
+msgid "Errors"
+msgstr "Ошибки"
+
+#: ../../source/harmony/reference.rst:65
+#, python-brace-format
+msgid ""
+"Errors are returned as ``{\"detail\": ...}``. ``detail`` is a message or, for scenario problems, "
+"the list of issues described in :doc:`scenarios`."
+msgstr ""
+"Ошибки возвращаются в виде ``{\"detail\": ...}``. ``detail`` - это сообщение или, для проблем "
+"сценария, список проблем, описанный на странице :doc:`«Написание сценариев Harmony» <scenarios>`."
+
+#: ../../source/harmony/reference.rst:250
+msgid "Every key is validated. A misspelled key stops the API at startup."
+msgstr "Каждый ключ проверяется. Ключ с опечаткой останавливает API при запуске."
+
+#: ../../source/harmony/reference.rst:102 ../../source/harmony/reference.rst:194
+#: ../../source/harmony/reference.rst:230
+msgid "Field"
+msgstr "Поле"
+
+#: ../../source/harmony/reference.rst:127
+msgid "For a resumed run, the parent run and checkpoint."
+msgstr "Для продолженного запуска - родительский запуск и контрольная точка."
+
+#: ../../source/harmony/reference.rst:10
+msgid "HTTP API"
+msgstr "HTTP API"
+
+#: ../../source/harmony/reference.rst:2
+msgid "Harmony API and Configuration"
+msgstr "API и конфигурация Harmony"
+
+#: ../../source/harmony/reference.rst:299
+msgid "Harmony API, published on ``127.0.0.1``."
+msgstr "Harmony API, опубликован на ``127.0.0.1``."
+
+#: ../../source/harmony/reference.rst:201
+msgid "Host name or address of the CARLA server."
+msgstr "Имя хоста или адрес сервера CARLA."
+
+#: ../../source/harmony/reference.rst:244
+msgid "How long a recording stays owned without renewal."
+msgstr "Сколько времени запись остаётся за владельцем без продления."
+
+#: ../../source/harmony/reference.rst:247
+msgid "How long the recorder waits for late messages when a run ends."
+msgstr "Сколько времени записывающий процесс ждёт запоздавшие сообщения после окончания запуска."
+
+#: ../../source/harmony/reference.rst:280
+msgid "ID of the runtime, as used in ``runtime_assignments``."
+msgstr "ID среды выполнения, как в ``runtime_assignments``."
+
+#: ../../source/harmony/reference.rst:285
+msgid "Image build"
+msgstr "Сборка образа"
+
+#: ../../source/harmony/reference.rst:110
+msgid "Initialization tasks with their phase and item counts."
+msgstr "Задачи инициализации с их фазой и числом элементов."
+
+#: ../../source/harmony/reference.rst:88
+msgid "Invalid scenario, run settings, fields or query parameters."
+msgstr "Некорректный сценарий, настройки запуска, поля или параметры запроса."
+
+#: ../../source/harmony/reference.rst:114
+msgid "Latest confirmed tick and its simulation time."
+msgstr "Последний подтверждённый такт и его время симуляции."
+
+#: ../../source/harmony/reference.rst:105
+msgid "Lifecycle phase. See below."
+msgstr "Фаза жизненного цикла. См. ниже."
+
+#: ../../source/harmony/reference.rst:36
+msgid "List archives. Query: ``offset``, ``limit`` (1 to 100)."
+msgstr "Список архивов. Параметры: ``offset``, ``limit`` (от 1 до 100)."
+
+#: ../../source/harmony/reference.rst:38
+msgid "List the checkpoints of an archive. Query: ``offset``, ``limit``."
+msgstr "Список контрольных точек архива. Параметры: ``offset``, ``limit``."
+
+#: ../../source/harmony/reference.rst:75
+msgid "Malformed multipart body."
+msgstr "Некорректное тело multipart."
+
+#: ../../source/harmony/reference.rst:73 ../../source/harmony/reference.rst:134
+#: ../../source/harmony/reference.rst:195 ../../source/harmony/reference.rst:231
+#: ../../source/harmony/reference.rst:261
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/reference.rst:21
+#, python-brace-format
+msgid ""
+"Merge, check and compile a scenario without starting a run. Returns ``{\"valid\": true, "
+"\"issues\": [...]}``."
+msgstr ""
+"Объединить, проверить и скомпилировать сценарий без запуска. Возвращает ``{\"valid\": true, "
+"\"issues\": [...]}``."
+
+#: ../../source/harmony/reference.rst:198
+msgid "Name used by ``world.participant_id`` in scenarios."
+msgstr "Имя, которое используется в ``world.participant_id`` сценариев."
+
+#: ../../source/harmony/reference.rst:283
+msgid "Optional. Serve only this run."
+msgstr "Необязательно. Обслуживать только этот запуск."
+
+#: ../../source/harmony/reference.rst:264
+msgid "Path of ``harmony.yaml``."
+msgstr "Путь к ``harmony.yaml``."
+
+#: ../../source/harmony/reference.rst:133
+msgid "Phase"
+msgstr "Фаза"
+
+#: ../../source/harmony/reference.rst:296
+msgid "Port"
+msgstr "Порт"
+
+#: ../../source/harmony/reference.rst:207
+msgid "Port of the Traffic Manager started by the Execution Worker."
+msgstr "Порт Traffic Manager, который запускает Execution Worker."
+
+#: ../../source/harmony/reference.rst:290
+msgid "Ports"
+msgstr "Порты"
+
+#: ../../source/harmony/reference.rst:112
+msgid "Problems found while running, with a code and a message."
+msgstr "Проблемы, обнаруженные во время работы, с кодом и сообщением."
+
+#: ../../source/harmony/reference.rst:19
+msgid "Purpose"
+msgstr "Назначение"
+
+#: ../../source/harmony/reference.rst:40
+msgid ""
+"Recorded messages of an inclusive tick range of at most 1000 ticks. Query: ``first_tick``, "
+"``last_tick``, ``include_observation``."
+msgstr ""
+"Записанные сообщения включительного диапазона тактов длиной не более 1000 тактов. Параметры: "
+"``first_tick``, ``last_tick``, ``include_observation``."
+
+#: ../../source/harmony/reference.rst:240
+msgid "Recording backend. Without it, the Archive Worker serves existing archives but does not record."
+msgstr "Бэкенд записи. Без него Archive Worker выдаёт существующие архивы, но не записывает новые."
+
+#: ../../source/harmony/reference.rst:50
+msgid "Request Bodies"
+msgstr "Тела запросов"
+
+#: ../../source/harmony/reference.rst:147
+msgid "Resources are being released."
+msgstr "Ресурсы освобождаются."
+
+#: ../../source/harmony/reference.rst:124
+msgid ""
+"Result of the resource release. ``cleanup_pending: true`` after a failed cleanup means the run "
+"waits for another release request."
+msgstr ""
+"Результат освобождения ресурсов. ``cleanup_pending: true`` после неудачной очистки означает, что "
+"запуск ждёт следующего запроса освобождения."
+
+#: ../../source/harmony/reference.rst:94
+msgid "Run Status"
+msgstr "Статус запуска"
+
+#: ../../source/harmony/reference.rst:276
+msgid "SQLite or PostgreSQL URL of the scenario catalog. Unset disables the catalog."
+msgstr "URL SQLite или PostgreSQL для каталога сценариев. Если не задан, каталог отключён."
+
+#: ../../source/harmony/reference.rst:297
+msgid "Service"
+msgstr "Сервис"
+
+#: ../../source/harmony/reference.rst:43
+msgid ""
+"Start a new run from a checkpoint. Query: one of ``checkpoint_id``, ``tick`` or "
+"``at_or_before_time_ns``, or none for the latest."
+msgstr ""
+"Начать новый запуск с контрольной точки. Параметры: один из ``checkpoint_id``, ``tick`` или "
+"``at_or_before_time_ns`` либо ни одного для последней точки."
+
+#: ../../source/harmony/reference.rst:72
+msgid "Status"
+msgstr "Статус"
+
+#: ../../source/harmony/reference.rst:33
+msgid ""
+"Stop a ``ready`` or ``active`` run and release its resources. Repeat it to retry a cleanup that "
+"did not complete."
+msgstr ""
+"Остановить запуск в фазе ``ready`` или ``active`` и освободить его ресурсы. Повторите запрос, "
+"чтобы ещё раз попробовать незавершённую очистку."
+
+#: ../../source/harmony/reference.rst:267
+msgid "Temporal address, ``temporal:7233`` locally."
+msgstr "Адрес Temporal, локально ``temporal:7233``."
+
+#: ../../source/harmony/reference.rst:305
+msgid "Temporal frontend, inside the Compose network only."
+msgstr "Фронтенд Temporal, только внутри сети Compose."
+
+#: ../../source/harmony/reference.rst:270
+msgid "Temporal task queue for runs, ``harmony`` locally."
+msgstr "Очередь задач Temporal для запусков, локально ``harmony``."
+
+#: ../../source/harmony/reference.rst:234
+msgid "Temporal task queue of the Archive Worker."
+msgstr "Очередь задач Temporal для Archive Worker."
+
+#: ../../source/harmony/reference.rst:301
+msgid "Temporal web UI, published on ``127.0.0.1``."
+msgstr "Веб-интерфейс Temporal, опубликован на ``127.0.0.1``."
+
+#: ../../source/harmony/reference.rst:90
+msgid "Temporal, the scenario catalog or the Archive Worker is not available."
+msgstr "Недоступен Temporal, каталог сценариев или Archive Worker."
+
+#: ../../source/harmony/reference.rst:163
+msgid ""
+"The API reads ``harmony.yaml`` from the path in ``HARMONY_CONFIG``. In the local deployment it is"
+" ``deploy/local/harmony.yaml``. The file has three sections:"
+msgstr ""
+"API читает ``harmony.yaml`` по пути из ``HARMONY_CONFIG``. В локальном развертывании это "
+"``deploy/local/harmony.yaml``. Файл состоит из трёх разделов:"
+
+#: ../../source/harmony/reference.rst:81
+msgid ""
+"The CARLA server is reserved by another run, the run is in a state that does not allow the "
+"request, or the archive is corrupt."
+msgstr ""
+"Сервер CARLA зарезервирован другим запуском, запуск находится в состоянии, которое не допускает "
+"запрос, или архив повреждён."
+
+#: ../../source/harmony/reference.rst:86
+msgid "The body is neither ``multipart/form-data`` nor ``application/json``."
+msgstr "Тело не в формате ``multipart/form-data`` и не ``application/json``."
+
+#: ../../source/harmony/reference.rst:84
+msgid "The body, the files or the replay range is too large."
+msgstr "Тело, файлы или диапазон воспроизведения слишком велики."
+
+#: ../../source/harmony/reference.rst:155
+msgid "The run failed. ``issues`` explains why."
+msgstr "Запуск завершился ошибкой. Причину объясняет ``issues``."
+
+#: ../../source/harmony/reference.rst:136
+msgid "The run reserves CARLA, checks its runtimes and starts the archive."
+msgstr "Запуск резервирует CARLA, проверяет свои среды выполнения и запускает архив."
+
+#: ../../source/harmony/reference.rst:122
+msgid "The run settings Harmony applied, including defaults."
+msgstr "Настройки запуска, которые применил Harmony, включая значения по умолчанию."
+
+#: ../../source/harmony/reference.rst:153
+msgid "The run was cancelled and cleaned up."
+msgstr "Запуск отменён, ресурсы очищены."
+
+#: ../../source/harmony/reference.rst:151
+msgid "The run was released on request and cleaned up."
+msgstr "Запуск освобождён по запросу, ресурсы очищены."
+
+#: ../../source/harmony/reference.rst:143
+msgid "The simulation is running."
+msgstr "Симуляция идёт."
+
+#: ../../source/harmony/reference.rst:149
+msgid "The simulation reached its stop condition and was cleaned up."
+msgstr "Симуляция достигла условия остановки, ресурсы очищены."
+
+#: ../../source/harmony/reference.rst:138
+msgid "The world is being built."
+msgstr "Мир строится."
+
+#: ../../source/harmony/reference.rst:140
+msgid "The world is built and kept until release. Used by ``initialize_only`` runs."
+msgstr "Мир построен и сохраняется до освобождения. Используется запусками ``initialize_only``."
+
+#: ../../source/harmony/reference.rst:4
+msgid ""
+"This page lists the HTTP endpoints, the run status fields, the deployment settings and the "
+"environment variables of Harmony. The running API also describes itself: open "
+"`http://localhost:8000/docs <http://localhost:8000/docs>`_ for the interactive description or "
+"download ``/openapi.json``."
+msgstr ""
+"На этой странице перечислены HTTP-эндпоинты, поля статуса запуска, настройки развертывания и "
+"переменные окружения Harmony. Работающий API также описывает себя сам: откройте "
+"`http://localhost:8000/docs <http://localhost:8000/docs>`_, чтобы увидеть интерактивное описание,"
+" или скачайте ``/openapi.json``."
+
+#: ../../source/harmony/reference.rst:210
+msgid "Timeout of one CARLA client operation, in nanoseconds."
+msgstr "Тайм-аут одной операции клиента CARLA в наносекундах."
+
+#: ../../source/harmony/reference.rst:79
+msgid "Unknown run ID or archive."
+msgstr "Неизвестный ID запуска или архив."
+
+#: ../../source/harmony/reference.rst:260
+msgid "Used by"
+msgstr "Кто использует"
+
+#: ../../source/harmony/reference.rst:24
+msgid ""
+"Validate a scenario and start a run. Returns HTTP 202 with ``run_id``, ``issues`` and a "
+"``Location`` header that points to the run status."
+msgstr ""
+"Проверить сценарий и начать запуск. Возвращает HTTP 202 с ``run_id``, ``issues`` и заголовком "
+"``Location``, который указывает на статус запуска."
+
+#: ../../source/harmony/reference.rst:259
+msgid "Variable"
+msgstr "Переменная"
+
+#: ../../source/harmony/reference.rst:116
+msgid ""
+"Why the simulation stopped: ``goal``, ``end_tick``, ``end_sim_time``, ``stopped``, ``limit``, "
+"``timeout``, ``failed`` or ``cancelled``."
+msgstr ""
+"Причина остановки симуляции: ``goal``, ``end_tick``, ``end_sim_time``, ``stopped``, ``limit``, "
+"``timeout``, ``failed`` или ``cancelled``."
+
+#: ../../source/harmony/reference.rst:273
+msgid "Zenoh router endpoint, ``tcp/zenoh:7447`` locally."
+msgstr "Адрес маршрутизатора Zenoh, локально ``tcp/zenoh:7447``."
+
+#: ../../source/harmony/reference.rst:303
+msgid "Zenoh router, inside the Compose network only."
+msgstr "Маршрутизатор Zenoh, только внутри сети Compose."
+
+#: ../../source/harmony/reference.rst:205
+msgid "``2000``"
+msgstr "``2000``"
+
+#: ../../source/harmony/reference.rst:248
+msgid "``5``"
+msgstr "``5``"
+
+#: ../../source/harmony/reference.rst:245
+msgid "``60``"
+msgstr "``60``"
+
+#: ../../source/harmony/reference.rst:208
+msgid "``8000``"
+msgstr "``8000``"
+
+#: ../../source/harmony/reference.rst:284
+msgid "``CARLA_SDK_CONTEXT``"
+msgstr "``CARLA_SDK_CONTEXT``"
+
+#: ../../source/harmony/reference.rst:37
+#, python-brace-format
+msgid "``GET /v1/archives/{run_id}/checkpoints``"
+msgstr "``GET /v1/archives/{run_id}/checkpoints``"
+
+#: ../../source/harmony/reference.rst:39
+#, python-brace-format
+msgid "``GET /v1/archives/{run_id}/replay``"
+msgstr "``GET /v1/archives/{run_id}/replay``"
+
+#: ../../source/harmony/reference.rst:35
+msgid "``GET /v1/archives``"
+msgstr "``GET /v1/archives``"
+
+#: ../../source/harmony/reference.rst:27
+#, python-brace-format
+msgid "``GET /v1/runs/{run_id}``"
+msgstr "``GET /v1/runs/{run_id}``"
+
+#: ../../source/harmony/reference.rst:96
+#, python-brace-format
+msgid "``GET /v1/runs/{run_id}`` returns:"
+msgstr "``GET /v1/runs/{run_id}`` возвращает:"
+
+#: ../../source/harmony/reference.rst:262
+msgid "``HARMONY_CONFIG``"
+msgstr "``HARMONY_CONFIG``"
+
+#: ../../source/harmony/reference.rst:274
+msgid "``HARMONY_DATABASE_URL``"
+msgstr "``HARMONY_DATABASE_URL``"
+
+#: ../../source/harmony/reference.rst:278
+msgid "``HARMONY_RUNTIME_ID``"
+msgstr "``HARMONY_RUNTIME_ID``"
+
+#: ../../source/harmony/reference.rst:281
+msgid "``HARMONY_RUN_ID``"
+msgstr "``HARMONY_RUN_ID``"
+
+#: ../../source/harmony/reference.rst:268
+msgid "``HARMONY_TASK_QUEUE``"
+msgstr "``HARMONY_TASK_QUEUE``"
+
+#: ../../source/harmony/reference.rst:265
+msgid "``HARMONY_TEMPORAL_ADDRESS``"
+msgstr "``HARMONY_TEMPORAL_ADDRESS``"
+
+#: ../../source/harmony/reference.rst:271
+msgid "``HARMONY_ZENOH_ENDPOINT``"
+msgstr "``HARMONY_ZENOH_ENDPOINT``"
+
+#: ../../source/harmony/reference.rst:42
+#, python-brace-format
+msgid "``POST /v1/archives/{run_id}/resume``"
+msgstr "``POST /v1/archives/{run_id}/resume``"
+
+#: ../../source/harmony/reference.rst:20
+msgid "``POST /v1/config/validate``"
+msgstr "``POST /v1/config/validate``"
+
+#: ../../source/harmony/reference.rst:29
+#, python-brace-format
+msgid "``POST /v1/runs/{run_id}/cancel``"
+msgstr "``POST /v1/runs/{run_id}/cancel``"
+
+#: ../../source/harmony/reference.rst:32
+#, python-brace-format
+msgid "``POST /v1/runs/{run_id}/release``"
+msgstr "``POST /v1/runs/{run_id}/release``"
+
+#: ../../source/harmony/reference.rst:23
+msgid "``POST /v1/runs``"
+msgstr "``POST /v1/runs``"
+
+#: ../../source/harmony/reference.rst:142
+msgid "``active``"
+msgstr "``active``"
+
+#: ../../source/harmony/reference.rst:58
+#, python-brace-format
+msgid ""
+"``application/json`` with a stored scenario: ``{\"source_type\": \"stored\", \"catalog_name\": "
+"\"...\", \"revision_number\": 1}``. See :doc:`scenarios`."
+msgstr ""
+"``application/json`` с сохранённым сценарием: ``{\"source_type\": \"stored\", \"catalog_name\": "
+"\"...\", \"revision_number\": 1}``. См. :doc:`scenarios`."
+
+#: ../../source/harmony/reference.rst:236
+msgid "``archive_root``"
+msgstr "``archive_root``"
+
+#: ../../source/harmony/reference.rst:118
+msgid "``archive_status``"
+msgstr "``archive_status``"
+
+#: ../../source/harmony/reference.rst:223
+msgid "``archive`` configures the Archive Worker and is read by the API and the Archive Worker:"
+msgstr "``archive`` настраивает Archive Worker, этот раздел читают API и Archive Worker:"
+
+#: ../../source/harmony/reference.rst:239
+msgid "``backend``"
+msgstr "``backend``"
+
+#: ../../source/harmony/reference.rst:46
+msgid ""
+"``cancel`` and ``release`` return HTTP 202 when the request is accepted. The work itself "
+"continues in the background. Follow it in the run status."
+msgstr ""
+"``cancel`` и ``release`` возвращают HTTP 202, когда запрос принят. Сама работа продолжается в "
+"фоне. Следите за ней по статусу запуска."
+
+#: ../../source/harmony/reference.rst:152
+msgid "``cancelled``"
+msgstr "``cancelled``"
+
+#: ../../source/harmony/reference.rst:144
+msgid "``cancelling``"
+msgstr "``cancelling``"
+
+#: ../../source/harmony/reference.rst:202
+msgid "``carla``"
+msgstr "``carla``"
+
+#: ../../source/harmony/reference.rst:123
+msgid "``cleanup_result``, ``cleanup_pending``"
+msgstr "``cleanup_result``, ``cleanup_pending``"
+
+#: ../../source/harmony/reference.rst:203
+msgid "``client_port``"
+msgstr "``client_port``"
+
+#: ../../source/harmony/reference.rst:148
+msgid "``completed``"
+msgstr "``completed``"
+
+#: ../../source/harmony/reference.rst:113
+msgid "``current_tick``, ``current_sim_time_ns``"
+msgstr "``current_tick``, ``current_sim_time_ns``"
+
+#: ../../source/harmony/reference.rst:246
+msgid "``drain_seconds``"
+msgstr "``drain_seconds``"
+
+#: ../../source/harmony/reference.rst:121
+msgid "``effective_settings``"
+msgstr "``effective_settings``"
+
+#: ../../source/harmony/reference.rst:188
+msgid "``environment.connections`` (one entry per CARLA server):"
+msgstr "``environment.connections`` (одна запись на сервер CARLA):"
+
+#: ../../source/harmony/reference.rst:213
+msgid ""
+"``environment.runtime_instances`` and ``environment.runtime_assignments`` declare the Agent "
+"Runtimes and assign every service ``instance_id`` to one. See :ref:`harmony-runtime-assignments`."
+msgstr ""
+"``environment.runtime_instances`` и ``environment.runtime_assignments`` объявляют Agent Runtime и"
+" назначают каждый ``instance_id`` сервиса одной из них. См. :ref:`harmony-runtime-assignments`."
+
+#: ../../source/harmony/reference.rst:217
+msgid ""
+"``execution_policy`` sets the initialization batching: ``batch_size`` items per request to CARLA,"
+" ``max_parallel_batches`` requests at a time, and ``timeout_ns`` as the time budget of one "
+"initialization task. ``failure_policy`` is ``stop_plan`` by default: a failed required item stops"
+" the initialization."
+msgstr ""
+"``execution_policy`` задаёт пакетирование инициализации: ``batch_size`` элементов на один запрос "
+"к CARLA, ``max_parallel_batches`` одновременных запросов и ``timeout_ns`` как бюджет времени "
+"одной задачи инициализации. ``failure_policy`` по умолчанию ``stop_plan``: сбой обязательного "
+"элемента останавливает инициализацию."
+
+#: ../../source/harmony/reference.rst:154
+msgid "``failed``"
+msgstr "``failed``"
+
+#: ../../source/harmony/reference.rst:235
+msgid "``harmony-archive``"
+msgstr "``harmony-archive``"
+
+#: ../../source/harmony/reference.rst:200
+msgid "``host``"
+msgstr "``host``"
+
+#: ../../source/harmony/reference.rst:106
+msgid "``initialization_progress``"
+msgstr "``initialization_progress``"
+
+#: ../../source/harmony/reference.rst:137
+msgid "``initializing``"
+msgstr "``initializing``"
+
+#: ../../source/harmony/reference.rst:111
+msgid "``issues``"
+msgstr "``issues``"
+
+#: ../../source/harmony/reference.rst:243
+msgid "``lease_seconds``"
+msgstr "``lease_seconds``"
+
+#: ../../source/harmony/reference.rst:54
+msgid ""
+"``multipart/form-data`` with one ``scenario`` file, any number of ``base`` files, an optional "
+"``run`` file, and, for ``runs`` only, an optional ``save_as`` catalog name. The YAML files "
+"together may not exceed the size limit, and ``run`` is at most 8 KiB."
+msgstr ""
+"``multipart/form-data`` с одним файлом ``scenario``, любым числом файлов ``base``, необязательным"
+" файлом ``run`` и, только для ``runs``, необязательным именем в каталоге ``save_as``. Суммарный "
+"размер YAML-файлов ограничен, а ``run`` не больше 8 КиБ."
+
+#: ../../source/harmony/reference.rst:126
+msgid "``origin``"
+msgstr "``origin``"
+
+#: ../../source/harmony/reference.rst:197
+msgid "``participant_id``"
+msgstr "``participant_id``"
+
+#: ../../source/harmony/reference.rst:104
+msgid "``phase``"
+msgstr "``phase``"
+
+#: ../../source/harmony/reference.rst:135
+msgid "``preparing``"
+msgstr "``preparing``"
+
+#: ../../source/harmony/reference.rst:233
+msgid "``queue``"
+msgstr "``queue``"
+
+#: ../../source/harmony/reference.rst:139
+msgid "``ready``"
+msgstr "``ready``"
+
+#: ../../source/harmony/reference.rst:119
+msgid "``recording``, ``complete``, ``incomplete``, or ``null`` without recording."
+msgstr "``recording``, ``complete``, ``incomplete`` или ``null`` без записи."
+
+#: ../../source/harmony/reference.rst:150
+msgid "``released``"
+msgstr "``released``"
+
+#: ../../source/harmony/reference.rst:146
+msgid "``releasing``"
+msgstr "``releasing``"
+
+#: ../../source/harmony/reference.rst:115
+msgid "``stop_reason``"
+msgstr "``stop_reason``"
+
+#: ../../source/harmony/reference.rst:109
+msgid "``tasks``"
+msgstr "``tasks``"
+
+#: ../../source/harmony/reference.rst:209
+msgid "``timeout_ns``"
+msgstr "``timeout_ns``"
+
+#: ../../source/harmony/reference.rst:206
+msgid "``traffic_manager_port``"
+msgstr "``traffic_manager_port``"
+
+#: ../../source/harmony/reference.rst:52
+msgid "``validate``, ``runs`` and ``resume`` accept two body formats:"
+msgstr "``validate``, ``runs`` и ``resume`` принимают два формата тела:"
+
+#: ../../source/harmony/reference.rst:242
+msgid "none"
+msgstr "нет"
+
+#: ../../source/harmony/reference.rst:199 ../../source/harmony/reference.rst:238
+msgid "required"
+msgstr "обязательно"
+
