@@ -1,0 +1,267 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/first-run.rst:187
+msgid ":doc:`scenarios`: how to write your own scenario."
+msgstr ":doc:`scenarios`: как написать собственный сценарий."
+
+#: ../../source/harmony/first-run.rst:185
+msgid ":doc:`services-run`: two services drive a vehicle, and the run is recorded."
+msgstr ":doc:`services-run`: два сервиса ведут транспортное средство, а запуск записывается."
+
+#: ../../source/harmony/first-run.rst:4
+msgid ""
+"Build a populated Town10 world with Harmony, look at it in CARLA and release it. Complete "
+":doc:`installation` first. This run uses no services and no recording. It takes a few minutes."
+msgstr ""
+"Постройте с помощью Harmony населённый мир Town10, осмотрите его в CARLA и освободите. Сначала "
+"выполните :doc:`установку Harmony <installation>`. В этом запуске нет сервисов и записи. Он "
+"занимает несколько минут."
+
+#: ../../source/harmony/first-run.rst:126
+msgid "Call it every few seconds:"
+msgstr "Вызывайте её каждые несколько секунд:"
+
+#: ../../source/harmony/first-run.rst:112
+msgid ""
+"Define a helper that prints the phase, the initialization stage, the current tick and the stop "
+"reason:"
+msgstr ""
+"Определите вспомогательную функцию, которая выводит фазу, этап инициализации, текущий такт и "
+"причину остановки:"
+
+#: ../../source/harmony/first-run.rst:176
+msgid ""
+"Each CARLA server serves one run at a time. A second submission while a run holds the server "
+"returns HTTP 409."
+msgstr ""
+"Каждый сервер CARLA обслуживает один запуск за раз. Повторная отправка, пока сервер занят "
+"запуском, возвращает HTTP 409."
+
+#: ../../source/harmony/first-run.rst:149
+msgid ""
+"For the full status, run ``curl -s \"http://127.0.0.1:8000/v1/runs/$RUN_ID\" | python3 -m "
+"json.tool``. The ``tasks`` list shows each initialization task with its phase and item counts."
+msgstr ""
+"Полный статус выводит команда ``curl -s \"http://127.0.0.1:8000/v1/runs/$RUN_ID\" | python3 -m "
+"json.tool``. Список ``tasks`` показывает каждую задачу инициализации с её фазой и числом "
+"элементов."
+
+#: ../../source/harmony/first-run.rst:2
+msgid "Harmony First Run"
+msgstr "Первый запуск Harmony"
+
+#: ../../source/harmony/first-run.rst:145
+msgid "Harmony confirms the first frame of the built world."
+msgstr "Harmony подтверждает первый кадр построенного мира."
+
+#: ../../source/harmony/first-run.rst:179
+msgid ""
+"If initialization fails, the run ends as ``failed`` after cleanup and the ``issues`` list in the "
+"status explains why. See :doc:`troubleshooting`."
+msgstr ""
+"Если инициализация не удалась, после очистки запуск завершается в фазе ``failed``, а список "
+"``issues`` в статусе объясняет причину. См. :doc:`troubleshooting`."
+
+#: ../../source/harmony/first-run.rst:24
+msgid "In **Linux Bash**, from the extracted CARLA release:"
+msgstr "В **Linux Bash**, из распакованного релиза CARLA:"
+
+#: ../../source/harmony/first-run.rst:33
+msgid "In **Windows PowerShell**, from the extracted CARLA release:"
+msgstr "В **Windows PowerShell**, из распакованного релиза CARLA:"
+
+#: ../../source/harmony/first-run.rst
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../source/harmony/first-run.rst:155
+msgid "Look at the World"
+msgstr "Осмотр мира"
+
+#: ../../source/harmony/first-run.rst:139
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/first-run.rst:183
+msgid "Next Steps"
+msgstr "Дальнейшие шаги"
+
+#: ../../source/harmony/first-run.rst:45
+msgid "Open ``observation.yaml``. The first lines describe the world:"
+msgstr "Откройте ``observation.yaml``. Первые строки описывают мир:"
+
+#: ../../source/harmony/first-run.rst:138
+msgid "Output"
+msgstr "Вывод"
+
+#: ../../source/harmony/first-run.rst:43
+msgid "Read the Scenario"
+msgstr "Изучение сценария"
+
+#: ../../source/harmony/first-run.rst:163
+msgid "Release the Run"
+msgstr "Освобождение запуска"
+
+#: ../../source/harmony/first-run.rst:165
+msgid "Release the run when you are done:"
+msgstr "Когда закончите, освободите запуск:"
+
+#: ../../source/harmony/first-run.rst:79
+msgid "Run in **Linux Bash or Ubuntu in WSL2**, from the **Harmony repository root**:"
+msgstr "Выполните в **Linux Bash или Ubuntu в WSL2**, из **корня репозитория Harmony**:"
+
+#: ../../source/harmony/first-run.rst:14
+msgid "Start CARLA"
+msgstr "Запуск CARLA"
+
+#: ../../source/harmony/first-run.rst:16
+msgid "Start the CARLA 1.0 server and keep it running:"
+msgstr "Запустите сервер CARLA 1.0 и не останавливайте его:"
+
+#: ../../source/harmony/first-run.rst:98
+msgid "Start the Run"
+msgstr "Начало запуска"
+
+#: ../../source/harmony/first-run.rst:100
+msgid "Submit the same file to ``/v1/runs``:"
+msgstr "Отправьте тот же файл в ``/v1/runs``:"
+
+#: ../../source/harmony/first-run.rst:157
+msgid ""
+"Switch to the CARLA window. The map is Town10HD_Opt, cars drive along the roads and pedestrians "
+"walk to their destinations. Move the spectator camera with the mouse and the ``W``, ``A``, ``S`` "
+"and ``D`` keys to find them near the map origin."
+msgstr ""
+"Переключитесь в окно CARLA. Загружена карта Town10HD_Opt, автомобили едут по дорогам, пешеходы "
+"идут к своим целям. Перемещайте камеру наблюдателя мышью и клавишами ``W``, ``A``, ``S`` и ``D``,"
+" чтобы найти их рядом с началом координат карты."
+
+#: ../../source/harmony/first-run.rst:109
+msgid "The API answers with HTTP 202, the run ID and any warnings. The run continues in the background."
+msgstr "API отвечает HTTP 202 с ID запуска и предупреждениями, если они есть. Запуск продолжается в фоне."
+
+#: ../../source/harmony/first-run.rst:141
+msgid "The CARLA server is reserved for the run and its plan is checked."
+msgstr "Сервер CARLA зарезервирован за запуском, и его план проверяется."
+
+#: ../../source/harmony/first-run.rst:61
+msgid "The ``objects.entities`` list declares every actor with a stable ID, a CARLA blueprint and a pose:"
+msgstr "Список ``objects.entities`` объявляет каждого актора со стабильным ID, блюпринтом CARLA и позой:"
+
+#: ../../source/harmony/first-run.rst:39
+msgid ""
+"The default CARLA package includes ``Town10HD_Opt``. Check that Harmony is running with ``docker "
+"compose -p harmony ps`` in ``deploy/local``."
+msgstr ""
+"Стандартный пакет CARLA содержит ``Town10HD_Opt``. Убедитесь, что Harmony работает: выполните "
+"``docker compose -p harmony ps`` в ``deploy/local``."
+
+#: ../../source/harmony/first-run.rst:132
+msgid "The output moves through these states:"
+msgstr "Вывод проходит через такие состояния:"
+
+#: ../../source/harmony/first-run.rst:172
+msgid ""
+"The request returns ``202``. The phase changes to ``releasing`` and then to ``released``. Harmony"
+" destroys every actor it spawned and frees the CARLA reservation. Another run can then use the "
+"server."
+msgstr ""
+"Запрос возвращает ``202``. Фаза меняется на ``releasing``, затем на ``released``. Harmony удаляет"
+" всех созданных им акторов и снимает резервирование CARLA. После этого сервер может использовать "
+"другой запуск."
+
+#: ../../source/harmony/first-run.rst:87
+msgid "The response is:"
+msgstr "Ответ:"
+
+#: ../../source/harmony/first-run.rst:72
+msgid ""
+"The scenario has no completion goal. Without a goal or run settings, Harmony only initializes the"
+" world and keeps it until you release it. :doc:`scenarios` describes all fields."
+msgstr ""
+"У сценария нет цели завершения. Без цели и настроек запуска Harmony только инициализирует мир и "
+"сохраняет его, пока вы его не освободите. Все поля описаны на странице :doc:`«Написание сценариев"
+" Harmony» <scenarios>`."
+
+#: ../../source/harmony/first-run.rst:8
+msgid ""
+"The scenario is ``tests/scenarios/town10_observation/observation.yaml`` from the Harmony "
+"repository. It loads ``Town10HD_Opt`` and spawns 50 cars and 90 pedestrians. The cars are driven "
+"by CARLA Traffic Manager and the pedestrians walk to their destinations."
+msgstr ""
+"Сценарий - ``tests/scenarios/town10_observation/observation.yaml`` из репозитория Harmony. Он "
+"загружает ``Town10HD_Opt`` и создаёт 50 автомобилей и 90 пешеходов. Автомобилями управляет CARLA "
+"Traffic Manager, а пешеходы идут к своим целям."
+
+#: ../../source/harmony/first-run.rst:143
+msgid "The worker loads the map and spawns the actors."
+msgstr "Исполнитель загружает карту и создаёт акторов."
+
+#: ../../source/harmony/first-run.rst:147
+msgid "The world is built. The run keeps it until you release it."
+msgstr "Мир построен. Запуск сохраняет его, пока вы его не освободите."
+
+#: ../../source/harmony/first-run.rst:77
+msgid "Validate the Scenario"
+msgstr "Проверка сценария"
+
+#: ../../source/harmony/first-run.rst:93
+msgid ""
+"Validation merges, checks and compiles the scenario without contacting CARLA. An invalid scenario"
+" returns HTTP 422 with a list of issues. Each issue names the problem code, the YAML location and"
+" a hint."
+msgstr ""
+"Проверка объединяет, проверяет и компилирует сценарий, не обращаясь к CARLA. Для некорректного "
+"сценария возвращается HTTP 422 со списком проблем. Каждая проблема содержит код, место в YAML и "
+"подсказку."
+
+#: ../../source/harmony/first-run.rst
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../source/harmony/first-run.rst:144
+msgid "``initializing confirm_initial_frame``"
+msgstr "``initializing confirm_initial_frame``"
+
+#: ../../source/harmony/first-run.rst:142
+msgid "``initializing execute_tasks``"
+msgstr "``initializing execute_tasks``"
+
+#: ../../source/harmony/first-run.rst:56
+msgid ""
+"``participant_id: carla`` refers to the CARLA connection in ``deploy/local/harmony.yaml``. "
+"``sync_mode: false`` lets CARLA run freely, so the world stays alive while the run waits. "
+"``global_speed_perc: 0`` makes the cars drive at the speed limit."
+msgstr ""
+"``participant_id: carla`` ссылается на подключение CARLA в ``deploy/local/harmony.yaml``. "
+"``sync_mode: false`` позволяет CARLA работать свободно, поэтому мир остаётся живым, пока запуск "
+"ждёт. ``global_speed_perc: 0`` заставляет автомобили ехать с разрешённой скоростью."
+
+#: ../../source/harmony/first-run.rst:140
+msgid "``preparing None`` or ``preparing resolve_runtimes``"
+msgstr "``preparing None`` или ``preparing resolve_runtimes``"
+
+#: ../../source/harmony/first-run.rst:146
+msgid "``ready initialized``"
+msgstr "``ready initialized``"
+

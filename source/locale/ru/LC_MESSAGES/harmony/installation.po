@@ -1,0 +1,302 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/installation.rst:15
+msgid ""
+"A CARLA 1.0 server. See :doc:`/wiki/install-and-launch` for the release packages and the "
+"additional maps. The default Harmony configuration expects CARLA on the machine that runs Docker,"
+" at port 2000."
+msgstr ""
+"Сервер CARLA 1.0. Пакеты релиза и дополнительные карты описаны на странице :doc:`«Установка» "
+"</wiki/install-and-launch>`. Стандартная конфигурация Harmony ожидает CARLA на машине, где "
+"работает Docker, на порту 2000."
+
+#: ../../source/harmony/installation.rst:36
+msgid "Add the CARLA Client"
+msgstr "Добавление клиента CARLA"
+
+#: ../../source/harmony/installation.rst:32
+msgid ""
+"All commands on the Harmony pages run from this **Harmony repository root** unless a step says "
+"otherwise."
+msgstr ""
+"Все команды на страницах Harmony выполняются из этого **корня репозитория Harmony**, если в шаге "
+"не сказано иное."
+
+#: ../../source/harmony/installation.rst:143
+msgid ""
+"Archives are stored in the ``harmony-archives`` Docker volume. Skip this step until you need "
+":doc:`recording`."
+msgstr ""
+"Архивы хранятся в томе Docker ``harmony-archives``. Пропустите этот шаг, пока вам не понадобятся "
+":doc:`запись и воспроизведение <recording>`."
+
+#: ../../source/harmony/installation.rst:103
+msgid "Build the images and start the services in the background:"
+msgstr "Соберите образы и запустите сервисы в фоновом режиме:"
+
+#: ../../source/harmony/installation.rst:116
+msgid ""
+"Check that the API answers. In a browser, open `http://localhost:8000/docs "
+"<http://localhost:8000/docs>`_ to see the interactive API description, or run:"
+msgstr ""
+"Проверьте, что API отвечает. Откройте в браузере `http://localhost:8000/docs "
+"<http://localhost:8000/docs>`_, чтобы увидеть интерактивное описание API, или выполните:"
+
+#: ../../source/harmony/installation.rst:23
+msgid "Clone the Repository"
+msgstr "Клонирование репозитория"
+
+#: ../../source/harmony/installation.rst:11
+msgid ""
+"Docker Engine with the Compose v2 plugin and BuildKit. On Windows, use Docker Desktop with the "
+"WSL2 backend."
+msgstr ""
+"Docker Engine с плагином Compose v2 и BuildKit. В Windows используйте Docker Desktop с бэкендом "
+"WSL2."
+
+#: ../../source/harmony/installation.rst:169
+msgid "Find the network name:"
+msgstr "Найдите имя сети:"
+
+#: ../../source/harmony/installation.rst:95
+msgid ""
+"For a remote CARLA server, replace ``host`` with its address. See :doc:`reference` for all "
+"settings. The API reads this file at startup. After changing it on a running deployment, run "
+"``docker compose -p harmony restart harmony-api`` from ``deploy/local``."
+msgstr ""
+"Для удалённого сервера CARLA замените ``host`` его адресом. Все настройки описаны на странице "
+":doc:`«API и конфигурация Harmony» <reference>`. API читает этот файл при запуске. После "
+"изменения файла в работающем развертывании выполните ``docker compose -p harmony restart harmony-"
+"api`` из ``deploy/local``."
+
+#: ../../source/harmony/installation.rst:149
+msgid "From ``deploy/local``:"
+msgstr "Из ``deploy/local``:"
+
+#: ../../source/harmony/installation.rst:13
+msgid ""
+"Git, ``curl`` and Python 3 on the host or in Ubuntu under WSL2. Python is used only to unpack the"
+" CARLA client and format JSON output."
+msgstr ""
+"Git, ``curl`` и Python 3 на хосте или в Ubuntu под WSL2. Python нужен только для распаковки "
+"клиента CARLA и форматирования вывода JSON."
+
+#: ../../source/harmony/installation.rst:2
+msgid "Harmony Installation"
+msgstr "Установка Harmony"
+
+#: ../../source/harmony/installation.rst
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../source/harmony/installation.rst:164
+msgid ""
+"On Linux, the ``carla`` container started by ``./run.sh up carla`` or ``./run.sh up carla-"
+"extended`` in the CAVISE workspace is attached to a separate Docker network and does not publish "
+"port 2000. Connect the Execution Worker to that network instead."
+msgstr ""
+"В Linux контейнер ``carla``, запущенный командой ``./run.sh up carla`` или ``./run.sh up carla-"
+"extended`` в рабочем пространстве CAVISE, подключён к отдельной сети Docker и не публикует порт "
+"2000. Вместо этого подключите Execution Worker к этой сети."
+
+#: ../../source/harmony/installation.rst:197
+msgid "Pass the same ``-f`` options to later ``up`` and ``down`` commands."
+msgstr "Передавайте те же параметры ``-f`` и последующим командам ``up`` и ``down``."
+
+#: ../../source/harmony/installation.rst:57
+msgid "Point Harmony to CARLA"
+msgstr "Подключение Harmony к CARLA"
+
+#: ../../source/harmony/installation.rst:4
+msgid ""
+"Prepare Harmony once, then continue to :doc:`first-run`. Harmony runs in Docker containers. CARLA"
+" runs separately and Harmony connects to it as a client."
+msgstr ""
+"Подготовьте Harmony один раз, затем переходите к :doc:`первому запуску <first-run>`. Harmony "
+"работает в контейнерах Docker. CARLA запускается отдельно, и Harmony подключается к ней как "
+"клиент."
+
+#: ../../source/harmony/installation.rst:136
+msgid ""
+"Recording, replay and resume need the Archive Worker. It belongs to the ``archive`` Compose "
+"profile and is not started by default:"
+msgstr ""
+"Для записи, воспроизведения и продолжения нужен Archive Worker. Он входит в профиль Compose "
+"``archive`` и по умолчанию не запускается:"
+
+#: ../../source/harmony/installation.rst:9
+msgid "Requirements"
+msgstr "Требования"
+
+#: ../../source/harmony/installation.rst:91
+msgid ""
+"Run ``CarlaUnreal.exe`` from the extracted Windows release. Docker Desktop resolves "
+"``host.docker.internal`` to the Windows host. Allow CARLA through the Windows firewall when "
+"Windows asks."
+msgstr ""
+"Запустите ``CarlaUnreal.exe`` из распакованного релиза для Windows. Docker Desktop сопоставляет "
+"``host.docker.internal`` с хостом Windows. Когда Windows спросит, разрешите CARLA доступ через "
+"брандмауэр."
+
+#: ../../source/harmony/installation.rst:25
+msgid "Run in **Linux Bash or Ubuntu in WSL2**:"
+msgstr "Выполните в **Linux Bash или Ubuntu в WSL2**:"
+
+#: ../../source/harmony/installation.rst:80
+msgid ""
+"Run the CARLA 1.0 server from the extracted Linux release on the host, for example "
+"``./CarlaUnreal.sh -RenderOffScreen``. The Compose file maps ``host.docker.internal`` to the host"
+" gateway, and CARLA listens on all interfaces by default."
+msgstr ""
+"Запустите сервер CARLA 1.0 из распакованного релиза для Linux на хосте, например "
+"``./CarlaUnreal.sh -RenderOffScreen``. Файл Compose сопоставляет ``host.docker.internal`` со "
+"шлюзом хоста, а CARLA по умолчанию слушает все интерфейсы."
+
+#: ../../source/harmony/installation.rst:189
+msgid ""
+"Set ``host: carla`` in ``deploy/local/harmony.yaml``, start CARLA inside its container as shown "
+"in :ref:`start-carla`, then start Harmony with both files from ``deploy/local``:"
+msgstr ""
+"Укажите ``host: carla`` в ``deploy/local/harmony.yaml``, запустите CARLA внутри её контейнера, "
+"как показано в разделе :ref:`«Запуск CARLA» <start-carla>`, затем запустите Harmony с обоими "
+"файлами из ``deploy/local``:"
+
+#: ../../source/harmony/installation.rst:101
+msgid "Start Harmony"
+msgstr "Запуск Harmony"
+
+#: ../../source/harmony/installation.rst:134
+msgid "Start the Archive Worker"
+msgstr "Запуск Archive Worker"
+
+#: ../../source/harmony/installation.rst:147
+msgid "Stop Harmony"
+msgstr "Остановка Harmony"
+
+#: ../../source/harmony/installation.rst:128
+msgid ""
+"The API and the Temporal web UI are published only on ``127.0.0.1``. Zenoh and the Temporal "
+"frontend are reachable only inside the Compose network. The API also rejects requests whose "
+"``Host`` is not ``localhost`` or ``127.0.0.1``."
+msgstr ""
+"API и веб-интерфейс Temporal опубликованы только на ``127.0.0.1``. Zenoh и фронтенд Temporal "
+"доступны только внутри сети Compose. Кроме того, API отклоняет запросы, у которых ``Host`` "
+"отличается от ``localhost`` и ``127.0.0.1``."
+
+#: ../../source/harmony/installation.rst:38
+msgid ""
+"The Execution Worker image needs the CARLA 1.0 Python client for Linux and Python 3.12. The build"
+" reads it from ``deploy/local/carla-sdk``. Download the wheel used by CAVISE, check its digest "
+"and unpack it there:"
+msgstr ""
+"Образу Execution Worker нужен Python-клиент CARLA 1.0 для Linux и Python 3.12. Сборка берёт его "
+"из ``deploy/local/carla-sdk``. Скачайте wheel, который использует CAVISE, проверьте контрольную "
+"сумму и распакуйте его туда:"
+
+#: ../../source/harmony/installation.rst:85
+msgid ""
+"The ``carla`` container of the CAVISE workspace does not publish its ports. To use it instead, "
+"see :ref:`harmony-cavise-carla`."
+msgstr ""
+"Контейнер ``carla`` из рабочего пространства CAVISE не публикует свои порты. Чтобы использовать "
+"его, см. раздел :ref:`«Использование контейнера CARLA из CAVISE» <harmony-cavise-carla>`."
+
+#: ../../source/harmony/installation.rst:124
+msgid ""
+"The command prints ``200``. The Temporal web UI is at `http://localhost:8233 "
+"<http://localhost:8233>`_. It shows one workflow per run and helps when a run does not progress."
+msgstr ""
+"Команда выведет ``200``. Веб-интерфейс Temporal доступен по адресу `http://localhost:8233 "
+"<http://localhost:8233>`_. В нём каждому запуску соответствует один рабочий процесс, и он "
+"помогает, когда запуск не продвигается."
+
+#: ../../source/harmony/installation.rst:19
+msgid ""
+"The image builds download Python packages and the Temporal and Zenoh images, so the first start "
+"needs network access."
+msgstr ""
+"При сборке образов загружаются пакеты Python и образы Temporal и Zenoh, поэтому для первого "
+"запуска нужен доступ к сети."
+
+#: ../../source/harmony/installation.rst:53
+msgid "To keep the client elsewhere, set ``CARLA_SDK_CONTEXT`` to that directory before building."
+msgstr "Чтобы хранить клиент в другом месте, перед сборкой укажите этот каталог в ``CARLA_SDK_CONTEXT``."
+
+#: ../../source/harmony/installation.rst:162
+msgid "Use the CAVISE CARLA Container"
+msgstr "Использование контейнера CARLA из CAVISE"
+
+#: ../../source/harmony/installation.rst
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../source/harmony/installation.rst:175
+msgid ""
+"With the default CAVISE layout it is ``dc-configs_highly_accurate_network``. Create "
+"``deploy/local/compose.cavise.yaml`` with that name:"
+msgstr ""
+"При стандартной структуре CAVISE это ``dc-configs_highly_accurate_network``. Создайте "
+"``deploy/local/compose.cavise.yaml`` с этим именем:"
+
+#: ../../source/harmony/installation.rst:111
+msgid ""
+"``-p harmony`` names the Compose project. The other pages use the same name. The first build "
+"takes several minutes. ``ps`` should list ``harmony-api``, ``harmony-worker``, ``temporal`` and "
+"``zenoh`` as running. Temporal reports ``healthy`` after a few seconds."
+msgstr ""
+"``-p harmony`` задаёт имя проекта Compose. На остальных страницах используется то же имя. Первая "
+"сборка занимает несколько минут. ``ps`` должна показать запущенные ``harmony-api``, ``harmony-"
+"worker``, ``temporal`` и ``zenoh``. Через несколько секунд Temporal получит статус ``healthy``."
+
+#: ../../source/harmony/installation.rst:59
+msgid ""
+"``deploy/local/harmony.yaml`` holds the deployment settings. Its ``environment.connections`` "
+"entry maps the participant ``carla`` to a CARLA server:"
+msgstr ""
+"Настройки развертывания находятся в ``deploy/local/harmony.yaml``. Запись "
+"``environment.connections`` сопоставляет участника ``carla`` с сервером CARLA:"
+
+#: ../../source/harmony/installation.rst:155
+msgid ""
+"``down`` removes the containers but keeps the archive volume. The Temporal development server "
+"keeps run history in memory, so earlier run IDs are no longer known after a restart. Release "
+"active runs before stopping Harmony."
+msgstr ""
+"``down`` удаляет контейнеры, но сохраняет том с архивами. Сервер разработки Temporal хранит "
+"историю запусков в памяти, поэтому после перезапуска прежние ID запусков неизвестны. Освободите "
+"активные запуски перед остановкой Harmony."
+
+#: ../../source/harmony/installation.rst:71
+msgid "``host.docker.internal`` is the machine that runs Docker. Keep it when CARLA runs there:"
+msgstr ""
+"``host.docker.internal`` - это машина, на которой работает Docker. Оставьте это значение, если "
+"CARLA запущена там же:"
+
+#: ../../source/harmony/installation.rst:50
+msgid ""
+"``sha256sum`` must print ``OK``. The directory then contains ``carla.cpython-312-x86_64-linux-"
+"gnu.so``. Git ignores this directory."
+msgstr ""
+"``sha256sum`` должна вывести ``OK``. После этого в каталоге находится ``carla.cpython-312-x86_64"
+"-linux-gnu.so``. Git игнорирует этот каталог."
+

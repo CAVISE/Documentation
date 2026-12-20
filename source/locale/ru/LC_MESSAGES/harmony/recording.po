@@ -1,0 +1,326 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/recording.rst:164
+msgid "404"
+msgstr "404"
+
+#: ../../source/harmony/recording.rst:166
+msgid "409"
+msgstr "409"
+
+#: ../../source/harmony/recording.rst:168
+msgid "413"
+msgstr "413"
+
+#: ../../source/harmony/recording.rst:170
+msgid "422"
+msgstr "422"
+
+#: ../../source/harmony/recording.rst:173
+msgid "503"
+msgstr "503"
+
+#: ../../source/harmony/recording.rst:65
+msgid ""
+"A checkpoint ID has the form ``tick-N``. ``sim_time_ns`` is the simulation time of that tick. The"
+" list is paged with ``offset`` and ``limit`` like the archive list."
+msgstr ""
+"ID контрольной точки имеет вид ``tick-N``. ``sim_time_ns`` - время симуляции этого такта. Список "
+"разбит на страницы с помощью ``offset`` и ``limit``, как и список архивов."
+
+#: ../../source/harmony/recording.rst:112
+msgid "A range that would produce too much data returns HTTP 413. Request a shorter range."
+msgstr "Если диапазон даёт слишком много данных, возвращается HTTP 413. Запросите более короткий диапазон."
+
+#: ../../source/harmony/recording.rst:27
+msgid ""
+"An archive contains the messages published during the run, in their original binary form, ordered"
+" by tick:"
+msgstr ""
+"Архив содержит сообщения, опубликованные во время запуска, в исходном двоичном виде, "
+"упорядоченные по тактам:"
+
+#: ../../source/harmony/recording.rst:36
+msgid "Archives are stored in the ``harmony-archives`` Docker volume and survive a restart of Harmony."
+msgstr "Архивы хранятся в томе Docker ``harmony-archives`` и сохраняются при перезапуске Harmony."
+
+#: ../../source/harmony/recording.rst:10
+msgid "Before You Start"
+msgstr "Перед началом"
+
+#: ../../source/harmony/recording.rst:95
+msgid "Content"
+msgstr "Содержимое"
+
+#: ../../source/harmony/recording.rst:48
+msgid ""
+"Each entry has the ``run_id``, the ``status`` (``complete`` or ``incomplete``) and the archive "
+"``schema_version``. ``limit`` is between 1 and 100."
+msgstr ""
+"У каждой записи есть ``run_id``, ``status`` (``complete`` или ``incomplete``) и "
+"``schema_version`` архива. ``limit`` принимает значения от 1 до 100."
+
+#: ../../source/harmony/recording.rst:102
+msgid "Entity poses rebuilt from checkpoints for entities recorded with the ``reconstruct`` rule."
+msgstr ""
+"Позы сущностей, восстановленные из контрольных точек, для сущностей, записанных по правилу "
+"``reconstruct``."
+
+#: ../../source/harmony/recording.rst:156
+msgid "Errors"
+msgstr "Ошибки"
+
+#: ../../source/harmony/recording.rst:94
+msgid "Field"
+msgstr "Поле"
+
+#: ../../source/harmony/recording.rst:128
+msgid "From the **Harmony repository root**:"
+msgstr "Из **корня репозитория Harmony**:"
+
+#: ../../source/harmony/recording.rst:4
+msgid ""
+"Harmony can record a simulated run into an archive, return any part of it later, and start a new "
+"run from a saved checkpoint. This page uses the run from :doc:`services-run`. Keep its "
+"``RUN_ID``, or list the archives to find it."
+msgstr ""
+"Harmony может записать симулированный запуск в архив, позже вернуть любую его часть и начать "
+"новый запуск с сохранённой контрольной точки. На этой странице используется запуск из руководства"
+" :doc:`«Управление транспортным средством с помощью сервисов» <services-run>`. Сохраните его "
+"``RUN_ID`` или найдите его в списке архивов."
+
+#: ../../source/harmony/recording.rst:171
+msgid ""
+"Invalid scenario files or query parameters, for example a replay window of more than 1000 ticks, "
+"or two checkpoint selectors at once."
+msgstr ""
+"Некорректные файлы сценария или параметры запроса, например окно воспроизведения длиннее 1000 "
+"тактов или два селектора контрольной точки одновременно."
+
+#: ../../source/harmony/recording.rst:40
+msgid "List Archives"
+msgstr "Список архивов"
+
+#: ../../source/harmony/recording.rst:53
+msgid "List Checkpoints"
+msgstr "Список контрольных точек"
+
+#: ../../source/harmony/recording.rst:122
+msgid ""
+"Make sure CARLA is free and the Agent Runtime from :doc:`services-run` is running. Send the same "
+"scenario files as the original run and select a checkpoint with exactly one of ``checkpoint_id``,"
+" ``tick`` or ``at_or_before_time_ns``. Without a selector, Harmony uses the latest checkpoint."
+msgstr ""
+"Убедитесь, что CARLA свободна и Agent Runtime из руководства :doc:`«Управление транспортным "
+"средством с помощью сервисов» <services-run>` работает. Отправьте те же файлы сценария, что и в "
+"исходном запуске, и выберите контрольную точку ровно одним из параметров ``checkpoint_id``, "
+"``tick`` или ``at_or_before_time_ns``. Без параметра Harmony берёт последнюю контрольную точку."
+
+#: ../../source/harmony/recording.rst:163
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/recording.rst:165
+msgid "No archive exists for this run ID."
+msgstr "Архива для этого ID запуска нет."
+
+#: ../../source/harmony/recording.rst:12
+msgid "Recording needs two things:"
+msgstr "Для записи нужны две вещи:"
+
+#: ../../source/harmony/recording.rst:2
+msgid "Recording, Replay and Resume"
+msgstr "Запись, воспроизведение и продолжение"
+
+#: ../../source/harmony/recording.rst:70
+msgid "Replay a Tick Range"
+msgstr "Воспроизведение диапазона тактов"
+
+#: ../../source/harmony/recording.rst:116
+msgid "Resume from a Checkpoint"
+msgstr "Продолжение с контрольной точки"
+
+#: ../../source/harmony/recording.rst:118
+msgid ""
+"Resuming starts a **new run** from a checkpoint of an archived run. Harmony restores the CARLA "
+"world, the services and the scheduler to the checkpoint and continues from its tick. The original"
+" archive is not changed."
+msgstr ""
+"Продолжение начинает **новый запуск** с контрольной точки архивного запуска. Harmony "
+"восстанавливает мир CARLA, сервисы и планировщик до состояния контрольной точки и продолжает с её"
+" такта. Исходный архив не меняется."
+
+#: ../../source/harmony/recording.rst:42
+msgid "Run in **Linux Bash or Ubuntu in WSL2**:"
+msgstr "Выполните в **Linux Bash или Ubuntu в WSL2**:"
+
+#: ../../source/harmony/recording.rst:152
+msgid ""
+"Services that keep state between ticks must support checkpoints. See :ref:`harmony-stateful-"
+"services`."
+msgstr ""
+"Сервисы, которые хранят состояние между тактами, должны поддерживать контрольные точки. См. :ref"
+":`harmony-stateful-services`."
+
+#: ../../source/harmony/recording.rst:162
+msgid "Status"
+msgstr "Статус"
+
+#: ../../source/harmony/recording.rst:174
+msgid "The Archive Worker is not running or not configured."
+msgstr "Archive Worker не запущен или не настроен."
+
+#: ../../source/harmony/recording.rst:167
+msgid "The archive is corrupt, or CARLA is reserved by another run."
+msgstr "Архив повреждён, или CARLA зарезервирована другим запуском."
+
+#: ../../source/harmony/recording.rst:109
+msgid ""
+"The messages are those of the Harmony wire format. The ``harmony_contracts`` package in the "
+"Harmony repository decodes them."
+msgstr ""
+"Сообщения имеют формат передачи данных Harmony. Их декодирует пакет ``harmony_contracts`` из "
+"репозитория Harmony."
+
+#: ../../source/harmony/recording.rst:97
+msgid ""
+"The recorded messages. Each has its Zenoh ``key``, ``tick``, ``sim_time_ns``, producer ``epoch``,"
+" sequence number ``seq`` and the message bytes in ``data_b64``. Entity pose messages also carry "
+"the decoded ``pose``."
+msgstr ""
+"Записанные сообщения. У каждого есть ключ Zenoh ``key``, ``tick``, ``sim_time_ns``, эпоха "
+"источника ``epoch``, порядковый номер ``seq`` и байты сообщения в ``data_b64``. Сообщения поз "
+"сущностей также содержат декодированную ``pose``."
+
+#: ../../source/harmony/recording.rst:169
+msgid "The replay range produces too much data."
+msgstr "Диапазон воспроизведения даёт слишком много данных."
+
+#: ../../source/harmony/recording.rst:139
+msgid ""
+"The request returns HTTP 202 with the new run ID. While the new run prepares, the stage shows "
+"``read_checkpoint`` and ``validate_checkpoint``, then the runtime checks, ``start_archive`` and "
+"``restore_checkpoint``. The run then becomes ``active`` at the checkpoint's tick and continues "
+"until its stop condition, here the goal. The ``origin`` field of its status names the parent run "
+"and the checkpoint."
+msgstr ""
+"Запрос возвращает HTTP 202 с ID нового запуска. Пока новый запуск готовится, этап показывает "
+"``read_checkpoint`` и ``validate_checkpoint``, затем проверки сред выполнения, ``start_archive`` "
+"и ``restore_checkpoint``. Затем запуск переходит в фазу ``active`` на такте контрольной точки и "
+"продолжается до своего условия остановки, здесь - до цели. Поле ``origin`` его статуса называет "
+"родительский запуск и контрольную точку."
+
+#: ../../source/harmony/recording.rst:88
+msgid "The response has three parts:"
+msgstr "Ответ состоит из трёх частей:"
+
+#: ../../source/harmony/recording.rst:146
+msgid ""
+"The scenario must compile to the same plan as the original run. A changed entity, sensor or "
+"service is rejected before the world is touched. The run settings may differ: you can, for "
+"example, stop the branch at another tick or record it with another profile. With "
+"``execution.mode: initialize_only`` the new run stops in ``ready`` at the restored state until "
+"you release it."
+msgstr ""
+"Сценарий должен компилироваться в тот же план, что и исходный запуск. Изменённая сущность, датчик"
+" или сервис отклоняется до обращения к миру. Настройки запуска могут отличаться: например, можно "
+"остановить ветку на другом такте или записать её с другим профилем. С ``execution.mode: "
+"initialize_only`` новый запуск останавливается в фазе ``ready`` в восстановленном состоянии, пока"
+" вы его не освободите."
+
+#: ../../source/harmony/recording.rst:25
+msgid "What Is Recorded"
+msgstr "Что записывается"
+
+#: ../../source/harmony/recording.rst:19
+msgid ""
+"While the run is active, ``archive_status`` in its status is ``recording``. After cleanup it is "
+"``complete`` if every required record and the final inventory were written, and ``incomplete`` "
+"otherwise. An incomplete archive can still be listed and read."
+msgstr ""
+"Пока запуск активен, ``archive_status`` в его статусе равен ``recording``. После очистки он равен"
+" ``complete``, если записаны все обязательные записи и итоговая опись, и ``incomplete`` в "
+"противном случае. Неполный архив тоже можно найти в списке и прочитать."
+
+#: ../../source/harmony/recording.rst:105
+msgid ""
+"With ``include_observation=true`` and a single tick (``first_tick`` equal to ``last_tick``), the "
+"tick boundary and world snapshot messages of that tick."
+msgstr ""
+"При ``include_observation=true`` и одном такте (``first_tick`` равен ``last_tick``) - сообщения "
+"границы такта и снимка мира для этого такта."
+
+#: ../../source/harmony/recording.rst:104
+msgid "``observation``"
+msgstr "``observation``"
+
+#: ../../source/harmony/recording.rst:96
+msgid "``original``"
+msgstr "``original``"
+
+#: ../../source/harmony/recording.rst:101
+msgid "``reconstructed``"
+msgstr "``reconstructed``"
+
+#: ../../source/harmony/recording.rst:16
+msgid ""
+"``recording.enabled: true`` in the run settings. :doc:`run-settings` describes the profiles and "
+"stream rules."
+msgstr ""
+"``recording.enabled: true`` в настройках запуска. Профили и правила для потоков описаны на "
+"странице :doc:`«Настройки запуска Harmony» <run-settings>`."
+
+#: ../../source/harmony/recording.rst:72
+msgid ""
+"``replay`` returns the recorded messages of an inclusive tick range of at most 1000 ticks. It "
+"reads only the archive and does not need CARLA:"
+msgstr ""
+"``replay`` возвращает записанные сообщения включительного диапазона тактов длиной не более 1000 "
+"тактов. Он читает только архив, и CARLA для него не нужна:"
+
+#: ../../source/harmony/recording.rst:33
+msgid ""
+"checkpoints: the state of the CARLA world, the scheduler and the services at tick 0, at every "
+"``recording.step`` ticks and at the final tick."
+msgstr ""
+"контрольные точки: состояние мира CARLA, планировщика и сервисов на такте 0, каждые "
+"``recording.step`` тактов и на последнем такте."
+
+#: ../../source/harmony/recording.rst:31
+msgid ""
+"entity poses, sensor samples, service inputs and outputs, control commands and their results, as "
+"selected by the recording profile;"
+msgstr ""
+"позы сущностей, измерения датчиков, входы и выходы сервисов, команды управления и результаты их "
+"выполнения в соответствии с профилем записи;"
+
+#: ../../source/harmony/recording.rst:14
+msgid "the Archive Worker, started with the ``archive`` Compose profile as shown in :doc:`installation`;"
+msgstr ""
+"Archive Worker, запущенный с профилем Compose ``archive``, как показано на странице "
+":doc:`«Установка Harmony» <installation>`;"
+
+#: ../../source/harmony/recording.rst:30
+msgid "the run manifest and lifecycle events;"
+msgstr "манифест запуска и события жизненного цикла;"
+

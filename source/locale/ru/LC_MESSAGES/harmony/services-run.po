@@ -1,0 +1,345 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/services-run.rst:224
+msgid "**A timeout.** ``run.yaml`` sets the budgets. See :doc:`run-settings`."
+msgstr "**Тайм-аут.** Бюджеты времени задаёт ``run.yaml``. См. :doc:`run-settings`."
+
+#: ../../source/harmony/services-run.rst:221
+msgid ""
+"**The archive is incomplete.** The simulation still runs, but ``archive_status`` ends as "
+"``incomplete``. Check that ``harmony-archive`` is running."
+msgstr ""
+"**Архив неполный.** Симуляция всё равно выполняется, но ``archive_status`` заканчивается "
+"значением ``incomplete``. Убедитесь, что ``harmony-archive`` работает."
+
+#: ../../source/harmony/services-run.rst:216
+msgid ""
+"**The runtime is not available.** The status shows the runtime as ``failed`` with a reason, and "
+"the run fails before CARLA is touched. Check that the runtime container is running and joined "
+"``harmony_default``, and read its log with ``docker compose -p harmony-edge -f "
+"deploy/runtime/compose.yaml logs``."
+msgstr ""
+"**Среда выполнения недоступна.** Статус показывает среду выполнения как ``failed`` с причиной, и "
+"запуск завершается неудачей до обращения к CARLA. Убедитесь, что контейнер среды выполнения "
+"работает и подключён к ``harmony_default``, и прочитайте его журнал командой ``docker compose -p "
+"harmony-edge -f deploy/runtime/compose.yaml logs``."
+
+#: ../../source/harmony/services-run.rst:168
+msgid "Call ``harmony_status \"$RUN_ID\"`` every few seconds. The output moves through these states:"
+msgstr ""
+"Вызывайте ``harmony_status \"$RUN_ID\"`` каждые несколько секунд. Вывод проходит через такие "
+"состояния:"
+
+#: ../../source/harmony/services-run.rst:2
+msgid "Drive a Vehicle with Services"
+msgstr "Управление транспортным средством с помощью сервисов"
+
+#: ../../source/harmony/services-run.rst:166
+msgid "Follow the Run"
+msgstr "Наблюдение за запуском"
+
+#: ../../source/harmony/services-run.rst:146
+msgid ""
+"From the **Harmony repository root**, validate the files. The scenario comes first, the base "
+"second and the run settings third:"
+msgstr ""
+"Из **корня репозитория Harmony** проверьте файлы. Сначала передаётся сценарий, затем базовый "
+"файл, затем настройки запуска:"
+
+#: ../../source/harmony/services-run.rst:178
+msgid "Harmony asks runtime ``edge`` whether it can host ``observer`` and ``pilot``."
+msgstr "Harmony спрашивает среду выполнения ``edge``, может ли она разместить ``observer`` и ``pilot``."
+
+#: ../../source/harmony/services-run.rst:185
+msgid "Harmony confirms the first frame of the built world."
+msgstr "Harmony подтверждает первый кадр построенного мира."
+
+#: ../../source/harmony/services-run.rst:100
+msgid ""
+"If you changed the CARLA ``host`` during installation, make the same change in "
+"``harmony_goal.yaml``."
+msgstr "Если при установке вы меняли ``host`` CARLA, внесите то же изменение в ``harmony_goal.yaml``."
+
+#: ../../source/harmony/services-run.rst:44
+msgid "In its entity list, ``car-49`` becomes a ``cav`` with the sensor and the two services:"
+msgstr "В его списке сущностей ``car-49`` становится ``cav`` с датчиком и двумя сервисами:"
+
+#: ../../source/harmony/services-run.rst:69
+msgid ""
+"Lists are replaced as a whole when files are merged. This is why the scenario repeats the "
+"complete entity list of the base. See :ref:`harmony-merge`."
+msgstr ""
+"При объединении файлов списки заменяются целиком. Поэтому сценарий повторяет полный список "
+"сущностей базового файла. См. :ref:`harmony-merge`."
+
+#: ../../source/harmony/services-run.rst:176
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/services-run.rst:241
+msgid ""
+"Next: :doc:`recording` works with the archive of this run. :doc:`custom-service` shows how to "
+"write your own service."
+msgstr ""
+"Далее: на странице :doc:`«Запись, воспроизведение и продолжение» <recording>` используется архив "
+"этого запуска. На странице :doc:`«Написание сервиса» <custom-service>` показано, как написать "
+"собственный сервис."
+
+#: ../../source/harmony/services-run.rst:175
+msgid "Output"
+msgstr "Вывод"
+
+#: ../../source/harmony/services-run.rst:22
+msgid "Read the Files"
+msgstr "Изучение файлов"
+
+#: ../../source/harmony/services-run.rst:104
+msgid "Restart Harmony with the Example Settings"
+msgstr "Перезапуск Harmony с настройками примера"
+
+#: ../../source/harmony/services-run.rst:229
+msgid "Return to the Default Settings"
+msgstr "Возврат к стандартным настройкам"
+
+#: ../../source/harmony/services-run.rst:4
+msgid ""
+"Run a synchronous simulation in which two services drive a vehicle to a goal, and record the run."
+" Complete :doc:`first-run` first. This page reuses its ``harmony_status`` helper."
+msgstr ""
+"Выполните синхронную симуляцию, в которой два сервиса ведут транспортное средство к цели, и "
+"запишите запуск. Сначала пройдите :doc:`«Первый запуск Harmony» <first-run>`. На этой странице "
+"снова используется вспомогательная функция ``harmony_status`` оттуда."
+
+#: ../../source/harmony/services-run.rst:106
+msgid ""
+"Run in **Linux Bash or Ubuntu in WSL2**, from ``deploy/local``. Start Harmony with the override "
+"file and the Archive Worker:"
+msgstr ""
+"Выполните в **Linux Bash или Ubuntu в WSL2**, из ``deploy/local``. Запустите Harmony с файлом "
+"переопределения и Archive Worker:"
+
+#: ../../source/harmony/services-run.rst:226
+msgid "See :doc:`troubleshooting` for more cases."
+msgstr "Другие случаи описаны на странице :doc:`«Устранение неполадок Harmony» <troubleshooting>`."
+
+#: ../../source/harmony/services-run.rst:120
+msgid "Start the Agent Runtime"
+msgstr "Запуск Agent Runtime"
+
+#: ../../source/harmony/services-run.rst:231
+msgid ""
+"Stop the runtime from the **Harmony repository root**, in the terminal with the exported "
+"variables. Then restart Harmony without the override file from ``deploy/local``:"
+msgstr ""
+"Остановите среду выполнения из **корня репозитория Harmony** в терминале с экспортированными "
+"переменными. Затем перезапустите Harmony без файла переопределения из ``deploy/local``:"
+
+#: ../../source/harmony/services-run.rst:181
+msgid "The Archive Worker opens the archive of the run."
+msgstr "Archive Worker открывает архив запуска."
+
+#: ../../source/harmony/services-run.rst:193
+msgid ""
+"The exact tick numbers depend on the vehicle dynamics. In the CARLA window, ``car-49`` "
+"accelerates along the road while the other actors move in step with it."
+msgstr ""
+"Точные номера тактов зависят от динамики транспортного средства. В окне CARLA ``car-49`` "
+"разгоняется по дороге, а остальные акторы движутся синхронно с ним."
+
+#: ../../source/harmony/services-run.rst:24
+msgid "The example uses four files from ``tests/scenarios/town10_observation``."
+msgstr "В примере используются четыре файла из ``tests/scenarios/town10_observation``."
+
+#: ../../source/harmony/services-run.rst:197
+msgid "The full status shows how the runtime was checked and whether the archive is complete:"
+msgstr "Полный статус показывает, как проверялась среда выполнения и завершён ли архив:"
+
+#: ../../source/harmony/services-run.rst:189
+msgid "The goal is reached. Harmony releases the resources."
+msgstr "Цель достигнута. Harmony освобождает ресурсы."
+
+#: ../../source/harmony/services-run.rst:155
+#, python-brace-format
+msgid "The response is ``{\"valid\":true,\"issues\":[]}``. Submit the same files:"
+msgstr "Ответ: ``{\"valid\":true,\"issues\":[]}``. Отправьте те же файлы:"
+
+#: ../../source/harmony/services-run.rst:191
+msgid "The run is finished and cleaned up."
+msgstr "Запуск завершён, ресурсы очищены."
+
+#: ../../source/harmony/services-run.rst:122
+msgid ""
+"The runtime image contains the Harmony contracts and the Agent Runtime with the reference "
+"services ``imu_observer`` and ``straight_pilot``. From the **Harmony repository root**, build it "
+"and start one runtime with the ID ``edge``:"
+msgstr ""
+"Образ среды выполнения содержит контракты Harmony и Agent Runtime с эталонными сервисами "
+"``imu_observer`` и ``straight_pilot``. Из **корня репозитория Harmony** соберите его и запустите "
+"одну среду выполнения с ID ``edge``:"
+
+#: ../../source/harmony/services-run.rst:8
+msgid "The scenario adds three things to the first run:"
+msgstr "По сравнению с первым запуском сценарий добавляет три вещи:"
+
+#: ../../source/harmony/services-run.rst:17
+msgid ""
+"The services run in an Agent Runtime with the ID ``edge``. Harmony advances the world one 50 ms "
+"step at a time and applies the pilot's command before each step."
+msgstr ""
+"Сервисы работают в Agent Runtime с ID ``edge``. Harmony продвигает мир шагами по 50 мс и "
+"применяет команду пилота перед каждым шагом."
+
+#: ../../source/harmony/services-run.rst:187
+msgid "The simulation runs. The third value is the latest confirmed tick."
+msgstr "Симуляция идёт. Третье значение - последний подтверждённый такт."
+
+#: ../../source/harmony/services-run.rst:183
+msgid "The worker loads the map and spawns the actors."
+msgstr "Исполнитель загружает карту и создаёт акторов."
+
+#: ../../source/harmony/services-run.rst:144
+msgid "Validate and Start the Run"
+msgstr "Проверка и начало запуска"
+
+#: ../../source/harmony/services-run.rst:214
+msgid "When the Run Fails"
+msgstr "Если запуск не удался"
+
+#: ../../source/harmony/services-run.rst:140
+msgid ""
+"Without ``HARMONY_RUN_ID``, the runtime accepts assignments for any run. Set it to serve a single"
+" run only."
+msgstr ""
+"Без ``HARMONY_RUN_ID`` среда выполнения принимает назначения от любого запуска. Задайте эту "
+"переменную, чтобы обслуживать только один запуск."
+
+#: ../../source/harmony/services-run.rst:186
+msgid "``active initialized 12 None``"
+msgstr "``active initialized 12 None``"
+
+#: ../../source/harmony/services-run.rst:190
+msgid "``completed initialized 40 goal``"
+msgstr "``completed initialized 40 goal``"
+
+#: ../../source/harmony/services-run.rst:97
+msgid ""
+"``compose.goal.yaml`` mounts ``harmony_goal.yaml`` into the API container in place of "
+"``deploy/local/harmony.yaml``."
+msgstr ""
+"``compose.goal.yaml`` монтирует ``harmony_goal.yaml`` в контейнер API вместо "
+"``deploy/local/harmony.yaml``."
+
+#: ../../source/harmony/services-run.rst:116
+msgid ""
+"``harmony-archive`` joins the services listed in the first run. Compose recreates the API with "
+"the new settings file."
+msgstr ""
+"К сервисам из первого запуска добавляется ``harmony-archive``. Compose пересоздаёт API с новым "
+"файлом настроек."
+
+#: ../../source/harmony/services-run.rst:135
+msgid ""
+"``harmony_default`` is the Docker network of the ``harmony`` Compose project. The runtime joins "
+"it to reach the Zenoh router at ``tcp/zenoh:7447``. Keep these variables exported in this "
+"terminal: the later ``logs`` and ``down`` commands for the runtime read the same file."
+msgstr ""
+"``harmony_default`` - сеть Docker проекта Compose ``harmony``. Среда выполнения подключается к "
+"ней, чтобы достучаться до маршрутизатора Zenoh по адресу ``tcp/zenoh:7447``. Не закрывайте этот "
+"терминал с экспортированными переменными: последующие команды ``logs`` и ``down`` для среды "
+"выполнения читают тот же файл."
+
+#: ../../source/harmony/services-run.rst:82
+msgid ""
+"``harmony_goal.yaml`` is a deployment settings file. In addition to the CARLA connection, it "
+"declares the runtime ``edge`` and assigns both services to it:"
+msgstr ""
+"``harmony_goal.yaml`` - файл настроек развертывания. Помимо подключения CARLA, он объявляет среду"
+" выполнения ``edge`` и назначает ей оба сервиса:"
+
+#: ../../source/harmony/services-run.rst:184
+msgid "``initializing confirm_initial_frame``"
+msgstr "``initializing confirm_initial_frame``"
+
+#: ../../source/harmony/services-run.rst:182
+msgid "``initializing execute_tasks``"
+msgstr "``initializing execute_tasks``"
+
+#: ../../source/harmony/services-run.rst:177
+msgid "``preparing check_runtimes``"
+msgstr "``preparing check_runtimes``"
+
+#: ../../source/harmony/services-run.rst:180
+msgid "``preparing start_archive``"
+msgstr "``preparing start_archive``"
+
+#: ../../source/harmony/services-run.rst:26
+msgid ""
+"``recorded_goal.yaml`` is the scenario. It is uploaded over ``observation.yaml``, which serves as"
+" its base. The scenario switches the world and Traffic Manager to synchronous mode, defines the "
+"IMU, and sets the goal:"
+msgstr ""
+"``recorded_goal.yaml`` - это сценарий. Он загружается поверх ``observation.yaml``, который служит"
+" ему базовым файлом. Сценарий переводит мир и Traffic Manager в синхронный режим, определяет IMU "
+"и задаёт цель:"
+
+#: ../../source/harmony/services-run.rst:188
+msgid "``releasing initialized 40 goal``"
+msgstr "``releasing initialized 40 goal``"
+
+#: ../../source/harmony/services-run.rst:72
+msgid "``run.yaml`` holds the run settings. It enables recording and stops the run at the scenario goal:"
+msgstr ""
+"``run.yaml`` содержит настройки запуска. Он включает запись и останавливает запуск при достижении"
+" цели сценария:"
+
+#: ../../source/harmony/services-run.rst:209
+msgid ""
+"``runtimes`` lists ``edge`` with the state ``available``. ``archive`` is ``complete`` once the "
+"archive is sealed. Keep ``RUN_ID``: :doc:`recording` replays this run and resumes it from a "
+"checkpoint."
+msgstr ""
+"В ``runtimes`` указана ``edge`` в состоянии ``available``. ``archive`` принимает значение "
+"``complete``, когда архив запечатан. Сохраните ``RUN_ID``: на странице :doc:`«Запись, "
+"воспроизведение и продолжение» <recording>` этот запуск воспроизводится и продолжается с "
+"контрольной точки."
+
+#: ../../source/harmony/services-run.rst:14
+msgid ""
+"a completion goal: the run ends when ``car-49`` is within 1 m of the point ``(40, 137.58)``, 10 m"
+" ahead of its start."
+msgstr ""
+"цель завершения: запуск заканчивается, когда ``car-49`` оказывается не дальше 1 м от точки ``(40,"
+" 137.58)``, в 10 м впереди от старта."
+
+#: ../../source/harmony/services-run.rst:10
+msgid "a connected vehicle ``car-49`` with an IMU sensor;"
+msgstr "подключённое транспортное средство ``car-49`` с датчиком IMU;"
+
+#: ../../source/harmony/services-run.rst:11
+msgid ""
+"two services on that vehicle: ``observer`` reads the IMU and publishes the forward acceleration, "
+"``pilot`` reads the acceleration and publishes a throttle command;"
+msgstr ""
+"два сервиса на этом транспортном средстве: ``observer`` читает IMU и публикует продольное "
+"ускорение, ``pilot`` читает ускорение и публикует команду газа;"
+

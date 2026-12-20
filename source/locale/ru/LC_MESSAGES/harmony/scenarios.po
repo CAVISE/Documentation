@@ -1,0 +1,840 @@
+# Russian translations for CAVISE.
+# Copyright (C) 2026 CAVISE Dev Team
+# This file is distributed under the same license as the CAVISE project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CAVISE 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/CAVISE/Documentation/issues\n"
+"POT-Creation-Date: 2026-12-20 17:23+0400\n"
+"PO-Revision-Date: 2026-12-20 14:48+0400\n"
+"Last-Translator: CAVISE Dev Team\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 &&"
+" (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/harmony/scenarios.rst:362
+msgid ""
+"**Lists are replaced as a whole.** To change one entity, repeat the complete ``objects.entities``"
+" list in the scenario."
+msgstr ""
+"**Списки заменяются целиком.** Чтобы изменить одну сущность, повторите в сценарии полный список "
+"``objects.entities``."
+
+#: ../../source/harmony/scenarios.rst:14
+msgid "A Complete Example"
+msgstr "Полный пример"
+
+#: ../../source/harmony/scenarios.rst:4
+msgid ""
+"A Harmony scenario is a YAML document that describes the initial world, the entities in it and, "
+"optionally, when the scenario is complete. This page explains the document section by section, "
+"then shows how to combine files and how to read validation results."
+msgstr ""
+"Сценарий Harmony - это YAML-документ, который описывает начальное состояние мира, сущности в нём "
+"и, при необходимости, условие завершения сценария. На этой странице документ разобран по "
+"разделам, а затем показано, как объединять файлы и читать результаты проверки."
+
+#: ../../source/harmony/scenarios.rst:439
+msgid ""
+"A JSON submission cannot add bases or run settings. The stored revision already contains its "
+"bases."
+msgstr ""
+"Отправка JSON не может добавить базовые файлы или настройки запуска. Сохранённая ревизия уже "
+"содержит свои базовые файлы."
+
+#: ../../source/harmony/scenarios.rst:397
+msgid "A required key is missing, a key is misspelled, or a value has the wrong type."
+msgstr "Не хватает обязательного ключа, ключ написан с ошибкой или значение имеет неверный тип."
+
+#: ../../source/harmony/scenarios.rst:276
+msgid ""
+"A service is an application with an ``instance_id`` and typed ports. It runs in an Agent Runtime,"
+" receives data at each tick and can publish data or control the vehicle:"
+msgstr ""
+"Сервис - это приложение с ``instance_id`` и типизированными портами. Он работает в Agent Runtime,"
+" получает данные на каждом такте и может публиковать данные или управлять транспортным средством:"
+
+#: ../../source/harmony/scenarios.rst:411
+msgid "A stored scenario does not exist, or the catalog is not configured."
+msgstr "Сохранённый сценарий не существует, или каталог не настроен."
+
+#: ../../source/harmony/scenarios.rst:351
+msgid ""
+"A submission can contain one scenario file and any number of base files. The bases are merged in "
+"the order given, then the scenario is merged over them. Later files win."
+msgstr ""
+"Отправка может содержать один файл сценария и любое число базовых файлов. Базовые файлы "
+"объединяются в указанном порядке, затем поверх них накладывается сценарий. Более поздние файлы "
+"имеют приоритет."
+
+#: ../../source/harmony/scenarios.rst:400
+msgid "A value is outside its range, such as a weather percentage above 100."
+msgstr "Значение вне допустимого диапазона, например процент погоды больше 100."
+
+#: ../../source/harmony/scenarios.rst:421
+msgid ""
+"Add ``save_as`` to a run submission to store the scenario, together with its base files, as a new"
+" revision under that name:"
+msgstr ""
+"Добавьте ``save_as`` к отправке запуска, чтобы сохранить сценарий вместе с его базовыми файлами "
+"как новую ревизию под этим именем:"
+
+#: ../../source/harmony/scenarios.rst:174
+msgid "All spawned entities accept an optional ``name`` and an RGB ``color``."
+msgstr "Все создаваемые сущности принимают необязательные ``name`` и цвет RGB ``color``."
+
+#: ../../source/harmony/scenarios.rst:196
+msgid "Allow automatic lane changes. Default ``false``."
+msgstr "Разрешает автоматическую смену полосы. По умолчанию ``false``."
+
+#: ../../source/harmony/scenarios.rst:402
+msgid "An ID repeats, or a goal, sensor or service refers to an ID that does not exist."
+msgstr "ID повторяется, или цель, датчик либо сервис ссылается на несуществующий ID."
+
+#: ../../source/harmony/scenarios.rst:167
+msgid ""
+"Any other CARLA actor. ``parent_entity_id`` attaches it to another entity. ``simulate_physics`` "
+"is ``true`` by default."
+msgstr ""
+"Любой другой актор CARLA. ``parent_entity_id`` прикрепляет его к другой сущности. "
+"``simulate_physics`` по умолчанию ``true``."
+
+#: ../../source/harmony/scenarios.rst:87
+msgid "CARLA Traffic Manager settings and generated background traffic."
+msgstr "Настройки CARLA Traffic Manager и генерируемого фонового трафика."
+
+#: ../../source/harmony/scenarios.rst:78
+msgid "CARLA participant, map, physics, seed and weather."
+msgstr "Участник CARLA, карта, физика, начальное значение генератора и погода."
+
+#: ../../source/harmony/scenarios.rst:392
+msgid "Code"
+msgstr "Код"
+
+#: ../../source/harmony/scenarios.rst:349
+msgid "Combining Files"
+msgstr "Объединение файлов"
+
+#: ../../source/harmony/scenarios.rst:328
+msgid "Completion Goal"
+msgstr "Цель завершения"
+
+#: ../../source/harmony/scenarios.rst:90
+msgid "Condition that completes the scenario in ``simulate`` mode."
+msgstr "Условие, которое завершает сценарий в режиме ``simulate``."
+
+#: ../../source/harmony/scenarios.rst:151
+msgid ""
+"Connected and automated vehicle. Can carry ``sensors``, ``applications`` and ``goals``. "
+"``autopilot_enabled`` hands it to Traffic Manager. Leave it ``false`` when a service drives the "
+"vehicle."
+msgstr ""
+"Подключённое автоматизированное транспортное средство. Может нести ``sensors``, ``applications`` "
+"и ``goals``. ``autopilot_enabled`` передаёт его Traffic Manager. Оставьте ``false``, если "
+"транспортным средством управляет сервис."
+
+#: ../../source/harmony/scenarios.rst:70
+msgid "Content"
+msgstr "Содержимое"
+
+#: ../../source/harmony/scenarios.rst:96
+msgid "Cooperative-perception settings."
+msgstr "Настройки кооперативного восприятия."
+
+#: ../../source/harmony/scenarios.rst:194
+msgid "Distance to keep to the vehicle ahead, in metres. Default ``5``."
+msgstr "Дистанция до впереди идущего транспортного средства в метрах. По умолчанию ``5``."
+
+#: ../../source/harmony/scenarios.rst:138
+msgid ""
+"Each entry in ``objects.entities`` has an ``entity_type`` and an ``entity_id``. IDs must be "
+"unique: goals, services, recording rules and replays refer to entities by ID. Spawned entities "
+"also need a ``blueprint`` and a ``pose``. A blueprint can be an exact ID such as "
+"``vehicle.tesla.model3`` or a filter such as ``\"walker.pedestrian.*\"``."
+msgstr ""
+"У каждой записи в ``objects.entities`` есть ``entity_type`` и ``entity_id``. ID должны быть "
+"уникальными: цели, сервисы, правила записи и воспроизведение ссылаются на сущности по ID. "
+"Создаваемым сущностям также нужны ``blueprint`` и ``pose``. Блюпринт может быть точным ID, "
+"например ``vehicle.tesla.model3``, или фильтром, например ``\"walker.pedestrian.*\"``."
+
+#: ../../source/harmony/scenarios.rst:309
+#, python-brace-format
+msgid ""
+"Each input has a ``name``, a ``schema_id`` and a ``source``: ``{sensor_id: ...}`` for a sensor "
+"mounted on the same entity, or ``{instance_id: ..., port: ...}`` for the output of another "
+"service."
+msgstr ""
+"У каждого входа есть ``name``, ``schema_id`` и ``source``: ``{sensor_id: ...}`` для датчика на "
+"той же сущности или ``{instance_id: ..., port: ...}`` для выхода другого сервиса."
+
+#: ../../source/harmony/scenarios.rst:313
+msgid ""
+"Each output has a ``name`` and a ``schema_id``. ``vehicle_control: true`` sends the output to the"
+" entity as a control command and requires the schema ``harmony/vehicle-control/v1``."
+msgstr ""
+"У каждого выхода есть ``name`` и ``schema_id``. ``vehicle_control: true`` отправляет выход "
+"сущности как команду управления и требует схему ``harmony/vehicle-control/v1``."
+
+#: ../../source/harmony/scenarios.rst:136
+msgid "Entities"
+msgstr "Сущности"
+
+#: ../../source/harmony/scenarios.rst:208
+msgid ""
+"Exact vehicle blueprint for generated traffic. Without it, a random ``vehicle.*`` blueprint is "
+"chosen. Not used when ``blueprint_selection.use_multi_class_bp`` is enabled."
+msgstr ""
+"Точный блюпринт транспортного средства для генерируемого трафика. Если не задан, выбирается "
+"случайный блюпринт ``vehicle.*``. Не используется, если включено "
+"``blueprint_selection.use_multi_class_bp``."
+
+#: ../../source/harmony/scenarios.rst:108 ../../source/harmony/scenarios.rst:187
+#: ../../source/harmony/scenarios.rst:302
+msgid "Field"
+msgstr "Поле"
+
+#: ../../source/harmony/scenarios.rst:405
+msgid "Fields contradict each other, such as substeps that cannot cover a tick."
+msgstr "Поля противоречат друг другу, например подшаги не покрывают такт."
+
+#: ../../source/harmony/scenarios.rst:204
+msgid ""
+"Generate additional background vehicles on a grid. Each range sets ``x_min``, ``x_max``, "
+"``y_min``, ``y_max``, ``x_step``, ``y_step``, ``vehicle_num`` and an ``entity_id_prefix`` for the"
+" generated IDs."
+msgstr ""
+"Создаёт дополнительные фоновые транспортные средства на сетке. Каждый диапазон задаёт ``x_min``, "
+"``x_max``, ``y_min``, ``y_max``, ``x_step``, ``y_step``, ``vehicle_num`` и ``entity_id_prefix`` "
+"для генерируемых ID."
+
+#: ../../source/harmony/scenarios.rst:416
+msgid ""
+"Harmony can store validated scenarios as numbered revisions. The catalog is disabled unless the "
+"API has a database. Set ``HARMONY_DATABASE_URL`` for the ``harmony-api`` service, for example to "
+"an SQLite file on a mounted volume or to a PostgreSQL URL."
+msgstr ""
+"Harmony может хранить проверенные сценарии в виде пронумерованных ревизий. Каталог отключён, пока"
+" у API нет базы данных. Задайте ``HARMONY_DATABASE_URL`` для сервиса ``harmony-api``, например "
+"путь к файлу SQLite на смонтированном томе или URL PostgreSQL."
+
+#: ../../source/harmony/scenarios.rst:269
+msgid ""
+"Harmony converts IMU, LiDAR and collision samples to a vehicle frame with X forward, Y left and Z"
+" up (FLU). Camera images are RGB with 8 bits per channel. Collision sensors report events and "
+"have no sampling interval."
+msgstr ""
+"Harmony переводит измерения IMU, LiDAR и датчика столкновений в систему координат транспортного "
+"средства: X вперёд, Y влево, Z вверх (FLU). Изображения камер передаются в RGB по 8 бит на канал."
+" Датчики столкновений сообщают о событиях и не имеют интервала измерений."
+
+#: ../../source/harmony/scenarios.rst:430
+msgid ""
+"Later, validate or start the stored scenario by name with a JSON body. Omit ``revision_number`` "
+"to use the latest revision:"
+msgstr ""
+"Позже проверяйте или запускайте сохранённый сценарий по имени с телом JSON. Чтобы использовать "
+"последнюю ревизию, не указывайте ``revision_number``:"
+
+#: ../../source/harmony/scenarios.rst:360
+msgid ""
+"Mappings are merged key by key. A scenario that sets only ``world.weather`` keeps the rest of "
+"``world`` from the base."
+msgstr ""
+"Словари объединяются по ключам. Сценарий, который задаёт только ``world.weather``, сохраняет "
+"остальную часть ``world`` из базового файла."
+
+#: ../../source/harmony/scenarios.rst:109 ../../source/harmony/scenarios.rst:188
+#: ../../source/harmony/scenarios.rst:303
+msgid "Meaning"
+msgstr "Значение"
+
+#: ../../source/harmony/scenarios.rst:111
+msgid "Name of the CARLA connection in the deployment settings, usually ``carla``."
+msgstr "Имя подключения CARLA в настройках развертывания, обычно ``carla``."
+
+#: ../../source/harmony/scenarios.rst:80 ../../source/harmony/scenarios.rst:83
+#: ../../source/harmony/scenarios.rst:86 ../../source/harmony/scenarios.rst:89
+#: ../../source/harmony/scenarios.rst:92 ../../source/harmony/scenarios.rst:95
+msgid "No"
+msgstr "Нет"
+
+#: ../../source/harmony/scenarios.rst:170
+msgid ""
+"Object that already exists in the map, referenced by ``map_object_id`` and ``reference_type`` "
+"(``landmark`` or ``environment_object``). Nothing is spawned."
+msgstr ""
+"Объект, который уже есть на карте, задаётся через ``map_object_id`` и ``reference_type`` "
+"(``landmark`` или ``environment_object``). Ничего не создаётся."
+
+#: ../../source/harmony/scenarios.rst:364
+#, python-brace-format
+msgid ""
+"OmegaConf interpolation such as ``${world.seed}`` is resolved after merging. A broken reference "
+"is reported as ``INTERPOLATION_ERROR``."
+msgstr ""
+"Интерполяция OmegaConf, например ``${world.seed}``, вычисляется после объединения. Неверная "
+"ссылка сообщается как ``INTERPOLATION_ERROR``."
+
+#: ../../source/harmony/scenarios.rst:249
+msgid "Payload schema of its samples"
+msgstr "Схема данных измерений"
+
+#: ../../source/harmony/scenarios.rst:161
+msgid ""
+"Pedestrian. With ``destination``, CARLA's walker AI walks it there at ``speed_mps`` (default "
+"1.4). Without it, the pedestrian stands still."
+msgstr ""
+"Пешеход. С ``destination`` ИИ пешеходов CARLA ведёт его туда со скоростью ``speed_mps`` (по "
+"умолчанию 1,4). Без него пешеход стоит на месте."
+
+#: ../../source/harmony/scenarios.rst:190
+#, python-format
+msgid ""
+"Percentage difference from the speed limit. ``0`` drives at the limit, ``30`` drives 30 % slower,"
+" negative values drive faster. Default ``-100``."
+msgstr ""
+"Отклонение от ограничения скорости в процентах. ``0`` - движение с разрешённой скоростью, ``30`` "
+"- на 30 % медленнее, отрицательные значения - быстрее. По умолчанию ``-100``."
+
+#: ../../source/harmony/scenarios.rst:124
+msgid ""
+"Physics substeps within a tick. With substepping on, ``fixed_delta_ns`` must not exceed "
+"``max_substep_delta_ns * max_substeps``."
+msgstr ""
+"Подшаги физики внутри такта. При включённых подшагах ``fixed_delta_ns`` не должно превышать "
+"``max_substep_delta_ns * max_substeps``."
+
+#: ../../source/harmony/scenarios.rst:54
+msgid ""
+"Positions are CARLA world coordinates in metres, rotations are in degrees. Take positions from "
+"the map, for example from ``world.get_map().get_spawn_points()`` in a CARLA client, or from the "
+"spectator location in the CARLA window. A spawn fails when the pose collides with a building, an "
+"object or another actor. A vehicle placed off the road spawns, but Traffic Manager cannot drive "
+"it."
+msgstr ""
+"Позиции задаются в мировых координатах CARLA в метрах, углы поворота - в градусах. Берите позиции"
+" с карты, например из ``world.get_map().get_spawn_points()`` в клиенте CARLA или из положения "
+"наблюдателя в окне CARLA. Создание не удаётся, если поза пересекается со зданием, объектом или "
+"другим актором. Транспортное средство вне дороги создаётся, но Traffic Manager не сможет им "
+"управлять."
+
+#: ../../source/harmony/scenarios.rst:199
+msgid "Probability, in percent, of ignoring traffic lights, signs, vehicles or pedestrians."
+msgstr "Вероятность в процентах игнорировать светофоры, знаки, транспортные средства или пешеходов."
+
+#: ../../source/harmony/scenarios.rst:128
+msgid "Random seed for world initialization. Default ``11``."
+msgstr "Начальное значение генератора случайных чисел для инициализации мира. По умолчанию ``11``."
+
+#: ../../source/harmony/scenarios.rst:69
+msgid "Required"
+msgstr "Обязательный"
+
+#: ../../source/harmony/scenarios.rst:84
+msgid "Reusable sensor models, referenced by sensor mounts."
+msgstr "Повторно используемые модели датчиков, на которые ссылаются точки установки датчиков."
+
+#: ../../source/harmony/scenarios.rst:155
+msgid "Roadside unit. Can carry ``sensors`` and ``applications``."
+msgstr "Придорожное устройство. Может нести ``sensors`` и ``applications``."
+
+#: ../../source/harmony/scenarios.rst:414
+msgid "Saving Scenarios in the Catalog"
+msgstr "Сохранение сценариев в каталоге"
+
+#: ../../source/harmony/scenarios.rst:68
+msgid "Section"
+msgstr "Раздел"
+
+#: ../../source/harmony/scenarios.rst:213
+msgid "Sensors"
+msgstr "Датчики"
+
+#: ../../source/harmony/scenarios.rst:215
+msgid ""
+"Sensors are declared in two places. ``sensor_definitions`` defines a sensor model once. A "
+"``sensors`` entry on a ``cav`` or ``rsu`` mounts an instance of it:"
+msgstr ""
+"Датчики объявляются в двух местах. ``sensor_definitions`` один раз определяет модель датчика. "
+"Запись ``sensors`` у ``cav`` или ``rsu`` устанавливает её экземпляр:"
+
+#: ../../source/harmony/scenarios.rst:305
+msgid "Service type registered in the Agent Runtime."
+msgstr "Тип сервиса, зарегистрированный в Agent Runtime."
+
+#: ../../source/harmony/scenarios.rst:274
+msgid "Services"
+msgstr "Сервисы"
+
+#: ../../source/harmony/scenarios.rst:121
+msgid ""
+"Simulation time of one tick in nanoseconds. Default ``50000000`` (50 ms, 20 ticks per simulated "
+"second)."
+msgstr ""
+"Время симуляции одного такта в наносекундах. По умолчанию ``50000000`` (50 мс, 20 тактов на "
+"секунду симуляции)."
+
+#: ../../source/harmony/scenarios.rst:9
+msgid ""
+"Start from a working file. ``tests/scenarios/town10_observation`` in the Harmony repository "
+"contains the scenarios used in :doc:`first-run` and :doc:`services-run`."
+msgstr ""
+"Начинайте с рабочего файла. В каталоге ``tests/scenarios/town10_observation`` репозитория Harmony"
+" лежат сценарии из руководств :doc:`«Первый запуск Harmony» <first-run>` и :doc:`«Управление "
+"транспортным средством с помощью сервисов» <services-run>`."
+
+#: ../../source/harmony/scenarios.rst:164
+msgid ""
+"Stationary prop. ``attributes`` sets blueprint attributes. ``simulate_physics`` is ``false`` by "
+"default."
+msgstr ""
+"Неподвижный объект. ``attributes`` задаёт атрибуты блюпринта. ``simulate_physics`` по умолчанию "
+"``false``."
+
+#: ../../source/harmony/scenarios.rst:408
+msgid "The document uses a schema version or feature that Harmony does not support."
+msgstr "Документ использует версию схемы или возможность, которую Harmony не поддерживает."
+
+#: ../../source/harmony/scenarios.rst:395
+msgid "The file is not valid YAML."
+msgstr "Файл не является корректным YAML."
+
+#: ../../source/harmony/scenarios.rst:16
+msgid ""
+"The following scenario loads Town10HD_Opt in synchronous mode, places one connected vehicle "
+"driven by CARLA autopilot and one pedestrian, and completes when the vehicle is 20 m down the "
+"road:"
+msgstr ""
+"Следующий сценарий загружает Town10HD_Opt в синхронном режиме, размещает одно подключённое "
+"транспортное средство под управлением автопилота CARLA и одного пешехода и завершается, когда "
+"транспортное средство проедет 20 м по дороге:"
+
+#: ../../source/harmony/scenarios.rst:239
+msgid ""
+"The mount pose is relative to the entity. ``sensor_id`` must be unique on that entity. "
+"``attachment_type`` is ``rigid`` by default. ``sensor_tick_ns`` is the sampling interval in "
+"simulation time. ``0`` samples at every tick."
+msgstr ""
+"Поза установки задаётся относительно сущности. ``sensor_id`` должен быть уникальным в пределах "
+"сущности. ``attachment_type`` по умолчанию ``rigid``. ``sensor_tick_ns`` - интервал измерений во "
+"времени симуляции. ``0`` означает измерение на каждом такте."
+
+#: ../../source/harmony/scenarios.rst:317
+msgid ""
+"The services form a graph. Harmony orders it and rejects unknown sources, mismatched schemas, "
+"cycles and inputs that read a ``vehicle_control`` output. The current runtime protocol has two "
+"limits: a service has exactly one input, and named services cannot have ``settings``. "
+"Applications without ``instance_id`` are legacy applications without ports and do not run in an "
+"Agent Runtime."
+msgstr ""
+"Сервисы образуют граф. Harmony упорядочивает его и отклоняет неизвестные источники, несовпадающие"
+" схемы, циклы и входы, которые читают выход ``vehicle_control``. У текущего протокола сред "
+"выполнения два ограничения: у сервиса ровно один вход, а у именованных сервисов не может быть "
+"``settings``. Приложения без ``instance_id`` - это устаревшие приложения без портов, они не "
+"работают в Agent Runtime."
+
+#: ../../source/harmony/scenarios.rst:324
+msgid ""
+"To run, every service must be assigned to a runtime in the deployment settings. See :ref"
+":`harmony-runtime-assignments`."
+msgstr ""
+"Чтобы сервис мог работать, его нужно назначить среде выполнения в настройках развертывания. См. "
+":ref:`harmony-runtime-assignments`."
+
+#: ../../source/harmony/scenarios.rst:62
+msgid "Top-Level Sections"
+msgstr "Разделы верхнего уровня"
+
+#: ../../source/harmony/scenarios.rst:177
+msgid "Traffic Manager"
+msgstr "Traffic Manager"
+
+#: ../../source/harmony/scenarios.rst:202
+msgid "Traffic Manager random seed."
+msgstr "Начальное значение генератора случайных чисел Traffic Manager."
+
+#: ../../source/harmony/scenarios.rst:393
+msgid "Typical cause"
+msgstr "Типичная причина"
+
+#: ../../source/harmony/scenarios.rst:307
+msgid "Unique service ID. The deployment settings assign it to a runtime."
+msgstr "Уникальный ID сервиса. Настройки развертывания назначают его среде выполнения."
+
+#: ../../source/harmony/scenarios.rst:98
+msgid "Unknown keys are rejected with ``UNKNOWN_FIELD``, so a typo does not go unnoticed."
+msgstr ""
+"Неизвестные ключи отклоняются с кодом ``UNKNOWN_FIELD``, поэтому опечатка не останется "
+"незамеченной."
+
+#: ../../source/harmony/scenarios.rst:149
+msgid "Use and specific fields"
+msgstr "Назначение и особые поля"
+
+#: ../../source/harmony/scenarios.rst:371
+msgid "Validation Results"
+msgstr "Результаты проверки"
+
+#: ../../source/harmony/scenarios.rst:157
+msgid ""
+"Vehicle driven by Traffic Manager. Optional ``vehicle_speed_perc`` and ``auto_lane_change`` "
+"override the global Traffic Manager settings for this vehicle."
+msgstr ""
+"Транспортное средство под управлением Traffic Manager. Необязательные ``vehicle_speed_perc`` и "
+"``auto_lane_change`` переопределяют для него глобальные настройки Traffic Manager."
+
+#: ../../source/harmony/scenarios.rst:93
+msgid "Weighted selection of vehicle classes for generated traffic."
+msgstr "Взвешенный выбор классов транспортных средств для генерируемого трафика."
+
+#: ../../source/harmony/scenarios.rst:102
+msgid "World"
+msgstr "Мир"
+
+#: ../../source/harmony/scenarios.rst:2
+msgid "Writing Harmony Scenarios"
+msgstr "Написание сценариев Harmony"
+
+#: ../../source/harmony/scenarios.rst:72 ../../source/harmony/scenarios.rst:77
+msgid "Yes"
+msgstr "Да"
+
+#: ../../source/harmony/scenarios.rst:401
+msgid "``DUPLICATE_ID``, ``UNKNOWN_REFERENCE``"
+msgstr "``DUPLICATE_ID``, ``UNKNOWN_REFERENCE``"
+
+#: ../../source/harmony/scenarios.rst:404
+msgid "``INCONSISTENT_CONFIGURATION``"
+msgstr "``INCONSISTENT_CONFIGURATION``"
+
+#: ../../source/harmony/scenarios.rst:396
+msgid "``MISSING_FIELD``, ``UNKNOWN_FIELD``, ``INVALID_TYPE``"
+msgstr "``MISSING_FIELD``, ``UNKNOWN_FIELD``, ``INVALID_TYPE``"
+
+#: ../../source/harmony/scenarios.rst:399
+msgid "``OUT_OF_RANGE``"
+msgstr "``OUT_OF_RANGE``"
+
+#: ../../source/harmony/scenarios.rst:373
+msgid ""
+"``POST /v1/config/validate`` and ``POST /v1/runs`` check the same things. A rejected scenario "
+"returns HTTP 422 with an ordered list of issues:"
+msgstr ""
+"``POST /v1/config/validate`` и ``POST /v1/runs`` проверяют одно и то же. Для отклонённого "
+"сценария возвращается HTTP 422 с упорядоченным списком проблем:"
+
+#: ../../source/harmony/scenarios.rst:410
+msgid "``SCENARIO_NOT_FOUND``, ``SCENARIO_CATALOG_UNAVAILABLE``"
+msgstr "``SCENARIO_NOT_FOUND``, ``SCENARIO_CATALOG_UNAVAILABLE``"
+
+#: ../../source/harmony/scenarios.rst:407
+msgid "``UNSUPPORTED_SCHEMA_VERSION``, ``UNSUPPORTED_FEATURE``"
+msgstr "``UNSUPPORTED_SCHEMA_VERSION``, ``UNSUPPORTED_FEATURE``"
+
+#: ../../source/harmony/scenarios.rst:394
+msgid "``YAML_SYNTAX_ERROR``"
+msgstr "``YAML_SYNTAX_ERROR``"
+
+#: ../../source/harmony/scenarios.rst:304
+msgid "``application_type``"
+msgstr "``application_type``"
+
+#: ../../source/harmony/scenarios.rst:195
+msgid "``auto_lane_change``"
+msgstr "``auto_lane_change``"
+
+#: ../../source/harmony/scenarios.rst:156
+msgid "``background_vehicle``"
+msgstr "``background_vehicle``"
+
+#: ../../source/harmony/scenarios.rst:91
+msgid "``blueprint_selection``"
+msgstr "``blueprint_selection``"
+
+#: ../../source/harmony/scenarios.rst:207 ../../source/harmony/scenarios.rst:248
+msgid "``blueprint``"
+msgstr "``blueprint``"
+
+#: ../../source/harmony/scenarios.rst:150
+msgid "``cav``"
+msgstr "``cav``"
+
+#: ../../source/harmony/scenarios.rst:265
+msgid "``collision``"
+msgstr "``collision``"
+
+#: ../../source/harmony/scenarios.rst:88
+msgid "``completion_goal``"
+msgstr "``completion_goal``"
+
+#: ../../source/harmony/scenarios.rst:330
+msgid ""
+"``completion_goal`` ends a ``simulate`` run when a vehicle reaches a point in the horizontal "
+"plane:"
+msgstr ""
+"``completion_goal`` завершает запуск в режиме ``simulate``, когда транспортное средство достигает"
+" точки на горизонтальной плоскости:"
+
+#: ../../source/harmony/scenarios.rst:94
+msgid "``coperception``"
+msgstr "``coperception``"
+
+#: ../../source/harmony/scenarios.rst:166
+msgid "``custom_simulation_object``"
+msgstr "``custom_simulation_object``"
+
+#: ../../source/harmony/scenarios.rst:81
+msgid "``entities``: every vehicle, pedestrian, roadside unit and object."
+msgstr "``entities``: все транспортные средства, пешеходы, придорожные устройства и объекты."
+
+#: ../../source/harmony/scenarios.rst:148
+msgid "``entity_type``"
+msgstr "``entity_type``"
+
+#: ../../source/harmony/scenarios.rst:341
+msgid ""
+"``entity`` must be a ``cav`` or ``background_vehicle``. Harmony checks the goal at every "
+"confirmed tick. A scenario with a goal runs in ``simulate`` mode and stops at the goal unless the"
+" run settings say otherwise. See :doc:`run-settings`."
+msgstr ""
+"``entity`` должна быть ``cav`` или ``background_vehicle``. Harmony проверяет цель на каждом "
+"подтверждённом такте. Сценарий с целью выполняется в режиме ``simulate`` и останавливается по "
+"достижении цели, если настройки запуска не задают иное. См. :doc:`run-settings`."
+
+#: ../../source/harmony/scenarios.rst:193
+msgid "``global_distance``"
+msgstr "``global_distance``"
+
+#: ../../source/harmony/scenarios.rst:189
+msgid "``global_speed_perc``"
+msgstr "``global_speed_perc``"
+
+#: ../../source/harmony/scenarios.rst:253
+msgid "``gnss``"
+msgstr "``gnss``"
+
+#: ../../source/harmony/scenarios.rst:258
+msgid "``harmony/camera-rgb8/v1``"
+msgstr "``harmony/camera-rgb8/v1``"
+
+#: ../../source/harmony/scenarios.rst:267
+msgid "``harmony/collision-impulse/v1``"
+msgstr "``harmony/collision-impulse/v1``"
+
+#: ../../source/harmony/scenarios.rst:255
+msgid "``harmony/gnss-wgs84/v1``"
+msgstr "``harmony/gnss-wgs84/v1``"
+
+#: ../../source/harmony/scenarios.rst:252
+msgid "``harmony/imu/flu/v1``"
+msgstr "``harmony/imu/flu/v1``"
+
+#: ../../source/harmony/scenarios.rst:264
+msgid "``harmony/lidar-semantic-flu/v1``"
+msgstr "``harmony/lidar-semantic-flu/v1``"
+
+#: ../../source/harmony/scenarios.rst:261
+msgid "``harmony/lidar-xyzi-flu/v1``"
+msgstr "``harmony/lidar-xyzi-flu/v1``"
+
+#: ../../source/harmony/scenarios.rst:197
+msgid ""
+"``ignore_lights_percentage``, ``ignore_signs_percentage``, ``ignore_vehicles_percentage``, "
+"``ignore_walkers_percentage``"
+msgstr ""
+"``ignore_lights_percentage``, ``ignore_signs_percentage``, ``ignore_vehicles_percentage``, "
+"``ignore_walkers_percentage``"
+
+#: ../../source/harmony/scenarios.rst:250
+msgid "``imu``"
+msgstr "``imu``"
+
+#: ../../source/harmony/scenarios.rst:308
+msgid "``inputs``"
+msgstr "``inputs``"
+
+#: ../../source/harmony/scenarios.rst:306
+msgid "``instance_id``"
+msgstr "``instance_id``"
+
+#: ../../source/harmony/scenarios.rst:259
+msgid "``lidar``"
+msgstr "``lidar``"
+
+#: ../../source/harmony/scenarios.rst:384
+msgid ""
+"``location`` is a path in the merged document. ``source_name`` names the file, or "
+"``composed_scenario`` for the merged result. Issues with the severity ``warning`` do not block a "
+"run and are returned with a successful response."
+msgstr ""
+"``location`` - путь в объединённом документе. ``source_name`` называет файл или "
+"``composed_scenario`` для результата объединения. Проблемы с уровнем ``warning`` не блокируют "
+"запуск и возвращаются вместе с успешным ответом."
+
+#: ../../source/harmony/scenarios.rst:169
+msgid "``map_entity``"
+msgstr "``map_entity``"
+
+#: ../../source/harmony/scenarios.rst:113
+msgid "``map_source``"
+msgstr "``map_source``"
+
+#: ../../source/harmony/scenarios.rst:79
+msgid "``objects``"
+msgstr "``objects``"
+
+#: ../../source/harmony/scenarios.rst:312
+msgid "``outputs``"
+msgstr "``outputs``"
+
+#: ../../source/harmony/scenarios.rst:110
+msgid "``participant_id``"
+msgstr "``participant_id``"
+
+#: ../../source/harmony/scenarios.rst:120
+msgid "``physics.fixed_delta_ns``"
+msgstr "``physics.fixed_delta_ns``"
+
+#: ../../source/harmony/scenarios.rst:123
+msgid "``physics.substepping``, ``max_substep_delta_ns``, ``max_substeps``"
+msgstr "``physics.substepping``, ``max_substep_delta_ns``, ``max_substeps``"
+
+#: ../../source/harmony/scenarios.rst:117
+msgid "``physics.sync_mode``"
+msgstr "``physics.sync_mode``"
+
+#: ../../source/harmony/scenarios.rst:367
+msgid ""
+"``recorded_goal.yaml`` in the example directory is an overlay of this kind for "
+"``observation.yaml``."
+msgstr "``recorded_goal.yaml`` в каталоге примера - именно такое наложение для ``observation.yaml``."
+
+#: ../../source/harmony/scenarios.rst:256
+msgid "``rgb_camera``"
+msgstr "``rgb_camera``"
+
+#: ../../source/harmony/scenarios.rst:154
+msgid "``rsu``"
+msgstr "``rsu``"
+
+#: ../../source/harmony/scenarios.rst:71
+msgid "``scenario_info``"
+msgstr "``scenario_info``"
+
+#: ../../source/harmony/scenarios.rst:73
+msgid ""
+"``schema_version: \"1.0\"``, plus optional ``scenario_id``, ``scenario_name`` and "
+"``description``. Harmony fills in the source file names."
+msgstr ""
+"``schema_version: \"1.0\"``, а также необязательные ``scenario_id``, ``scenario_name`` и "
+"``description``. Имена исходных файлов Harmony заполняет сам."
+
+#: ../../source/harmony/scenarios.rst:127 ../../source/harmony/scenarios.rst:201
+msgid "``seed``"
+msgstr "``seed``"
+
+#: ../../source/harmony/scenarios.rst:262
+msgid "``semantic_lidar``"
+msgstr "``semantic_lidar``"
+
+#: ../../source/harmony/scenarios.rst:257
+msgid "``sensor.camera.rgb``"
+msgstr "``sensor.camera.rgb``"
+
+#: ../../source/harmony/scenarios.rst:263
+msgid "``sensor.lidar.ray_cast_semantic``"
+msgstr "``sensor.lidar.ray_cast_semantic``"
+
+#: ../../source/harmony/scenarios.rst:260
+msgid "``sensor.lidar.ray_cast``"
+msgstr "``sensor.lidar.ray_cast``"
+
+#: ../../source/harmony/scenarios.rst:266
+msgid "``sensor.other.collision``"
+msgstr "``sensor.other.collision``"
+
+#: ../../source/harmony/scenarios.rst:254
+msgid "``sensor.other.gnss``"
+msgstr "``sensor.other.gnss``"
+
+#: ../../source/harmony/scenarios.rst:251
+msgid "``sensor.other.imu``"
+msgstr "``sensor.other.imu``"
+
+#: ../../source/harmony/scenarios.rst:82
+msgid "``sensor_definitions``"
+msgstr "``sensor_definitions``"
+
+#: ../../source/harmony/scenarios.rst:247
+msgid "``sensor_type``"
+msgstr "``sensor_type``"
+
+#: ../../source/harmony/scenarios.rst:203
+msgid "``spawn_ranges``"
+msgstr "``spawn_ranges``"
+
+#: ../../source/harmony/scenarios.rst:163
+msgid "``static_simulation_object``"
+msgstr "``static_simulation_object``"
+
+#: ../../source/harmony/scenarios.rst:130
+msgid ""
+"``sun_altitude_angle``, ``cloudiness``, ``precipitation``, ``precipitation_deposits``, "
+"``wind_intensity``, ``fog_density``, ``fog_distance``, ``fog_falloff`` and ``wetness``. "
+"Percentages are between 0 and 100."
+msgstr ""
+"``sun_altitude_angle``, ``cloudiness``, ``precipitation``, ``precipitation_deposits``, "
+"``wind_intensity``, ``fog_density``, ``fog_distance``, ``fog_falloff`` и ``wetness``. Проценты "
+"задаются в диапазоне от 0 до 100."
+
+#: ../../source/harmony/scenarios.rst:85
+msgid "``traffic_manager``"
+msgstr "``traffic_manager``"
+
+#: ../../source/harmony/scenarios.rst:179
+msgid ""
+"``traffic_manager`` configures CARLA Traffic Manager for all background vehicles and autopilot "
+"vehicles. Use ``sync_mode: true`` together with a synchronous world."
+msgstr ""
+"``traffic_manager`` настраивает CARLA Traffic Manager для всех фоновых транспортных средств и "
+"транспортных средств на автопилоте. Используйте ``sync_mode: true`` вместе с синхронным миром."
+
+#: ../../source/harmony/scenarios.rst:118
+msgid ""
+"``true`` (default): CARLA advances only when Harmony ticks it. Required for ``simulate`` mode. "
+"``false``: CARLA runs freely."
+msgstr ""
+"``true`` (по умолчанию): CARLA продвигается только тогда, когда Harmony выполняет такт. "
+"Обязательно для режима ``simulate``. ``false``: CARLA работает свободно."
+
+#: ../../source/harmony/scenarios.rst:160
+msgid "``walker``"
+msgstr "``walker``"
+
+#: ../../source/harmony/scenarios.rst:129
+msgid "``weather``"
+msgstr "``weather``"
+
+#: ../../source/harmony/scenarios.rst:76
+msgid "``world``"
+msgstr "``world``"
+
+#: ../../source/harmony/scenarios.rst:114
+#, python-brace-format
+msgid ""
+"``{map_source_type: installed_town, town: Town10HD_Opt}`` for a map installed in the server, or "
+"``{map_source_type: opendrive, resource: ...}`` for an OpenDRIVE road network that CARLA "
+"generates."
+msgstr ""
+"``{map_source_type: installed_town, town: Town10HD_Opt}`` для карты, установленной на сервере, "
+"или ``{map_source_type: opendrive, resource: ...}`` для дорожной сети OpenDRIVE, которую "
+"генерирует CARLA."
+
